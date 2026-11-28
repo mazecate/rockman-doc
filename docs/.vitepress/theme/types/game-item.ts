@@ -23,7 +23,7 @@ export interface GameItem {
   /** 界面只顯示 zh，en / ja 留喺 JSON 入面俾搜尋用。 */
   name: LocalizedText;
   /** 道具說明 */
-  description?: string | null;
+  description?: LocalizedText;
   /** 入手方法，冇就顯示 '-' */
   obtain?: string | null;
   /**

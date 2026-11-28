@@ -166,7 +166,19 @@ const getVersionMetas = (versions?: ItemVersionKey[] | null) => {
 }
 
 // 將 JSON 入面嘅 \n 拆做多行，template 逐行 render，唔靠 CSS 去估
-const splitLines = (text?: string | null) => (text || '-').split('\n')
+// 先攞文字：description 攞 zh，obtain 直接係 string
+const getDescText = (val?: unknown) => {
+  if (!val) return ''
+  if (typeof val === 'string') return val
+  return (val as { zh?: string }).zh ?? ''
+}
+
+// 兩格共用：攞到文字之後再按 \n 切
+const splitLines = (val?: unknown) => {
+  const text = getDescText(val)
+  if (!text) return ['-']
+  return text.split('\n')
+}
 
 const totalCount = computed(() => {
   return new Set(rawItems.value.map((item) => item.id)).size
@@ -211,7 +223,7 @@ const filteredItems = computed(() => {
       (item.name?.zh?.toLowerCase().includes(query) ?? false) ||
       (item.name?.en?.toLowerCase().includes(query) ?? false) ||
       (item.name?.ja?.toLowerCase().includes(query) ?? false) ||
-      (item.description?.toLowerCase().includes(query) ?? false) ||
+      (item.description?.zh.toLowerCase().includes(query) ?? false) ||
       (item.obtain?.toLowerCase().includes(query) ?? false) ||
       versionLabels.includes(query)
     )

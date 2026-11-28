@@ -8,18 +8,26 @@
         "en": "PET",
         "ja": "PET"
       },
-      "description": "熱斗的攜帶型終端機，在這裡面已經安裝了「洛克人·EXE」",
+      "description": {
+        "zh": "熱斗的攜帶型終端機，在這裡面已經安裝了「洛克人·EXE」",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
     {
-      "id": "exe1-item-002", 
+      "id": "exe1-item-002",
       "name": {
         "zh": "玩具水槍",
         "en": "Toy Water Gun",
         "ja": "おもちゃのみずでっぽう"
       },
-      "description": "在數年前的兒童節所收到的玩具水槍，它噴出來的水柱可是很強的喔",
+      "description": {
+        "zh": "在數年前的兒童節所收到的玩具水槍，它噴出來的水柱可是很強的喔",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -30,7 +38,11 @@
         "en": "Teacher's Pass",
         "ja": "先生の通行証"
       },
-      "description": "秋原小學的老師都會擁有的東西，除了用來識別身分以外，也會用來打卡上下班",
+      "description": {
+        "zh": "秋原小學的老師都會擁有的東西，除了用來識別身分以外，也會用來打卡上下班",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -41,7 +53,11 @@
         "en": "SciLab ID",
         "ja": "科学省の識別証"
       },
-      "description": "科學省的識別證，可以代表你是科學省的職員，從爸爸那借來的？",
+      "description": {
+        "zh": "科學省的識別證，可以代表你是科學省的職員，從爸爸那借來的？",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -52,7 +68,11 @@
         "en": "Son's Message",
         "ja": "息子の伝言"
       },
-      "description": "5年B組的冰川同學，寫給爸爸的簡訊內容寫著：「爸爸，我很安全喔」",
+      "description": {
+        "zh": "5年B組的冰川同學，寫給爸爸的簡訊內容寫著：「爸爸，我很安全喔」",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -63,7 +83,11 @@
         "en": "WWW Passcode",
         "ja": "WWWの通行コード"
       },
-      "description": "只有WWW相關人員知道進入網路的密碼可以進行解鎖",
+      "description": {
+        "zh": "只有WWW相關人員知道進入網路的密碼可以進行解鎖",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -74,7 +98,11 @@
         "en": "WWW Subway Pass",
         "ja": "WWW地下鉄の通行票"
       },
-      "description": "這是一個地鐵的通行票但是無法使用於正常路線",
+      "description": {
+        "zh": "這是一個地鐵的通行票但是無法使用於正常路線",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -85,7 +113,11 @@
         "en": "Mayl's Net Address",
         "ja": "メイルのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著美露家中鋼琴的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著美露家中鋼琴的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -96,7 +128,11 @@
         "en": "Yai's Net Address",
         "ja": "やいとのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著雅伊朵家中畫的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著雅伊朵家中畫的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -107,7 +143,11 @@
         "en": "Dex's Net Address",
         "ja": "デカオのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著迪卡歐家裡電腦的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著迪卡歐家裡電腦的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -118,7 +158,11 @@
         "en": "Dad's Net Address",
         "ja": "パパのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著爸爸在科學省裡電腦的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著爸爸在科學省裡電腦的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -129,7 +173,11 @@
         "en": "Saloma's Net Address",
         "ja": "サロマのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著薩洛瑪的便當攤位上收銀機的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著薩洛瑪的便當攤位上收銀機的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -140,7 +188,11 @@
         "en": "Miyuki's Net Address",
         "ja": "ミユキのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著美雪的古董店中電子放大鏡的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著美雪的古董店中電子放大鏡的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -151,7 +203,11 @@
         "en": "Masa's Net Address",
         "ja": "マサのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著阿政魚攤上菜刀的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著阿政魚攤上菜刀的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -162,7 +218,11 @@
         "en": "WWW's Net Address",
         "ja": "WWWのネットアドレス"
       },
-      "description": "一個文字檔，裡面記錄著WWW研究所的網路位址",
+      "description": {
+        "zh": "一個文字檔，裡面記錄著WWW研究所的網路位址",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -173,7 +233,11 @@
         "en": "Dex's Link",
         "ja": "デカオのリンク"
       },
-      "description": "可連結至迪卡歐網路位址的通行碼",
+      "description": {
+        "zh": "可連結至迪卡歐網路位址的通行碼",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -184,7 +248,11 @@
         "en": "Saloma's Link",
         "ja": "サロマのリンク"
       },
-      "description": "可連結至薩洛瑪網路位址的通行碼",
+      "description": {
+        "zh": "可連結至薩洛瑪網路位址的通行碼",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -195,7 +263,11 @@
         "en": "Miyuki's Link",
         "ja": "ミユキのリンク"
       },
-      "description": "可連結至美雪網路位址的通行碼",
+      "description": {
+        "zh": "可連結至美雪網路位址的通行碼",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -206,7 +278,11 @@
         "en": "Higurashi's Link Memo",
         "ja": "日暮のリンクメモ"
       },
-      "description": "可連結至WWW網路位址的通行碼 (C級)",
+      "description": {
+        "zh": "可連結至WWW網路位址的通行碼 (C級)",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -217,7 +293,11 @@
         "en": "Scientist's Link Memo",
         "ja": "科学者のリンクメモ"
       },
-      "description": "可連結至WWW網路位址的通行碼 (B級)",
+      "description": {
+        "zh": "可連結至WWW網路位址的通行碼 (B級)",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -228,7 +308,11 @@
         "en": "Yuriko's Link Memo",
         "ja": "ユリコのリンクメモ"
       },
-      "description": "可連結至WWW網路位址的通行碼 (A級)",
+      "description": {
+        "zh": "可連結至WWW網路位址的通行碼 (A級)",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     },
@@ -239,7 +323,11 @@
         "en": "Grandpa's Link Memo",
         "ja": "おじいさんのリンクメモ"
       },
-      "description": "可連結至WWW網路位址的通行碼 (S級)",
+      "description": {
+        "zh": "可連結至WWW網路位址的通行碼 (S級)",
+        "en": "",
+        "ja": ""
+      },
       "obtain": null,
       "versions": ["exe1"]
     }
