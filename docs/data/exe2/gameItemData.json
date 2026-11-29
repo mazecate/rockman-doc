@@ -9,9 +9,9 @@
         "ja": "PET"
       },
       "description": {
-        "zh": "「洛克人·EXE」\n已經安裝於\n熱斗的攜帶型終端機中了",
-        "en": "“MegaMan.EXE”\nis installed in\nNetto's portable terminal.",
-        "ja": "「ロックマン.EXE」\nがインストールされている\n熱斗の携帯型端末だ"
+        "zh": "「洛克人·EXE」已經安裝於熱斗的攜帶型終端機中了",
+        "en": "“MegaMan.EXE” is installed in Netto's portable terminal.",
+        "ja": "「ロックマン.EXE」がインストールされている 熱斗の携帯型端末だ"
       },
       "obtain": null,
       "versions": [
@@ -26,9 +26,9 @@
         "ja": "勇気のデータ"
       },
       "description": {
-        "zh": "這個資料\n是領航員具有勇氣的證明",
-        "en": "This data\nproves a Navi has courage.",
-        "ja": "このデータは\nナビが勇気を持っている証"
+        "zh": "這個資料是領航員具有勇氣的證明",
+        "en": "This data proves a Navi has courage.",
+        "ja": "このデータはナビが勇気を持っている証"
       },
       "obtain": null,
       "versions": [
@@ -43,9 +43,9 @@
         "ja": "希望のデータ"
       },
       "description": {
-        "zh": "這個資料\n是領航員具有希望的證明",
-        "en": "This data\nproves a Navi has hope.",
-        "ja": "このデータは\nナビが希望を持っている証"
+        "zh": "這個資料是領航員具有希望的證明",
+        "en": "This data proves a Navi has hope.",
+        "ja": "このデータはナビが希望を持っている証"
       },
       "obtain": null,
       "versions": [
@@ -60,9 +60,9 @@
         "ja": "扇子"
       },
       "description": {
-        "zh": "雅伊朵正在收藏的物品\n摺扇是其中之一",
-        "en": "An item Yai is collecting\nThis folding fan is one of them.",
-        "ja": "やいとが集めている物\n扇子はその一つ"
+        "zh": "雅伊朵正在收藏的物品，摺扇是其中之一",
+        "en": "An item Yai is collecting. This folding fan is one of them.",
+        "ja": "やいとが集めている物 扇子はその一つ"
       },
       "obtain": null,
       "versions": [
@@ -78,8 +78,8 @@
       },
       "description": {
         "zh": "應試 B 執照的准考證",
-        "en": "An admission ticket\nfor the B License exam.",
-        "ja": "Bライセンス試験の\n受験票"
+        "en": "An admission ticket for the B License exam.",
+        "ja": "Bライセンス試験の受験票"
       },
       "obtain": null,
       "versions": [
@@ -94,9 +94,9 @@
         "ja": "優しさのデータ"
       },
       "description": {
-        "zh": "這個資料\n是領航員溫柔的證明",
-        "en": "This data\nproves a Navi's kindness.",
-        "ja": "このデータは\nナビが優しい証"
+        "zh": "這個資料是領航員溫柔的證明",
+        "en": "This data proves a Navi's kindness.",
+        "ja": "このデータはナビが優しい証"
       },
       "obtain": null,
       "versions": [
@@ -111,9 +111,9 @@
         "ja": "望遠鏡"
       },
       "description": {
-        "zh": "一個在奧電谷瀑布後方\n找到的望遠鏡",
-        "en": "A telescope found\nbehind the waterfall\nin Okuden Valley.",
-        "ja": "奥電谷の滝の裏で\n見つけた望遠鏡"
+        "zh": "一個在奧電谷瀑布後方找到的望遠鏡",
+        "en": "A telescope found behind the waterfall\nin Okuden Valley.",
+        "ja": "奥電谷の滝の裏で見つけた望遠鏡"
       },
       "obtain": null,
       "versions": [
@@ -129,7 +129,7 @@
       },
       "description": {
         "zh": "從雅吉納飄過來的氣球",
-        "en": "A balloon that drifted over\nfrom Yajina.",
+        "en": "A balloon that drifted over from Yajina.",
         "ja": "ヤジナから流れてきた風船"
       },
       "obtain": null,
@@ -146,8 +146,8 @@
       },
       "description": {
         "zh": "記錄壞人不良言詞的資料",
-        "en": "Data recording\nthe bad words of villains.",
-        "ja": "悪人の悪い言葉を\n記録したデータ"
+        "en": "Data recording the bad words of villains.",
+        "ja": "悪人の悪い言葉を記録したデータ"
       },
       "obtain": null,
       "versions": [
@@ -163,8 +163,8 @@
       },
       "description": {
         "zh": "記錄壞人不良言詞的資料",
-        "en": "Data recording\nthe bad words of villains.",
-        "ja": "悪人の悪い言葉を\n記録したデータ"
+        "en": "Data recording the bad words of villains.",
+        "ja": "悪人の悪い言葉を記録したデータ"
       },
       "obtain": null,
       "versions": [
@@ -180,8 +180,8 @@
       },
       "description": {
         "zh": "打開雅吉納護國之門的鑰匙",
-        "en": "The key to open\nthe gate guarding Yajina.",
-        "ja": "ヤジナ護国の門を\n開く鍵"
+        "en": "The key to open the gate guarding Yajina.",
+        "ja": "ヤジナ護国の門を開く鍵"
       },
       "obtain": null,
       "versions": [
@@ -196,9 +196,9 @@
         "ja": "Chng・bat"
       },
       "description": {
-        "zh": "引導洛克人\n能夠發揮全部能量的程式",
-        "en": "A program that guides\nMegaMan to unleash\nall of his power.",
-        "ja": "ロックマンを導き\nすべての力を発揮させる\nプログラム"
+        "zh": "引導洛克人能夠發揮全部能量的程式",
+        "en": "A program that guides MegaMan to unleash\nall of his power.",
+        "ja": "ロックマンを導きすべての力を発揮させる\nプログラム"
       },
       "obtain": null,
       "versions": [
@@ -213,9 +213,9 @@
         "ja": "パスポート"
       },
       "description": {
-        "zh": "日本的護照資料\n已經儲存於PET中了",
-        "en": "Japan passport data\nAlready stored in the PET.",
-        "ja": "日本のパスポート資料\nすでにPETに保存されている"
+        "zh": "日本的護照資料已經儲存於PET中了",
+        "en": "Japan passport data already stored in the PET.",
+        "ja": "日本のパスポート資料すでにPETに保存されている"
       },
       "obtain": null,
       "versions": [
@@ -230,9 +230,9 @@
         "ja": "ミニPET"
       },
       "description": {
-        "zh": "只能查看電子郵件等基本功能\n無法叫出領航員\n的迷你PET",
-        "en": "A Mini PET that can only\ncheck email and other basic functions\nIt can't call out a Navi.",
-        "ja": "メール確認など基本機能しか\n使えず、ナビを呼び出せない\nミニPET"
+        "zh": "只能查看電子郵件等基本功能無法叫出領航員的迷你PET",
+        "en": "A Mini PET that can only check email and other basic functions, it can't call out a Navi.",
+        "ja": "メール確認など基本機能しか使えず、ナビを呼び出せないミニPET"
       },
       "obtain": null,
       "versions": [
@@ -247,9 +247,9 @@
         "ja": "機長の帽子"
       },
       "description": {
-        "zh": "一頂帥氣的機長帽\n帽子不大不小剛剛好...",
-        "en": "A cool captain's hat\nNot too big, not too small —\njust right...",
-        "ja": "カッコいい機長の帽子\n大きすぎず小さすぎず\nちょうどいい..."
+        "zh": "一頂帥氣的機長帽，帽子不大不小剛剛好...",
+        "en": "A cool captain's hat, Not too big, not too small —\njust right...",
+        "ja": "カッコいい機長の帽子，大きすぎず小さすぎず\nちょうどいい..."
       },
       "obtain": null,
       "versions": [
@@ -264,9 +264,9 @@
         "ja": "箸"
       },
       "description": {
-        "zh": "一雙奶奶充滿回憶的筷子\n保存良好，還能使用",
-        "en": "A pair of chopsticks\nfull of Grandma's memories\nWell kept, still usable.",
-        "ja": "おばあちゃんの思い出が詰まった箸\n保存状態が良く、まだ使える"
+        "zh": "一雙奶奶充滿回憶的筷子保存良好，還能使用",
+        "en": "A pair of chopsticks full of Grandma's memories, Well kept, still usable.",
+        "ja": "おばあちゃんの思い出が詰まった箸保存状態が良く、まだ使える"
       },
       "obtain": null,
       "versions": [
@@ -281,9 +281,9 @@
         "ja": "ウイスキー"
       },
       "description": {
-        "zh": "一個有名的高級威士忌\n充滿誘人的香味",
-        "en": "A famous, high-grade whiskey\nWith an enticing aroma.",
-        "ja": "有名な高級ウイスキー\n誘惑的な香りが漂う"
+        "zh": "一個有名的高級威士忌充滿誘人的香味",
+        "en": "A famous, high-grade whiskey with an enticing aroma.",
+        "ja": "有名な高級ウイスキー誘惑的な香りが漂う"
       },
       "obtain": null,
       "versions": [
@@ -298,9 +298,9 @@
         "ja": "裁縫糸"
       },
       "description": {
-        "zh": "一個裁縫用的線\n非常強韌",
-        "en": "A thread for sewing\nExtremely strong.",
-        "ja": "裁縫用の糸\nとても丈夫だ"
+        "zh": "一個裁縫用的線非常強韌",
+        "en": "A thread for sewing extremely strong.",
+        "ja": "裁縫用の糸とても丈夫だ"
       },
       "obtain": null,
       "versions": [
@@ -349,9 +349,9 @@
         "ja": "青い破片A"
       },
       "description": {
-        "zh": "能消滅藍冰型病毒\n的疫苗材料",
-        "en": "Vaccine material that can\neliminate Blue Ice-type viruses.",
-        "ja": "青氷型ウイルスを消滅できる\nワクチン材料"
+        "zh": "能消滅藍冰型病毒的疫苗材料",
+        "en": "Vaccine material that can eliminate Blue Ice-type viruses.",
+        "ja": "青氷型ウイルスを消滅できるワクチン材料"
       },
       "obtain": null,
       "versions": [
@@ -366,9 +366,9 @@
         "ja": "青い破片B"
       },
       "description": {
-        "zh": "能消滅藍冰型病毒\n的疫苗材料",
-        "en": "Vaccine material that can\neliminate Blue Ice-type viruses.",
-        "ja": "青氷型ウイルスを消滅できる\nワクチン材料"
+        "zh": "能消滅藍冰型病毒的疫苗材料",
+        "en": "Vaccine material that can eliminate Blue Ice-type viruses.",
+        "ja": "青氷型ウイルスを消滅できるワクチン材料"
       },
       "obtain": null,
       "versions": [
@@ -384,7 +384,7 @@
       },
       "description": {
         "zh": "戈斯巴魯會的會員證",
-        "en": "A membership card\nfor the Gospel Society.",
+        "en": "A membership card for the Gospel Society.",
         "ja": "ゴスペル会の会員証"
       },
       "obtain": null,
@@ -400,9 +400,9 @@
         "ja": "長寿通行票"
       },
       "description": {
-        "zh": "一個可以通行海軍港到長壽町\n的地鐵特別周遊券",
-        "en": "A special subway tour ticket\nthat runs from Marine Harbor\nto Choju Town.",
-        "ja": "海軍港から長寿町まで\n通行できる地下鉄の特別周遊券"
+        "zh": "一個可以通行海軍港到長壽町的地鐵特別周遊券",
+        "en": "A special subway tour ticket that runs from Marine Harbor to Choju Town.",
+        "ja": "海軍港から長寿町まで通行できる地下鉄の特別周遊券"
       },
       "obtain": null,
       "versions": [
@@ -417,9 +417,9 @@
         "ja": "防磁衣"
       },
       "description": {
-        "zh": "穿著這件衣服\n可以承受異於平常\n5萬倍的電磁波影響",
-        "en": "Wearing this lets you\nwithstand electromagnetic waves\n50,000 times stronger than normal.",
-        "ja": "着ると通常の5万倍の\n電磁波の影響に耐えられる"
+        "zh": "穿著這件衣服可以承受異於平常5萬倍的電磁波影響",
+        "en": "Wearing this lets you withstand electromagnetic waves 50,000 times stronger than normal.",
+        "ja": "着ると通常の5万倍の電磁波の影響に耐えられる"
       },
       "obtain": null,
       "versions": [
@@ -434,9 +434,9 @@
         "ja": "電磁ユニット042"
       },
       "description": {
-        "zh": "042室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 042's electromagnetic waves\n(Already used!!)",
-        "ja": "042室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "042室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 042's electromagnetic waves (Already used!!)",
+        "ja": "042室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -451,9 +451,9 @@
         "ja": "電磁ユニット082"
       },
       "description": {
-        "zh": "082室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 082's electromagnetic waves\n(Already used!!)",
-        "ja": "082室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "082室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 082's electromagnetic waves (Already used!!)",
+        "ja": "082室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -468,9 +468,9 @@
         "ja": "電磁ユニット093"
       },
       "description": {
-        "zh": "093室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 093's electromagnetic waves\n(Already used!!)",
-        "ja": "093室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "093室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 093's electromagnetic waves (Already used!!)",
+        "ja": "093室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -485,9 +485,9 @@
         "ja": "電磁ユニット201"
       },
       "description": {
-        "zh": "201室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 201's electromagnetic waves\n(Already used!!)",
-        "ja": "201室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "201室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 201's electromagnetic waves (Already used!!)",
+        "ja": "201室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -502,9 +502,9 @@
         "ja": "電磁ユニット232"
       },
       "description": {
-        "zh": "232室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 232's electromagnetic waves\n(Already used!!)",
-        "ja": "232室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "232室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 232's electromagnetic waves (Already used!!)",
+        "ja": "232室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -519,9 +519,9 @@
         "ja": "電磁ユニット243"
       },
       "description": {
-        "zh": "243室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 243's electromagnetic waves\n(Already used!!)",
-        "ja": "243室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "243室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 243's electromagnetic waves (Already used!!)",
+        "ja": "243室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -536,9 +536,9 @@
         "ja": "電磁ユニット253"
       },
       "description": {
-        "zh": "253室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 253's electromagnetic waves\n(Already used!!)",
-        "ja": "253室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "253室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 253's electromagnetic waves (Already used!!)",
+        "ja": "253室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -553,9 +553,9 @@
         "ja": "電磁ユニット271"
       },
       "description": {
-        "zh": "271室電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor Room 271's electromagnetic waves\n(Already used!!)",
-        "ja": "271室の電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "271室電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for Room 271's electromagnetic waves (Already used!!)",
+        "ja": "271室の電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -570,9 +570,9 @@
         "ja": "電磁ユニットEV"
       },
       "description": {
-        "zh": "電梯電磁波\n的控制程式零件\n（已使用！！）",
-        "en": "A control program part\nfor the elevator's electromagnetic waves\n(Already used!!)",
-        "ja": "エレベーターの電磁波の\n制御プログラム部品\n（使用済み！！）"
+        "zh": "電梯電磁波的控制程式零件（已使用！！）",
+        "en": "A control program part for the elevator's electromagnetic waves (Already used!!)",
+        "ja": "エレベーターの電磁波の制御プログラム部品（使用済み！！）"
       },
       "obtain": null,
       "versions": [
@@ -587,9 +587,9 @@
         "ja": "強者のデータ"
       },
       "description": {
-        "zh": "上面寫著：\n「強者，就應該積極\n挑戰下一個等級」",
-        "en": "It says:\n“The strong should actively\nchallenge the next level.”",
-        "ja": "こう書いてある：\n「強者は、積極的に\n次のレベルに挑戦すべきだ」"
+        "zh": "上面寫著：「強者，就應該積極挑戰下一個等級」",
+        "en": "It says: “The strong should actively challenge the next level.”",
+        "ja": "こう書いてある：「強者は、積極的に次のレベルに挑戦すべきだ」"
       },
       "obtain": null,
       "versions": [
@@ -604,9 +604,9 @@
         "ja": "副ライセンス"
       },
       "description": {
-        "zh": "只提供給網路對戰員的\nB級執照試驗的考試指南",
-        "en": "An exam guide\nfor the B License test,\nonly for NetBattlers.",
-        "ja": "ネットバトラーのみに提供される\nB級ライセンス試験の試験ガイド"
+        "zh": "只提供給網路對戰員的B級執照試驗的考試指南",
+        "en": "An exam guide for the B License test, only for NetBattlers.",
+        "ja": "ネットバトラーのみに提供される B級ライセンス試験の試験ガイド"
       },
       "obtain": null,
       "versions": [
@@ -621,9 +621,9 @@
         "ja": "Bライセンス"
       },
       "description": {
-        "zh": "一張由公職中心授予\n網路對戰員的B級執照",
-        "en": "A B License for NetBattlers,\nissued by the Public Employment Center.",
-        "ja": "公職センターが授与する\nネットバトラーのB級ライセンス"
+        "zh": "一張由公職中心授予網路對戰員的B級執照",
+        "en": "A B License for NetBattlers, issued by the Public Employment Center.",
+        "ja": "公職センターが授与するネットバトラーのB級ライセンス"
       },
       "obtain": null,
       "versions": [
@@ -638,9 +638,9 @@
         "ja": "Aライセンス"
       },
       "description": {
-        "zh": "一張由公職中心授予\n網路對戰員的A級執照",
-        "en": "An A License for NetBattlers,\nissued by the Public Employment Center.",
-        "ja": "公職センターが授与する\nネットバトラーのA級ライセンス"
+        "zh": "一張由公職中心授予網路對戰員的A級執照",
+        "en": "An A License for NetBattlers, issued by the Public Employment Center.",
+        "ja": "公職センターが授与するネットバトラーのA級ライセンス"
       },
       "obtain": null,
       "versions": [
@@ -655,9 +655,9 @@
         "ja": "Sライセンス"
       },
       "description": {
-        "zh": "一張由公職中心授予\n網路對戰員的S級執照",
-        "en": "An S License for NetBattlers,\nissued by the Public Employment Center.",
-        "ja": "公職センターが授与する\nネットバトラーのS級ライセンス"
+        "zh": "一張由公職中心授予網路對戰員的S級執照",
+        "en": "An S License for NetBattlers, issued by the Public Employment Center.",
+        "ja": "公職センターが授与するネットバトラーのS級ライセンス"
       },
       "obtain": null,
       "versions": [
@@ -672,9 +672,9 @@
         "ja": "SSライセンス"
       },
       "description": {
-        "zh": "一張由公職中心授予\n網路對戰員的SS級執照",
-        "en": "An SS License for NetBattlers,\nissued by the Public Employment Center.",
-        "ja": "公職センターが授与する\nネットバトラーのSS級ライセンス"
+        "zh": "一張由公職中心授予網路對戰員的SS級執照",
+        "en": "An SS License for NetBattlers, issued by the Public Employment Center.",
+        "ja": "公職センターが授与するネットバトラーのSS級ライセンス"
       },
       "obtain": null,
       "versions": [
@@ -689,9 +689,9 @@
         "ja": "SSSライセンス"
       },
       "description": {
-        "zh": "一張由公職中心授予\n網路對戰員的SSS級執照",
-        "en": "An SSS License for NetBattlers,\nissued by the Public Employment Center.",
-        "ja": "公職センターが授与する\nネットバトラーのSSS級ライセンス"
+        "zh": "一張由公職中心授予網路對戰員的SSS級執照",
+        "en": "An SSS License for NetBattlers, issued by the Public Employment Center.",
+        "ja": "公職センターが授与するネットバトラーのSSS級ライセンス"
       },
       "obtain": null,
       "versions": [
@@ -706,9 +706,9 @@
         "ja": "自由通行票"
       },
       "description": {
-        "zh": "可不限次數往返日本及亞美羅帕\n的列車乘車券",
-        "en": "A train ticket that lets you\ntravel between Japan and Ameroppa\nas many times as you like.",
-        "ja": "日本とアメロッパを\n何度でも往復できる\n列車の乗車券"
+        "zh": "可不限次數往返日本及亞美羅帕的列車乘車券",
+        "en": "A train ticket that lets you travel between Japan and Ameroppa as many times as you like.",
+        "ja": "日本とアメロッパを何度でも往復できる列車の乗車券"
       },
       "obtain": null,
       "versions": [
@@ -724,8 +724,8 @@
       },
       "description": {
         "zh": "可打開通往公職廣場大門的鑰匙",
-        "en": "A key that opens\nthe gate to the Public Square.",
-        "ja": "公職広場への大門を\n開くための鍵"
+        "en": "A key that opens the gate to the Public Square.",
+        "ja": "公職広場への大門を開くための鍵"
       },
       "obtain": null,
       "versions": [
@@ -741,8 +741,8 @@
       },
       "description": {
         "zh": "可打開通往雅吉納廣場大門的鑰匙",
-        "en": "A key that opens\nthe gate to Yajina Square.",
-        "ja": "ヤジナ広場への大門を\n開くための鍵"
+        "en": "A key that opens the gate to Yajina Square.",
+        "ja": "ヤジナ広場への大門を開くための鍵"
       },
       "obtain": null,
       "versions": [
@@ -758,8 +758,8 @@
       },
       "description": {
         "zh": "可打開通往亞美羅帕廣場大門的鑰匙",
-        "en": "A key that opens\nthe gate to Ameroppa Square.",
-        "ja": "アメロッパ広場への大門を\n開くための鍵"
+        "en": "A key that opens the gate to Ameroppa Square.",
+        "ja": "アメロッパ広場への大門を開くための鍵"
       },
       "obtain": null,
       "versions": [
@@ -775,8 +775,8 @@
       },
       "description": {
         "zh": "可打開通往長壽廣場大門的鑰匙",
-        "en": "A key that opens\nthe gate to Choju Square.",
-        "ja": "長寿広場への大門を\n開くための鍵"
+        "en": "A key that opens the gate to Choju Square.",
+        "ja": "長寿広場への大門を開くための鍵"
       },
       "obtain": null,
       "versions": [
@@ -791,9 +791,9 @@
         "ja": "メイルのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從美露的個人電腦\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Mayl's personal computer.",
-        "ja": "パスコードが書かれたテキストファイル\nメイルのパソコンから\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從美露的個人電腦連接上網路",
+        "en": "A text file with a passcode. it lets you connect to the internet from Mayl's personal computer.",
+        "ja": "パスコードが書かれたテキストファイル，メイルのパソコンからネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -808,9 +808,9 @@
         "ja": "デカオのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從迪卡歐的個人電腦\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Dex's personal computer.",
-        "ja": "パスコードが書かれたテキストファイル\nデカオのパソコンから\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從迪卡歐的個人電腦連接上網路",
+        "en": "A text file with a passcode, it lets you connect to the internet from Dex's personal computer.",
+        "ja": "パスコードが書かれたテキストファイル，デカオのパソコンからネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -825,9 +825,9 @@
         "ja": "やいとのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從雅伊朵的個人電腦\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Yai's personal computer.",
-        "ja": "パスコードが書かれたテキストファイル\nやいとのパソコンから\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從雅伊朵的個人電腦連接上網路",
+        "en": "A text file with a passcode, it lets you connect to the internet from Yai's personal computer.",
+        "ja": "パスコードが書かれたテキストファイル，やいとのパソコンからネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -842,9 +842,9 @@
         "ja": "ハナのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從華露小姐電視台的轉播車\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Ms. Hana's TV station van.",
-        "ja": "パスコードが書かれたテキストファイル\nハナさんのテレビ局の放送車から\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從華露小姐電視台的轉播車連接上網路",
+        "en": "A text file with a passcode, it lets you connect to the internet from Ms. Hana's TV station van.",
+        "ja": "パスコードが書かれたテキストファイル，ハナさんのテレビ局の放送車からネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -859,9 +859,9 @@
         "ja": "ラウルのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從勞爾的手提音響\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Raul's portable stereo.",
-        "ja": "パスコードが書かれたテキストファイル\nラウルのポータブルステレオから\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從勞爾的手提音響連接上網路",
+        "en": "A text file with a passcode, it lets you connect to the internet from Raul's portable stereo.",
+        "ja": "パスコードが書かれたテキストファイル，ラウルのポータブルステレオからネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -876,9 +876,9 @@
         "ja": "ミリオニアのパスコード"
       },
       "description": {
-        "zh": "一個記載密碼的文字檔\n可從蜜莉歐妮雅的手拿包\n連接上網路",
-        "en": "A text file with a passcode\nIt lets you connect to the Net\nfrom Milionia's handbag.",
-        "ja": "パスコードが書かれたテキストファイル\nミリオニアのハンドバッグから\nネットに接続できる"
+        "zh": "一個記載密碼的文字檔，可從蜜莉歐妮雅的手拿包連接上網路",
+        "en": "A text file with a passcode, it lets you connect to the internet from Milionia's handbag.",
+        "ja": "パスコードが書かれたテキストファイル，ミリオニアのハンドバッグからネットに接続できる"
       },
       "obtain": null,
       "versions": [
@@ -893,9 +893,9 @@
         "ja": "ONBAのパスコード"
       },
       "description": {
-        "zh": "公職網路對戰員\n解除了亞美羅帕製作的石塊",
-        "en": "A public NetBattler\nremoved a stone block\nmade by Ameroppa.",
-        "ja": "公職ネットバトラーが\nアメロッパ製の石塊を\n解除した"
+        "zh": "公職網路對戰員解除了亞美羅帕製作的石塊",
+        "en": "A public NetBattler removed a stone block made by Ameroppa.",
+        "ja": "公職ネットバトラーがアメロッパ製の石塊を解除した"
       },
       "obtain": null,
       "versions": [
@@ -910,9 +910,9 @@
         "ja": "ゴスペル会のパスコード"
       },
       "description": {
-        "zh": "可以解除\n由神秘團體管理的安全石塊",
-        "en": "Can remove\nthe safety stone block\nmanaged by a mysterious group.",
-        "ja": "神秘な団体が管理する\n安全石塊を解除できる"
+        "zh": "可以解除由神秘團體管理的安全石塊",
+        "en": "Can remove the safety stone block managed by a mysterious group.",
+        "ja": "神秘な団体が管理する安全石塊を解除できる"
       },
       "obtain": null,
       "versions": [
