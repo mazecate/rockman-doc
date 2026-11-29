@@ -153,7 +153,8 @@
       { "name": "替身魔術", "nameEn": "", "nameJp": "", "price": "36 個", "quantity": 1 },
       { "name": "死鬥三 U", "nameEn": "", "nameJp": "", "price": "50 個", "quantity": 1 },
       { "name": "攻擊 Max", "nameEn": "", "nameJp": "", "price": "72 個", "quantity": 1 },
-      { "name": "紅色信號 S", "nameEn": "", "nameJp": "", "price": "100 個", "quantity": 1 }
+      { "name": "紅色信號 S", "nameEn": "", "nameJp": "", "price": "100 個", "quantity": 1, "version": "blue" },
+      { "name": "神聖夢幻 H", "nameEn": "", "nameJp": "", "price": "100 個", "quantity": 1, "version": "red" }
     ]
   },
   {

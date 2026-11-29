@@ -83,6 +83,8 @@ const getVersionClass = (version?: string) => {
   const val = version.trim().toLowerCase()
   if (val === '黑' || val === 'black') return 'ribbon-black';
   if (val === '白' || val === 'white') return 'ribbon-white';
+  if (val === '紅' || val === 'red') return 'ribbon-red';
+  if (val === '藍' || val === 'blue') return 'ribbon-blue';
 
   return 'ribbon-common'
 }
@@ -226,6 +228,20 @@ const getVersionClass = (version?: string) => {
   background-color: #f3f4f6;
   color: #1f2937;
   border: 1px solid #d1d5db;
+}
+
+/* 紅太陽版限定樣式 */
+.ribbon-red {
+  background-color: #fd351b;
+  color: #fdd617;
+  border: 1px solid #ee7042;
+}
+
+/* 藍月亮版限定樣式 */
+.ribbon-blue {
+  background-color: #0279d7;
+  color: #00d4cb;
+  border: 1px solid #8a8fe9;
 }
 
 .card-header {

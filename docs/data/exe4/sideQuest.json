@@ -47,17 +47,17 @@
     "assembly": {
       "parts": [
         {
-          "name": "板身 (BoardPart)",
+          "name": "板型零件 (BoardPart)",
           "location": "都市區域2 下層",
           "cost": "2,000z"
         },
         {
-          "name": "噴射器 (JetParts)",
+          "name": "噴射零件 (JetParts)",
           "location": "樂園區域1 ➔ 都市區域3 下層",
           "cost": "3,000z"
         },
         {
-          "name": "機翼 (WingPart)",
+          "name": "尾翼零件 (WingPart)",
           "location": "秋原區域2 ➔ 雅吉納區域隱蔽橋下（左側領航員）",
           "cost": "4,000z"
         }
