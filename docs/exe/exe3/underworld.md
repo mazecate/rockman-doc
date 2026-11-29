@@ -93,6 +93,6 @@ outline: [2]
 
 🏆 **擊敗獎勵**：
 * 解鎖全地圖 **Boss 戰 Time Attack（計時挑戰賽）** 模式。
-* 挑戰全數合格後可獲得 Giga 級晶片 **「Serenade (賽雷納德)」**（白版）或 **「Darkness Aura (暗黑防護罩)」**（黑版）。
+* 挑戰全數合格後可獲得 Giga 級晶片 **「Serenade (賽雷納德)」**（白版）或 **「Darkness Aura (黑暗靈光)」**（黑版）。
 
 ---
