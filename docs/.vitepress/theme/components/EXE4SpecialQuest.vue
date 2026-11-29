@@ -46,6 +46,14 @@ const allPartsChecked = computed(() => {
         <ul>
           <li v-for="(item, idx) in quest.meta.prerequisites" :key="idx">{{ item }}</li>
         </ul>
+        <div v-if="quest.meta.prerequisitesImage" class="quest-sub-image-wrapper">
+          <img
+            :src="quest.meta.prerequisitesImage"
+            :alt="`${quest.meta.title} 前置條件`"
+            class="quest-sub-image"
+            loading="lazy"
+          />
+        </div>
       </div>
     </div>
 
@@ -93,6 +101,10 @@ const allPartsChecked = computed(() => {
           </div>
           <div class="part-detail">📍 地點：{{ part.location }}</div>
           <div class="part-detail cost-text">💵 花費：{{ part.cost }}</div>
+          <!-- <div v-if="part.image" class="part-image-wrapper" @click.stop> -->
+          <div v-if="part.image" class="part-image-wrapper">
+            <img :src="part.image" :alt="part.name" class="part-image" loading="lazy" />
+          </div>
         </div>
       </div>
 
@@ -103,6 +115,14 @@ const allPartsChecked = computed(() => {
         </h4>
         <div class="final-detail">
           <p><strong>📜 組裝：</strong>{{ quest.assembly.assemblyText }}</p>
+          <div v-if="quest.assembly.assemblyImage" class="quest-sub-image-wrapper">
+            <img
+              :src="quest.assembly.assemblyImage"
+              :alt="`${quest.meta.title} 組裝說明`"
+              class="quest-sub-image"
+              loading="lazy"
+            />
+          </div>
         </div>
       </div>
     </div>
@@ -341,6 +361,35 @@ const allPartsChecked = computed(() => {
 .final-detail p {
   margin: 4px 0;
   font-size: 0.9rem;
+}
+.part-image-wrapper {
+  margin-top: 8px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+  background-color: var(--vp-c-bg-soft);
+}
+
+.part-image {
+  display: block;
+  width: 100%;
+  max-height: 150px;
+  object-fit: cover;
+}
+
+.quest-sub-image-wrapper {
+  margin-top: 10px;
+  border-radius: 6px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+  background-color: var(--vp-c-bg-soft);
+}
+
+.quest-sub-image {
+  display: block;
+  max-width: 100%;
+  max-height: 200px;
+  object-fit: contain;
 }
 @media (max-width: 640px) {
   .parts-grid {
