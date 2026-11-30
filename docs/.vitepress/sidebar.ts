@@ -102,7 +102,8 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     gameitem = true,
     virusbreeding = false,
     ta = false,
-    bugfrags = false
+    bugfrags = false,
+    roundguide = false
   } = config;
 
   const items: SidebarItem[] = [];
@@ -148,6 +149,7 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
   if (virusbreeding) items.push({ text: '飼養病毒', link: `${folderPath}/virus-breeding` });
   if (ta) items.push({ text: 'TA挑戰', link: `${folderPath}/ta` });
   if (bugfrags) items.push({ text: 'BUG碎片', link: `${folderPath}/bugfrags` });
+  if (roundguide) items.push({ text: '多周目注意事項', link: `${folderPath}/roundguide` });
 
   return items;
 }
@@ -196,6 +198,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           programs: true
         },
         chiptrade: false,
+        roundguide: true,
         chips: {
           standard: true,
           secret: true,

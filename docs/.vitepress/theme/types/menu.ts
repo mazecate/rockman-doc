@@ -33,4 +33,5 @@ export interface MenuConfig {
   virusbreeding?: boolean; // 病毒飼育
   ta?: boolean; // exe3 TA
   bugfrags?: boolean; // exe2 bugfrags
+  roundguide?: boolean; // exe4 周目回注意事項
 }

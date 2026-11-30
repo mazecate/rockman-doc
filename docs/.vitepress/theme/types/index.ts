@@ -13,3 +13,4 @@ export * from './virus-breeding';
 export * from './time-attack';
 export * from './bugFrag';
 export * from './game-item';
+export * from './mysteryGuide'

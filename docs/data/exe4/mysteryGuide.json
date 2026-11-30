@@ -1,0 +1,188 @@
+{
+  "series": "exe4",
+  "data": [
+    {
+      "id": "purple-mystery-data",
+      "type": "mystery",
+      "category": "purple",
+      "title": {
+        "zh": "紫色神秘資料",
+        "en": "Purple Mystery Data",
+        "ja": "紫のミステリーデータ"
+      },
+      "items": [
+        {
+          "area": { "zh": "秋原區域２", "en": "ACDC Area 2", "ja": "秋原エリア2" },
+          "run1": { "name": { "zh": "間歇泉 L", "en": "Geyser L", "ja": "カンケツセン L" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "都市區域１", "en": "Town Area 1", "ja": "タウンエリア1" },
+          "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "都市區域２ 下層", "en": "Town Area 2 (Lower)", "ja": "タウンエリア2 下層" },
+          "run1": { "name": { "zh": "盲目＊", "en": "Invisible ＊", "ja": "インビジブル ＊" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "都市區域３ 下層", "en": "Town Area 3 (Lower)", "ja": "タウンエリア3 下層" },
+          "run1": { "name": { "zh": "改裝劍Ｂ", "en": "Custom Sword B", "ja": "カスタムソード B" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "都市區域４", "en": "Town Area 4", "ja": "タウンエリア4" },
+          "run1": { "name": { "zh": "風神球拍 A", "en": "フウジンラケット A", "ja": "WindRack A" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "樂園區域２", "en": "Park Area 2", "ja": "パークエリア2" },
+          "run1": { "name": { "zh": "變化劍Ｖ", "en": "Variable Sword A", "ja": "バリアブルソード V" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "樂園區域３ 下層", "en": "Park Area 3 (Lower)", "ja": "パークエリア3 下層" },
+          "run1": { "name": { "zh": "色點＊", "en": "Color Point ＊", "ja": "カラーポイント ＊" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "雅吉納區域", "en": "Netopia Area", "ja": "アジーナエリア" },
+          "run1": { "name": { "zh": "竹槍 G", "en": "Bamboo Lance G", "ja": "バンブーランス G" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "夏羅區域", "en": "Sharo Area", "ja": "シャーロエリア" },
+          "run1": { "name": { "zh": "黑色炸彈 Z", "en": "Black Bomb Z", "ja": "ブラックボム Z" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "裏網路１", "en": "Undernet 1", "ja": "ウラインターネット1" },
+          "run1": { "name": { "zh": "招來蛇 M", "en": "Snake M", "ja": "カモンスネーク M" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
+          "run1": { "name": { "zh": "地藏像 O", "en": "オジゾウサン O", "ja": "Guardian O" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        }
+      ]
+    },
+    {
+      "id": "c-skateboard",
+      "type": "mystery",
+      "category": "skateboard",
+      "title": {
+        "zh": "C滑軌",
+        "en": "C-Slider",
+        "ja": "Cスライダー"
+      },
+      "items": [
+        {
+          "area": { "zh": "樂園區域２", "en": "Park Area 2", "ja": "パークエリア2" },
+          "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "樂園區域３", "en": "Park Area 3", "ja": "パークエリア3" },
+          "run1": { "name": { "zh": "MEGA資料1", "en": "Mega Folder 1", "ja": "メガフォルダ1" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "亞弗利克區域", "en": "Netfrica Area", "ja": "アッフリクエリア" },
+          "run1": { "name": { "zh": "叢林地帶", "en": "Jungle", "ja": "ジャングル" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "雅吉納區域", "en": "Netopia Area", "ja": "アジーナエリア" },
+          "run1": { "name": { "zh": "竹槍 G", "en": "Bamboo Lance G", "ja": "バンブーランス G" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
+          "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
+          "run1": { "name": { "zh": "改裝1", "en": "Custom 1", "ja": "カスタム1" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        }
+      ]
+    },
+    {
+      "id": "nebula-code",
+      "type": "mystery",
+      "category": "nebula",
+      "title": {
+        "zh": "星雲通行碼",
+        "en": "NebulaCd",
+        "ja": "ネビュラコード"
+      },
+      "items": [
+        {
+          "area": { "zh": "秋原區域１", "en": "ACDC Area 1", "ja": "秋原エリア1" },
+          "run1": { "name": { "zh": "BUG停止器", "en": "BugStopper", "ja": "バグストッパー" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "秋原區域３", "en": "ACDC Area 3", "ja": "秋原エリア3" },
+          "run1": { "name": { "zh": "嫉妒 J", "en": "Jealousy J", "ja": "ジェラシー J" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "亞美羅帕區域", "en": "Ameropa Area", "ja": "アメロッパエリア" },
+          "run1": { "name": { "zh": "超級裝甲", "en": "Super Armor", "ja": "スーパーアーマー" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        },
+        {
+          "area": { "zh": "夏羅區域", "en": "Sharo Area", "ja": "シャーロエリア" },
+          "run1": { "name": { "zh": "HP+200", "en": "HP+200", "ja": "HP+200" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+        }
+      ]
+    },
+    {
+      "id": "pa-combos",
+      "type": "pa",
+      "category": "pa",
+      "title": {
+        "zh": "PA組合",
+        "en": "Program Advances",
+        "ja": "プログラムアドバンス"
+      },
+      "items": [
+        {
+          "area": {
+            "zh": "秋原區域２",
+            "en": "ACDC Area 2",
+            "ja": "秋原エリア2"
+          },
+          "run1": { "name": [1, 5, 6, 7, 10, 13, 16, 19, 22] },
+          "run2": { "name": [] }
+        }
+      ]
+    }
+  ]
+}

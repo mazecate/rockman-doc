@@ -3,7 +3,7 @@
     <!-- <h2>{{ title }}</h2> -->
 
     <!-- 搜尋列 -->
-    <div class="search-box">
+    <div v-if="showSearchBar" class="search-box">
       <input
         v-model="searchQuery"
         type="text"
@@ -75,10 +75,12 @@ import type { PaItem, FormattedPaItem } from '../types'
 // Props 定義：使用 Vue 3.5+ 響應式解構與預設值
 const {
   title = 'Program Advance (P.A.) 圖鑑',
-  items = []
+  items = [],
+  showSearchBar = true
 } = defineProps<{
   title?: string
   items?: PaItem[]
+  showSearchBar?: boolean
 }>()
 
 /* 

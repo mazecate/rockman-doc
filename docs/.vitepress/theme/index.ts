@@ -20,6 +20,7 @@ import VirusBreeding from './components/VirusBreeding.vue'
 import TaCompetition from './components/TaCompetition.vue'
 import BugFragList from './components/BugFragList.vue'
 import GameItem from './components/GameItem.vue'
+import MysteryTable from './components/MysteryTable.vue'
 import './custom.css'
 
 export default {
@@ -45,5 +46,6 @@ export default {
     app.component('TaCompetition', TaCompetition)
     app.component('BugFragList', BugFragList)
     app.component('GameItem', GameItem)
+    app.component('MysteryTable', MysteryTable)
   }
 } satisfies Theme
