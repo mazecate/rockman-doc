@@ -344,9 +344,9 @@
   {
     "no": 20,
     "name": {
-      "zh": "布魯斯ＳＰ",
-      "en": "ProtoMSP",
-      "ja": "ブルースSP"
+      "zh": "布魯斯SP",
+      "en": "ProtoMan SP",
+      "ja": "ブルース SP"
     },
     "element": "劍",
     "damage": "???",
@@ -363,8 +363,8 @@
     "no": 21,
     "name": {
       "zh": "布魯斯DS",
-      "en": "ProtoMDS",
-      "ja": "ブルースDS"
+      "en": "ProtoMan DS",
+      "ja": "ブルース DS"
     },
     "element": "劍",
     "damage": "???",
@@ -381,7 +381,7 @@
     "no": 22,
     "name": {
       "zh": "數字人",
-      "en": "NumbrMan",
+      "en": "NumberMan",
       "ja": "ナンバーマン"
     },
     "element": "附加",
@@ -399,8 +399,8 @@
     "no": 23,
     "name": {
       "zh": "數字人SP",
-      "en": "NumbMnSP",
-      "ja": "ナンバーマンSP"
+      "en": "NumberMan SP",
+      "ja": "ナンバーマン SP"
     },
     "element": "附加",
     "damage": "???",
@@ -417,8 +417,8 @@
     "no": 24,
     "name": {
       "zh": "數字人DS",
-      "en": "NumbMnDS",
-      "ja": "ナンバーマンDS"
+      "en": "NumberMan DS",
+      "ja": "ナンバーマン DS"
     },
     "element": "附加",
     "damage": "???",
@@ -453,8 +453,8 @@
     "no": 26,
     "name": {
       "zh": "金屬人SP",
-      "en": "MetlMnSP",
-      "ja": "メタルマンSP"
+      "en": "MetalMan SP",
+      "ja": "メタルマン SP"
     },
     "element": "破壞",
     "damage": "???",
@@ -471,8 +471,8 @@
     "no": 27,
     "name": {
       "zh": "金屬人DS",
-      "en": "MetlMnDS",
-      "ja": "メタルマンDS"
+      "en": "MetalMan DS",
+      "ja": "メタルマン DS"
     },
     "element": "破壞",
     "damage": "???",
@@ -507,8 +507,8 @@
     "no": 29,
     "name": {
       "zh": "廢鐵人SP",
-      "en": "JunkMnSP",
-      "ja": "ジャンクマンSP"
+      "en": "JunkMan SP",
+      "ja": "ジャンクマン SP"
     },
     "element": "置物",
     "damage": "???",
@@ -525,8 +525,8 @@
     "no": 30,
     "name": {
       "zh": "廢鐵人DS",
-      "en": "JunkMnDS",
-      "ja": "ジャンクマンDS"
+      "en": "JunkMan DS",
+      "ja": "ジャンクマン DS"
     },
     "element": "置物",
     "damage": "???",
@@ -561,8 +561,8 @@
     "no": 32,
     "name": {
       "zh": "水人SP",
-      "en": "AquaMnSP",
-      "ja": "アクアマンSP"
+      "en": "AquaMan SP",
+      "ja": "アクアマン SP"
     },
     "element": "水",
     "damage": "???",
@@ -579,8 +579,8 @@
     "no": 33,
     "name": {
       "zh": "水人DS",
-      "en": "AquaMnDS",
-      "ja": "アクアマンDS"
+      "en": "AquaMan DS",
+      "ja": "アクアマン DS"
     },
     "element": "水",
     "damage": "???",
@@ -615,8 +615,8 @@
     "no": 35,
     "name": {
       "zh": "木頭人SP",
-      "en": "WoodMnSP",
-      "ja": "ウッドマンSP"
+      "en": "WoodMan SP",
+      "ja": "ウッドマン SP"
     },
     "element": "木",
     "damage": "???",
@@ -633,8 +633,8 @@
     "no": 36,
     "name": {
       "zh": "木頭人DS",
-      "en": "WoodMnDS",
-      "ja": "ウッドマンDS"
+      "en": "WoodMan DS",
+      "ja": "ウッドマン DS"
     },
     "element": "木",
     "damage": "???",
@@ -669,8 +669,8 @@
     "no": 38,
     "name": {
       "zh": "陀螺人SP",
-      "en": "TopMnSP",
-      "ja": "タップマンSP"
+      "en": "TopMan SP",
+      "ja": "タップマン SP"
     },
     "element": "破壞",
     "damage": "???",
@@ -687,8 +687,8 @@
     "no": 39,
     "name": {
       "zh": "陀螺人DS",
-      "en": "TopMnDS",
-      "ja": "タップマンDS"
+      "en": "TopMan DS",
+      "ja": "タップマン DS"
     },
     "element": "破壞",
     "damage": "???",
@@ -723,8 +723,8 @@
     "no": 41,
     "name": {
       "zh": "火槍人SP",
-      "en": "BurnMnSP",
-      "ja": "バーナーマンSP"
+      "en": "BurnMan SP",
+      "ja": "バーナーマン SP"
     },
     "element": "火",
     "damage": "???",
@@ -741,8 +741,8 @@
     "no": 42,
     "name": {
       "zh": "火槍人DS",
-      "en": "BurnMnDS",
-      "ja": "バーナーマンDS"
+      "en": "BurnMan DS",
+      "ja": "バーナーマン DS"
     },
     "element": "火",
     "damage": "???",
@@ -777,8 +777,8 @@
     "no": 44,
     "name": {
       "zh": "寒冷人SP",
-      "en": "ColdMnSP",
-      "ja": "コールドマンSP"
+      "en": "ColdMan SP",
+      "ja": "コールドマン SP"
     },
     "element": "水",
     "damage": "???",
@@ -795,8 +795,8 @@
     "no": 45,
     "name": {
       "zh": "寒冷人DS",
-      "en": "ColdMnDS",
-      "ja": "コールドマンDS"
+      "en": "ColdMan DS",
+      "ja": "コールドマン DS"
     },
     "element": "水",
     "damage": "???",
@@ -831,8 +831,8 @@
     "no": 47,
     "name": {
       "zh": "火花人SP",
-      "en": "SprkMnSP",
-      "ja": "スパークマンSP"
+      "en": "SparkMan SP",
+      "ja": "スパークマン SP"
     },
     "element": "電",
     "damage": "???",
@@ -849,8 +849,8 @@
     "no": 48,
     "name": {
       "zh": "火花人DS",
-      "en": "SprkMnDS",
-      "ja": "スパークマンDS"
+      "en": "SparkMan DS",
+      "ja": "スパークマン DS"
     },
     "element": "電",
     "damage": "???",
@@ -885,8 +885,8 @@
     "no": 50,
     "name": {
       "zh": "陰暗人SP",
-      "en": "ShadMnSP",
-      "ja": "シェードマンSP"
+      "en": "ShadeMan SP",
+      "ja": "シェードマン SP"
     },
     "element": "無",
     "damage": "???",
@@ -903,8 +903,8 @@
     "no": 51,
     "name": {
       "zh": "陰暗人DS",
-      "en": "ShadMnDS",
-      "ja": "シェードマンDS"
+      "en": "ShadeMan DS",
+      "ja": "シェードマン DS"
     },
     "element": "無",
     "damage": "???",
@@ -939,8 +939,8 @@
     "no": 53,
     "name": {
       "zh": "雷射人SP",
-      "en": "LasrMnSP",
-      "ja": "レーザーマンSP"
+      "en": "LaserMan SP",
+      "ja": "レーザーマン SP"
     },
     "element": "無",
     "damage": "???",
@@ -957,8 +957,8 @@
     "no": 54,
     "name": {
       "zh": "雷射人DS",
-      "en": "LasrMnDS",
-      "ja": "レーザーマンDS"
+      "en": "LaserMan DS",
+      "ja": "レーザーマン DS"
     },
     "element": "無",
     "damage": "???",
@@ -993,8 +993,8 @@
     "no": 56,
     "name": {
       "zh": "劍道人SP",
-      "en": "KendMnSP",
-      "ja": "ケンドーマンSP"
+      "en": "KendoMan SP",
+      "ja": "ケンドーマン SP"
     },
     "element": "無",
     "damage": "???",
@@ -1011,8 +1011,8 @@
     "no": 57,
     "name": {
       "zh": "劍道人DS",
-      "en": "KendMnDS",
-      "ja": "ケンドーマンDS"
+      "en": "KendoMan DS",
+      "ja": "ケンドーマン DS"
     },
     "element": "無",
     "damage": "???",
@@ -1047,8 +1047,8 @@
     "no": 59,
     "name": {
       "zh": "影像人SP",
-      "en": "VideMnSP",
-      "ja": "ビデオマンSP"
+      "en": "VideoMan SP",
+      "ja": "ビデオマン SP"
     },
     "element": "無",
     "damage": "???",
@@ -1065,8 +1065,8 @@
     "no": 60,
     "name": {
       "zh": "影像人DS",
-      "en": "VideMnDS",
-      "ja": "ビデオマンDS"
+      "en": "VideoMan DS",
+      "ja": "ビデオマン DS"
     },
     "element": "無",
     "damage": "???",
