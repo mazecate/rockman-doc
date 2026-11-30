@@ -1,0 +1,1082 @@
+[
+  {
+    "no": 1,
+    "name": {
+      "zh": "超級火神砲",
+      "en": "SuprVulc",
+      "ja": "スーパーバルカン"
+    },
+    "element": "無",
+    "damage": "10",
+    "rarity": 4,
+    "capacity": "75 MB",
+    "description": {
+      "zh": "充滿威脅的12連發火神砲！",
+      "en": "12-shot vulcan cannon",
+      "ja": ""
+    },
+    "codes": ["V"]
+  },
+  {
+    "no": 2,
+    "name": {
+      "zh": "NEO變化",
+      "en": "NeoVari",
+      "ja": "ネオバリアブル"
+    },
+    "element": "劍",
+    "damage": "240",
+    "rarity": 5,
+    "capacity": "74 MB",
+    "description": {
+      "zh": "能自由變化的戰術劍進階版",
+      "en": "A magical shifting sword",
+      "ja": ""
+    },
+    "codes": ["N"]
+  },
+  {
+    "no": 3,
+    "name": {
+      "zh": "流星群",
+      "en": "ShotStar",
+      "ja": "リュウセイグン"
+    },
+    "element": "火",
+    "damage": "40",
+    "rarity": 5,
+    "capacity": "73 MB",
+    "description": {
+      "zh": "在敵人區域降下無數流星！",
+      "en": "Drop many meteor on enmy area",
+      "ja": ""
+    },
+    "codes": ["R"]
+  },
+  {
+    "no": 4,
+    "name": {
+      "zh": "神之鎚",
+      "en": "GodHammr",
+      "ja": "ゴッドハンマー"
+    },
+    "element": "置物",
+    "damage": "250",
+    "rarity": 4,
+    "capacity": "68 MB",
+    "description": {
+      "zh": "在正前方的格子放置不論敵我都會攻擊的石像",
+      "en": "Places a stone statue",
+      "ja": ""
+    },
+    "codes": ["G"]
+  },
+  {
+    "no": 5,
+    "name": {
+      "zh": "地藏像",
+      "en": "Guardian",
+      "ja": "オジゾウサン"
+    },
+    "element": "置物",
+    "damage": "200",
+    "rarity": 4,
+    "capacity": "64 MB",
+    "description": {
+      "zh": "在正前方的格子放置不能破壞的地藏像",
+      "en": "Statue retaliate when hit",
+      "ja": ""
+    },
+    "codes": ["O"]
+  },
+  {
+    "no": 6,
+    "name": {
+      "zh": "嫉妒",
+      "en": "Jealousy",
+      "ja": "ジェラシー"
+    },
+    "element": "無",
+    "damage": "80",
+    "rarity": 4,
+    "capacity": "35 MB",
+    "description": {
+      "zh": "對持有晶片的敵人依晶片枚數給予傷害",
+      "en": "More chip mean more damage",
+      "ja": ""
+    },
+    "codes": ["J"]
+  },
+  {
+    "no": 7,
+    "name": {
+      "zh": "BUG鏈",
+      "en": "BugChain",
+      "ja": "バグチェーン"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "59 MB",
+    "description": {
+      "zh": "將目前發生在身上的BUG狀態傳染給對方！",
+      "en": "Fires bugs into enmy area",
+      "ja": ""
+    },
+    "codes": ["C", "*"]
+  },
+  {
+    "no": 8,
+    "name": {
+      "zh": "BUG修正",
+      "en": "BugFix",
+      "ja": "バグシュウセイ"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "62 MB",
+    "description": {
+      "zh": "修正並移除領航員的BUG狀態",
+      "en": "Repairs & removes bugs",
+      "ja": ""
+    },
+    "codes": ["B", "*"]
+  },
+  {
+    "no": 9,
+    "name": {
+      "zh": "量表全滿",
+      "en": "FullCust",
+      "ja": "フルカスタム"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "45 MB",
+    "description": {
+      "zh": "瞬間集滿改裝計量表！",
+      "en": "CustGauge instantly refills",
+      "ja": ""
+    },
+    "codes": ["*"]
+  },
+  {
+    "no": 10,
+    "name": {
+      "zh": "夢之靈",
+      "en": "LifeAura",
+      "ja": "ドリームオーラ"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 5,
+    "capacity": "70 MB",
+    "description": {
+      "zh": "施展靈光將低於200的攻擊無效化",
+      "en": "Repels all attck under 200",
+      "ja": ""
+    },
+    "codes": ["D"]
+  },
+  {
+    "no": 11,
+    "name": {
+      "zh": "聖殿",
+      "en": "Snctuary",
+      "ja": "サンクチュアリ"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "62 MB",
+    "description": {
+      "zh": "將自身區域的所有格子轉化為神聖地面！",
+      "en": "Chng all own panel to holy",
+      "ja": ""
+    },
+    "codes": ["S"]
+  },
+  {
+    "no": 12,
+    "name": {
+      "zh": "攻擊＋30",
+      "en": "Atk+30",
+      "ja": "アタック＋30"
+    },
+    "element": "附加",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "66 MB",
+    "description": {
+      "zh": "選在攻擊晶片之後攻擊力＋30",
+      "en": "+30 for selected atk chip",
+      "ja": ""
+    },
+    "codes": ["*"]
+  },
+  {
+    "no": 13,
+    "name": {
+      "zh": "雙重點數",
+      "en": "DblPoint",
+      "ja": "ダブルポイント"
+    },
+    "element": "附加",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "50 MB",
+    "description": {
+      "zh": "犧牲自身區域將下一個晶片的攻擊力＋20",
+      "en": "+20 for next chip attack",
+      "ja": ""
+    },
+    "codes": ["*"]
+  },
+  {
+    "no": 14,
+    "name": {
+      "zh": "妖刀村正",
+      "en": "Muramasa",
+      "ja": "ムラマサブレード"
+    },
+    "element": "劍",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "81 MB",
+    "description": {
+      "zh": "暗黑晶片！將減少的HP轉化為攻擊力",
+      "en": "EvilChip! Power = HP lost",
+      "ja": ""
+    },
+    "codes": ["M"]
+  },
+  {
+    "no": 15,
+    "name": {
+      "zh": "毒氣阿努比斯",
+      "en": "Anubis",
+      "ja": "ポイズンアヌビス"
+    },
+    "element": "置物",
+    "damage": "-",
+    "rarity": 5,
+    "capacity": "86 MB",
+    "description": {
+      "zh": "暗黑晶片！放置阿努比斯像產生毒氣",
+      "en": "EvilChip! Anubis poisons",
+      "ja": ""
+    },
+    "codes": ["A"]
+  },
+  {
+    "no": 16,
+    "name": {
+      "zh": "黑暗元素",
+      "en": "ElemDark",
+      "ja": "エレメントダーク"
+    },
+    "element": "無",
+    "damage": "220",
+    "rarity": 4,
+    "capacity": "38 MB",
+    "description": {
+      "zh": "暗黑晶片！在毒沼上威力提升！",
+      "en": "EvilChip! Powerful over swamp",
+      "ja": ""
+    },
+    "codes": ["E"]
+  },
+  {
+    "no": 17,
+    "name": {
+      "zh": "黑色尾翼",
+      "en": "BlakWing",
+      "ja": "ブラックウイング"
+    },
+    "element": "無",
+    "damage": "20",
+    "rarity": 4,
+    "capacity": "58 MB",
+    "description": {
+      "zh": "暗黑晶片！從敵方區域的上方發動黑色羽翼攻擊！",
+      "en": "EvilChip! Wings descend",
+      "ja": ""
+    },
+    "codes": ["W"]
+  },
+  {
+    "no": 18,
+    "name": {
+      "zh": "黑暗線",
+      "en": "DrkLine",
+      "ja": "ダークライン"
+    },
+    "element": "無",
+    "damage": "-",
+    "rarity": 4,
+    "capacity": "59 MB",
+    "description": {
+      "zh": "讓自身所處的那一列都轉換成黑暗洞！",
+      "en": "Turns all rows into Holes",
+      "ja": ""
+    },
+    "codes": ["L", "*"]
+  },
+  {
+    "no": 19,
+    "name": {
+      "zh": "布魯斯",
+      "en": "ProtoMan",
+      "ja": "ブルース"
+    },
+    "element": "劍",
+    "damage": "100",
+    "rarity": 4,
+    "capacity": "28 MB",
+    "description": {
+      "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
+      "en": "Rush up to enemy and slice",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 20,
+    "name": {
+      "zh": "布魯斯ＳＰ",
+      "en": "ProtoMSP",
+      "ja": "ブルースSP"
+    },
+    "element": "劍",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
+      "en": "Rush up to enemy and slice",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 21,
+    "name": {
+      "zh": "布魯斯DS",
+      "en": "ProtoMDS",
+      "ja": "ブルースDS"
+    },
+    "element": "劍",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
+      "en": "Rush up to enemy and slice",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 22,
+    "name": {
+      "zh": "數字人",
+      "en": "NumbrMan",
+      "ja": "ナンバーマン"
+    },
+    "element": "附加",
+    "damage": "30",
+    "rarity": 4,
+    "capacity": "33 MB",
+    "description": {
+      "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
+      "en": "Bomb 3 ahead! Hits 9sq",
+      "ja": ""
+    },
+    "codes": ["N"]
+  },
+  {
+    "no": 23,
+    "name": {
+      "zh": "數字人SP",
+      "en": "NumbMnSP",
+      "ja": "ナンバーマンSP"
+    },
+    "element": "附加",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
+      "en": "Bomb 3 ahead! Hits 9sq",
+      "ja": ""
+    },
+    "codes": ["N"]
+  },
+  {
+    "no": 24,
+    "name": {
+      "zh": "數字人DS",
+      "en": "NumbMnDS",
+      "ja": "ナンバーマンDS"
+    },
+    "element": "附加",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
+      "en": "Bomb 3 ahead! Hits 9sq",
+      "ja": ""
+    },
+    "codes": ["N"]
+  },
+  {
+    "no": 25,
+    "name": {
+      "zh": "金屬人",
+      "en": "MetalMan",
+      "ja": "メタルマン"
+    },
+    "element": "破壞",
+    "damage": "160",
+    "rarity": 4,
+    "capacity": "",
+    "description": {
+      "zh": "對面前的1格揮出鋼鐵之拳！",
+      "en": "Iron fist crushes 1sq ahead",
+      "ja": ""
+    },
+    "codes": ["M"]
+  },
+  {
+    "no": 26,
+    "name": {
+      "zh": "金屬人SP",
+      "en": "MetlMnSP",
+      "ja": "メタルマンSP"
+    },
+    "element": "破壞",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "對面前的1格揮出鋼鐵之拳！",
+      "en": "Iron fist crushes 1sq ahead",
+      "ja": ""
+    },
+    "codes": ["M"]
+  },
+  {
+    "no": 27,
+    "name": {
+      "zh": "金屬人DS",
+      "en": "MetlMnDS",
+      "ja": "メタルマンDS"
+    },
+    "element": "破壞",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "對面前的1格揮出鋼鐵之拳！",
+      "en": "Iron fist crushes 1sq ahead",
+      "ja": ""
+    },
+    "codes": ["M"]
+  },
+  {
+    "no": 28,
+    "name": {
+      "zh": "廢鐵人",
+      "en": "JunkMan",
+      "ja": "ジャンクマン"
+    },
+    "element": "置物",
+    "damage": "100",
+    "rarity": 4,
+    "capacity": "80 MB",
+    "description": {
+      "zh": "讓場上的物體浮起飛向敵人攻擊！",
+      "en": "Throw any objects on field",
+      "ja": ""
+    },
+    "codes": ["J"]
+  },
+  {
+    "no": 29,
+    "name": {
+      "zh": "廢鐵人SP",
+      "en": "JunkMnSP",
+      "ja": "ジャンクマンSP"
+    },
+    "element": "置物",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "讓場上的物體浮起飛向敵人攻擊！",
+      "en": "Throw any objects on field",
+      "ja": ""
+    },
+    "codes": ["J"]
+  },
+  {
+    "no": 30,
+    "name": {
+      "zh": "廢鐵人DS",
+      "en": "JunkMnDS",
+      "ja": "ジャンクマンDS"
+    },
+    "element": "置物",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "讓場上的物體浮起飛向敵人攻擊！",
+      "en": "Throw any objects on field",
+      "ja": ""
+    },
+    "codes": ["J"]
+  },
+  {
+    "no": 31,
+    "name": {
+      "zh": "水人",
+      "en": "AquaMan",
+      "ja": "アクアマン"
+    },
+    "element": "水",
+    "damage": "70",
+    "rarity": 4,
+    "capacity": "41 MB",
+    "description": {
+      "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
+      "en": "Water Gun sprays 2sq ahead",
+      "ja": ""
+    },
+    "codes": ["A"]
+  },
+  {
+    "no": 32,
+    "name": {
+      "zh": "水人SP",
+      "en": "AquaMnSP",
+      "ja": "アクアマンSP"
+    },
+    "element": "水",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "63 MB",
+    "description": {
+      "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
+      "en": "Water Gun sprays 2sq ahead",
+      "ja": ""
+    },
+    "codes": ["A"]
+  },
+  {
+    "no": 33,
+    "name": {
+      "zh": "水人DS",
+      "en": "AquaMnDS",
+      "ja": "アクアマンDS"
+    },
+    "element": "水",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "63 MB",
+    "description": {
+      "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
+      "en": "Water Gun sprays 2sq ahead",
+      "ja": ""
+    },
+    "codes": ["A"]
+  },
+  {
+    "no": 34,
+    "name": {
+      "zh": "木頭人",
+      "en": "WoodMan",
+      "ja": "ウッドマン"
+    },
+    "element": "木",
+    "damage": "130",
+    "rarity": 4,
+    "capacity": "50 MB",
+    "description": {
+      "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
+      "en": "WoodTowr pierce to enmy area",
+      "ja": ""
+    },
+    "codes": ["W"]
+  },
+  {
+    "no": 35,
+    "name": {
+      "zh": "木頭人SP",
+      "en": "WoodMnSP",
+      "ja": "ウッドマンSP"
+    },
+    "element": "木",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
+      "en": "WoodTowr pierce to enmy area",
+      "ja": ""
+    },
+    "codes": ["W"]
+  },
+  {
+    "no": 36,
+    "name": {
+      "zh": "木頭人DS",
+      "en": "WoodMnDS",
+      "ja": "ウッドマンDS"
+    },
+    "element": "木",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "",
+    "description": {
+      "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
+      "en": "WoodTowr pierce to enmy area",
+      "ja": ""
+    },
+    "codes": ["W"]
+  },
+  {
+    "no": 37,
+    "name": {
+      "zh": "陀螺人",
+      "en": "TopMan",
+      "ja": "タップマン"
+    },
+    "element": "破壞",
+    "damage": "20",
+    "rarity": 4,
+    "capacity": "54 MB",
+    "description": {
+      "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
+      "en": "Attck hit 3 panels ahead",
+      "ja": ""
+    },
+    "codes": ["T"]
+  },
+  {
+    "no": 38,
+    "name": {
+      "zh": "陀螺人SP",
+      "en": "TopMnSP",
+      "ja": "タップマンSP"
+    },
+    "element": "破壞",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "71 MB",
+    "description": {
+      "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
+      "en": "Attck hit 3 panels ahead",
+      "ja": ""
+    },
+    "codes": ["T"]
+  },
+  {
+    "no": 39,
+    "name": {
+      "zh": "陀螺人DS",
+      "en": "TopMnDS",
+      "ja": "タップマンDS"
+    },
+    "element": "破壞",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "71 MB",
+    "description": {
+      "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
+      "en": "Attck hit 3 panels ahead",
+      "ja": ""
+    },
+    "codes": ["T"]
+  },
+  {
+    "no": 40,
+    "name": {
+      "zh": "火槍人",
+      "en": "BurnMan",
+      "ja": "バーナーマン"
+    },
+    "element": "火",
+    "damage": "60",
+    "rarity": 4,
+    "capacity": "46 MB",
+    "description": {
+      "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
+      "en": "3-direct burnr fry 2 ahead!",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 41,
+    "name": {
+      "zh": "火槍人SP",
+      "en": "BurnMnSP",
+      "ja": "バーナーマンSP"
+    },
+    "element": "火",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "69 MB",
+    "description": {
+      "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
+      "en": "3-direct burnr fry 2 ahead!",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 42,
+    "name": {
+      "zh": "火槍人DS",
+      "en": "BurnMnDS",
+      "ja": "バーナーマンDS"
+    },
+    "element": "火",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "69 MB",
+    "description": {
+      "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
+      "en": "3-direct burnr fry 2 ahead!",
+      "ja": ""
+    },
+    "codes": ["B"]
+  },
+  {
+    "no": 43,
+    "name": {
+      "zh": "寒冷人",
+      "en": "ColdMan",
+      "ja": "コールドマン"
+    },
+    "element": "水",
+    "damage": "100",
+    "rarity": 4,
+    "capacity": "53 MB",
+    "description": {
+      "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
+      "en": "Ices over all and slides!",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 44,
+    "name": {
+      "zh": "寒冷人SP",
+      "en": "ColdMnSP",
+      "ja": "コールドマンSP"
+    },
+    "element": "水",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "72 MB",
+    "description": {
+      "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
+      "en": "Ices over all and slides!",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 45,
+    "name": {
+      "zh": "寒冷人DS",
+      "en": "ColdMnDS",
+      "ja": "コールドマンDS"
+    },
+    "element": "水",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "72 MB",
+    "description": {
+      "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
+      "en": "Ices over all and slides!",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 46,
+    "name": {
+      "zh": "火花人",
+      "en": "SparkMan",
+      "ja": "スパークマン"
+    },
+    "element": "電",
+    "damage": "70",
+    "rarity": 4,
+    "capacity": "55 MB",
+    "description": {
+      "zh": "向前方釋放火花波浪！將對手盲目",
+      "en": "SparkWave blinds enemy!",
+      "ja": ""
+    },
+    "codes": ["S"]
+  },
+  {
+    "no": 47,
+    "name": {
+      "zh": "火花人SP",
+      "en": "SprkMnSP",
+      "ja": "スパークマンSP"
+    },
+    "element": "電",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "77 MB",
+    "description": {
+      "zh": "向前方釋放火花波浪！將對手盲目",
+      "en": "SparkWave blinds enemy!",
+      "ja": ""
+    },
+    "codes": ["S"]
+  },
+  {
+    "no": 48,
+    "name": {
+      "zh": "火花人DS",
+      "en": "SprkMnDS",
+      "ja": "スパークマンDS"
+    },
+    "element": "電",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "77 MB",
+    "description": {
+      "zh": "向前方釋放火花波浪！將對手盲目",
+      "en": "SparkWave blinds enemy!",
+      "ja": ""
+    },
+    "codes": ["S"]
+  },
+  {
+    "no": 49,
+    "name": {
+      "zh": "陰暗人",
+      "en": "ShadeMan",
+      "ja": "シェードマン"
+    },
+    "element": "無",
+    "damage": "120",
+    "rarity": 4,
+    "capacity": "73 MB",
+    "description": {
+      "zh": "使出放射狀超音波攻擊破壞音波！",
+      "en": "CrshNoise attck all direction",
+      "ja": ""
+    },
+    "codes": ["X"]
+  },
+  {
+    "no": 50,
+    "name": {
+      "zh": "陰暗人SP",
+      "en": "ShadMnSP",
+      "ja": "シェードマンSP"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "88 MB",
+    "description": {
+      "zh": "使出放射狀超音波攻擊破壞音波！",
+      "en": "CrshNoise attck all direction",
+      "ja": ""
+    },
+    "codes": ["X"]
+  },
+  {
+    "no": 51,
+    "name": {
+      "zh": "陰暗人DS",
+      "en": "ShadMnDS",
+      "ja": "シェードマンDS"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "88 MB",
+    "description": {
+      "zh": "使出放射狀超音波攻擊破壞音波！",
+      "en": "CrshNoise attck all direction",
+      "ja": ""
+    },
+    "codes": ["X"]
+  },
+  {
+    "no": 52,
+    "name": {
+      "zh": "雷射人",
+      "en": "LaserMan",
+      "ja": "レーザーマン"
+    },
+    "element": "無",
+    "damage": "100",
+    "rarity": 4,
+    "capacity": "60 MB",
+    "description": {
+      "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
+      "en": "A laser pierces 1 thru!",
+      "ja": ""
+    },
+    "codes": ["L"]
+  },
+  {
+    "no": 53,
+    "name": {
+      "zh": "雷射人SP",
+      "en": "LasrMnSP",
+      "ja": "レーザーマンSP"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "80 MB",
+    "description": {
+      "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
+      "en": "A laser pierces 1 thru!",
+      "ja": ""
+    },
+    "codes": ["L"]
+  },
+  {
+    "no": 54,
+    "name": {
+      "zh": "雷射人DS",
+      "en": "LasrMnDS",
+      "ja": "レーザーマンDS"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "80 MB",
+    "description": {
+      "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
+      "en": "A laser pierces 1 thru!",
+      "ja": ""
+    },
+    "codes": ["L"]
+  },
+  {
+    "no": 55,
+    "name": {
+      "zh": "劍道人",
+      "en": "KendoMan",
+      "ja": "ケンドーマン"
+    },
+    "element": "無",
+    "damage": "70",
+    "rarity": 4,
+    "capacity": "45 MB",
+    "description": {
+      "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
+      "en": "Attck hit an enemy in front",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 56,
+    "name": {
+      "zh": "劍道人SP",
+      "en": "KendMnSP",
+      "ja": "ケンドーマンSP"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "80 MB",
+    "description": {
+      "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
+      "en": "Attck hit an enemy in front",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 57,
+    "name": {
+      "zh": "劍道人DS",
+      "en": "KendMnDS",
+      "ja": "ケンドーマンDS"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "80 MB",
+    "description": {
+      "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
+      "en": "Attck hit an enemy in front",
+      "ja": ""
+    },
+    "codes": ["K"]
+  },
+  {
+    "no": 58,
+    "name": {
+      "zh": "影像人",
+      "en": "VideoMan",
+      "ja": "ビデオマン"
+    },
+    "element": "無",
+    "damage": "25",
+    "rarity": 4,
+    "capacity": "44 MB",
+    "description": {
+      "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
+      "en": "Attack tape slam 2.5 in",
+      "ja": ""
+    },
+    "codes": ["V"]
+  },
+  {
+    "no": 59,
+    "name": {
+      "zh": "影像人SP",
+      "en": "VideMnSP",
+      "ja": "ビデオマンSP"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "67 MB",
+    "description": {
+      "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
+      "en": "Attack tape slam 2.5 in",
+      "ja": ""
+    },
+    "codes": ["V"]
+  },
+  {
+    "no": 60,
+    "name": {
+      "zh": "影像人DS",
+      "en": "VideMnDS",
+      "ja": "ビデオマンDS"
+    },
+    "element": "無",
+    "damage": "???",
+    "rarity": 5,
+    "capacity": "67 MB",
+    "description": {
+      "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
+      "en": "Attack tape slam 2.5 in",
+      "ja": ""
+    },
+    "codes": ["V"]
+  }
+]
