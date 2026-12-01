@@ -12,6 +12,7 @@ outline: [2]
 **路線**：**裏網絡4** -> **裏網絡5**
 ::: tip 條件
 1. 集齊 6 種靈魂共鳴
+<br><img src="/images/exe4/story/undernet_4_soul_door.webp" alt="6種靈魂" class="wt-img" />
 :::
 
 ### 開啟佛魯迪之門

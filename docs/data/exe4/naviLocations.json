@@ -583,7 +583,7 @@
     ]
   },
   {
-    "name": "疾風人",
+    "name": "風人",
     "nameEn": "Windman",
     "nameJp": "ウインドマン",
     "gameVersion": "紅太陽",
@@ -599,27 +599,27 @@
       },
       {
         "versionType": "V2",
-        "location": "雅吉納區域區域",
+        "location": "雅吉納區域",
         "locationImage": "",
-        "locationEn": "Ajina Area",
+        "locationEn": "YumLand Area",
         "locationJp": "アジーナエリア",
         "isRandom": false,
         "note": ""
       },
       {
         "versionType": "V3",
-        "location": "雅吉納區域區域",
+        "location": "雅吉納區域",
         "locationImage": "",
-        "locationEn": "Ajina Area",
+        "locationEn": "YumLand Area",
         "locationJp": "アジーナエリア",
         "isRandom": true,
         "note": ""
       },
       {
         "versionType": "SP",
-        "location": "雅吉納區域區域",
+        "location": "雅吉納區域",
         "locationImage": "",
-        "locationEn": "Ajina Area",
+        "locationEn": "YumLand Area",
         "locationJp": "アジーナエリア",
         "isRandom": true,
         "note": ""
