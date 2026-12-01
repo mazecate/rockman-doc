@@ -14,10 +14,10 @@
             <table class="mystery-table">
               <thead>
                 <tr>
-                  <th>地區</th>
-                  <th>第一周目</th>
-                  <th>第二周目</th>
-                  <th>第三周目</th>
+                  <th>地點</th>
+                  <th>一周目</th>
+                  <th>二周目</th>
+                  <th>三周目</th>
                 </tr>
               </thead>
               <tbody>
