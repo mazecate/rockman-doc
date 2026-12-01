@@ -1,0 +1,736 @@
+{
+  "series": "exe3",
+  "data": [
+    {
+      "id": "exe3-item-001",
+      "name": {
+        "zh": "PET",
+        "en": "PET",
+        "ja": "PET"
+      },
+      "description": {
+        "zh": "這是熱斗的攜帶型終端機，我目前被安裝在這個PET中",
+        "en": "This is Netto's portable terminal. I'm currently installed\nin this PET.",
+        "ja": "これは熱斗の携帯型端末、僕は今このPETにインストールされている"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-002",
+      "name": {
+        "zh": "陽傘",
+        "en": "Parasol",
+        "ja": "日傘"
+      },
+      "description": {
+        "zh": "這是用最新的技術及素材所製作出來的陽傘！可以阻絕任何光線喔",
+        "en": "A parasol made with the latest technology\nand materials! It can block any light!",
+        "ja": "最新の技術と素材で作られた日傘！どんな光線も遮断できるよ"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-003",
+      "name": {
+        "zh": "備用PET",
+        "en": "Spare PET",
+        "ja": "予備PET"
+      },
+      "description": {
+        "zh": "這是一個備用PET，當你的主要PET故障時就可以使用它喔",
+        "en": "This is a spare PET, When your main PET breaks down, you can use this.",
+        "ja": "これは予備のPET、メインのPETが故障したとき使うことができるよ"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-004",
+      "name": {
+        "zh": "破碎針",
+        "en": "Breaking Needle",
+        "ja": "破砕針"
+      },
+      "description": {
+        "zh": "這是唯一可以擊破泡沫人所建構出來的泡沫門的工具",
+        "en": "The only tool that can break the bubble door built by BubbleMan.",
+        "ja": "バブルマンが作り出したバブルドアを壊せる唯一の道具"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-005",
+      "name": {
+        "zh": "PET保護殼",
+        "en": "PET Protective Case",
+        "ja": "PET保護ケース"
+      },
+      "description": {
+        "zh": "這個是爸爸拿給我的PET的，保護殼堅固到連大象踩過都沒問題",
+        "en": "This is the PET protective case, Dad gave me, So sturdy even an elephant stepping on it is fine.",
+        "ja": "これはパパがくれた、PETの保護ケース象が踏んでも大丈夫なほど頑丈だ"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-006",
+      "name": {
+        "zh": "勝利資料",
+        "en": "Victory Data",
+        "ja": "勝利のデータ"
+      },
+      "description": {
+        "zh": "只要有人得到這個資料就可以在N1大賽第1輪比賽中勝出",
+        "en": "Whoever gets this data can win the first round of the N1 Grand Prix.",
+        "ja": "このデータを手に入れた人はN1グランプリの第1回戦で勝つことができる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-007",
+      "name": {
+        "zh": "裏之信物",
+        "en": "Secret Token",
+        "ja": "裏の信物"
+      },
+      "description": {
+        "zh": "這個看起來像是可以通往某處的通行證。。不知為何，我感覺到一股邪惡的力量",
+        "en": "This looks like a pass to somewhere...For some reason, I sense an evil power.",
+        "ja": "これはどこかへ通じる通行証のようだ…なぜか邪悪な力を感じる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-008",
+      "name": {
+        "zh": "地下室的鑰匙",
+        "en": "Basement Key",
+        "ja": "地下室の鍵"
+      },
+      "description": {
+        "zh": "這把鑰匙可以開啟通往灣岸醫院地下室的門",
+        "en": "This key can openthe door to the basement of Wangan Hospital.",
+        "ja": "この鍵は湾岸病院の地下室へのドアを開けることができる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-009",
+      "name": {
+        "zh": "裏排名10",
+        "en": "Secret Rank 10",
+        "ja": "裏ランキング10"
+      },
+      "description": {
+        "zh": "這是裏排名第10的證明資料！",
+        "en": "Proof data that you are Secret Rank 10!",
+        "ja": "裏ランキング第10位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-010",
+      "name": {
+        "zh": "裏排名9",
+        "en": "Secret Rank 9",
+        "ja": "裏ランキング9"
+      },
+      "description": {
+        "zh": "這是裏排名第9的證明資料！",
+        "en": "Proof data that you are Secret Rank 9!",
+        "ja": "裏ランキング第9位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-011",
+      "name": {
+        "zh": "裏排名8",
+        "en": "Secret Rank 8",
+        "ja": "裏ランキング8"
+      },
+      "description": {
+        "zh": "這是裏排名第8的證明資料！",
+        "en": "Proof data that you are Secret Rank 8!",
+        "ja": "裏ランキング第8位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-012",
+      "name": {
+        "zh": "裏排名7",
+        "en": "Secret Rank 7",
+        "ja": "裏ランキング7"
+      },
+      "description": {
+        "zh": "這是裏排名第7的證明資料！",
+        "en": "Proof data that you are Secret Rank 7!",
+        "ja": "裏ランキング第7位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-013",
+      "name": {
+        "zh": "裏排名3",
+        "en": "Secret Rank 3",
+        "ja": "裏ランキング3"
+      },
+      "description": {
+        "zh": "這是裏排名第3的證明資料！",
+        "en": "Proof data that you are Secret Rank 3!",
+        "ja": "裏ランキング第3位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-014",
+      "name": {
+        "zh": "裏排名2",
+        "en": "Secret Rank 2",
+        "ja": "裏ランキング2"
+      },
+      "description": {
+        "zh": "這是裏排名第2的證明資料！",
+        "en": "Proof data that you are Secret Rank 2!",
+        "ja": "裏ランキング第2位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-015",
+      "name": {
+        "zh": "紙鶴",
+        "en": "Paper Crane",
+        "ja": "折り鶴"
+      },
+      "description": {
+        "zh": "這個是我從病房拿出來的紙鶴，不知道可不可以帶回家呢？",
+        "en": "This is the paper crane I took from the hospital room, I wonder if I can take it home?",
+        "ja": "これは病室から持ってきた折り鶴家に持ち帰れるかな？"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-016",
+      "name": {
+        "zh": "GIGA凍結",
+        "en": "Giga Freeze",
+        "ja": "GIGAフリーズ"
+      },
+      "description": {
+        "zh": "這個程式被稱為「禁斷的程式」。。是用來對付「原型」的。。。",
+        "en": "This program is called the \"Forbidden Program\"...It's for fighting the \"Prototype\"...",
+        "ja": "このプログラムは「禁断のプログラム」と呼ばれる…「プロトタイプ」に対抗するためのものだ…"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-017",
+      "name": {
+        "zh": "公職通行證",
+        "en": "Official Pass",
+        "ja": "公職通行証"
+      },
+      "description": {
+        "zh": "有了這個之後，你可以行使與公職網路對戰員一樣的權力",
+        "en": "With this, you can exercise the same authority as an official NetBattler.",
+        "ja": "これがあれば、公職ネットバトラーと同じ権限を行使できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-018",
+      "name": {
+        "zh": "爸爸的信",
+        "en": "Dad's Letter",
+        "ja": "パパの手紙"
+      },
+      "description": {
+        "zh": "爸爸寫的信！",
+        "en": "A letter from Dad!",
+        "ja": "パパが書いた手紙だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-019",
+      "name": {
+        "zh": "卡片鑰匙",
+        "en": "Card Key",
+        "ja": "カードキー"
+      },
+      "description": {
+        "zh": "看起來像是一個可以打開鎖的鑰匙。。。可以打開哪裡呢？",
+        "en": "Looks like a key that can open a lock...Where can it open?",
+        "ja": "鍵を開けることができる鍵のようだ…どこを開けるのかな？"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-020",
+      "name": {
+        "zh": "WWW-ID",
+        "en": "WWW ID",
+        "ja": "WWW-ID"
+      },
+      "description": {
+        "zh": "這是WWW成員的ID卡\n或許我們可以\n拿這個通過某些地方！",
+        "en": "This is a WWW member's ID card\nMaybe we can\nuse this to get through some places!",
+        "ja": "これはWWWメンバーのIDカード\nこれでどこかを通れるかも\nしれないね！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-021",
+      "name": {
+        "zh": "遺囑",
+        "en": "Testament",
+        "ja": "遺書"
+      },
+      "description": {
+        "zh": "「弱者之始，通過修羅、業火燃燒，出賣靈魂、爾後升天，幸福乃至」",
+        "en": "“The weak begin, passing through Shura Burning in hellfire, selling one's soul. Then ascending to heaven, happiness arrives.”",
+        "ja": "「弱者の始まり、修羅を越え、業火に燃え、魂を売り、その後昇天し、幸福至る」"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-022",
+      "name": {
+        "zh": "改造工具",
+        "en": "Customizer Tool",
+        "ja": "改造ツール"
+      },
+      "description": {
+        "zh": "這是一個可以讓你改造領航員個人化裝置的工具",
+        "en": "A tool that lets you remodel your Navi Customizer.",
+        "ja": "ナビカスタマイザーを改造できるツール"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-023",
+      "name": {
+        "zh": "巨大鎚",
+        "en": "Giant Hammer",
+        "ja": "巨大ハンマー"
+      },
+      "description": {
+        "zh": "一個可以感受隱藏力量的鎚子，上面刻著「粉碎封印」",
+        "en": "A hammer that can sense hidden powerEngraved with “Shattering Seal”",
+        "ja": "隠れた力を感じられるハンマー、「粉砕封印」と刻まれている"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-024",
+      "name": {
+        "zh": "名人護腕",
+        "en": "Meijin Wristband",
+        "ja": "名人の腕輪"
+      },
+      "description": {
+        "zh": "這是名人一直穿戴著的腕帶！不知道我戴上它之後會發生什麼事。。。",
+        "en": "This is the wristband Meijin has always worn! I wonder what will happen if I wear it...",
+        "ja": "これは名人がずっと着けていた腕輪！僕が着けたらどうなるんだろう…"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-025",
+      "name": {
+        "zh": "裏排名1",
+        "en": "Secret Rank 1",
+        "ja": "裏ランキング1"
+      },
+      "description": {
+        "zh": "這是裏排名第1的證明資料！",
+        "en": "Proof data that you are Secret Rank 1!",
+        "ja": "裏ランキング第1位の証明資料だ！"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-026",
+      "name": {
+        "zh": "白色旋轉",
+        "en": "White Spinner",
+        "ja": "白のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中白色程式零件",
+        "en": "You can press L and R to rotate the white program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の白いプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-027",
+      "name": {
+        "zh": "粉色旋轉",
+        "en": "Pink Spinner",
+        "ja": "ピンクのスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中粉色程式零件",
+        "en": "You can press L and R to rotate the pink program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内のピンクのプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-028",
+      "name": {
+        "zh": "黃色旋轉",
+        "en": "Yellow Spinner",
+        "ja": "黄色のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中黃色程式零件",
+        "en": "You can press L and R to rotate the yellow program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の黄色いプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-029",
+      "name": {
+        "zh": "紅色旋轉",
+        "en": "Red Spinner",
+        "ja": "赤のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中紅色程式零件",
+        "en": "You can press L and R to rotate the red program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の赤いプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-030",
+      "name": {
+        "zh": "藍色旋轉",
+        "en": "Blue Spinner",
+        "ja": "青のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中藍色程式零件",
+        "en": "You can press L and R to rotate the blue program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の青いプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-031",
+      "name": {
+        "zh": "綠色旋轉",
+        "en": "Green Spinner",
+        "ja": "緑のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中綠色程式零件",
+        "en": "You can press L and R to rotate the green program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の緑のプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-032",
+      "name": {
+        "zh": "橙色旋轉",
+        "en": "Orange Spinner",
+        "ja": "オレンジのスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中橙色程式零件",
+        "en": "You can press L and R to rotate the orange program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内のオレンジのプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-033",
+      "name": {
+        "zh": "紫色旋轉",
+        "en": "Purple Spinner",
+        "ja": "紫のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中紫色程式零件",
+        "en": "You can press L and R to rotate the purple program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の紫のプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-034",
+      "name": {
+        "zh": "深色旋轉",
+        "en": "Dark Spinner",
+        "ja": "深色のスピン"
+      },
+      "description": {
+        "zh": "你可以按下L及R旋轉領航員個人化裝置中深色程式零件",
+        "en": "You can press L and R to rotate the dark program part in your Navi Customizer.",
+        "ja": "LとRを押すとナビカスタマイザー内の深色のプログラムパーツを回転できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-035",
+      "name": {
+        "zh": "美露的通行碼",
+        "en": "Mayl's Passcode",
+        "ja": "メイルのパスコード"
+      },
+      "description": {
+        "zh": "可以使用這文字檔中的密碼透過網路連接至美露的首頁",
+        "en": "You can use the password in this text file to connect via the network to Mayl's homepage.",
+        "ja": "このテキストファイル中のパスワードを使ってネットワークを経由してメイルのホームページに接続できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-036",
+      "name": {
+        "zh": "迪卡歐的通行碼",
+        "en": "Dex's Passcode",
+        "ja": "デカオのパスコード"
+      },
+      "description": {
+        "zh": "可以使用這文字檔中的密碼透過網路連接至迪卡歐的首頁",
+        "en": "You can use the password in this text file to connect via the network to Dex's homepage.",
+        "ja": "このテキストファイル中のパスワードを使ってネットワークを経由してデカオのホームページに接続できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-037",
+      "name": {
+        "zh": "雅伊朵的通行碼",
+        "en": "Yai's Passcode",
+        "ja": "ヤイトのパスコード"
+      },
+      "description": {
+        "zh": "可以使用這文字檔中的密碼透過網路連接至雅伊朵的首頁",
+        "en": "You can use the password in this text file to connect via the network to Yai's homepage.",
+        "ja": "このテキストファイル中のパスワードを使ってネットワークを経由してヤイトのホームページに接続できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-038",
+      "name": {
+        "zh": "玉子的通行碼",
+        "en": "Tamako's Passcode",
+        "ja": "タマコのパスコード"
+      },
+      "description": {
+        "zh": "可以使用這文字檔中的密碼透過網路連接至玉子的首頁",
+        "en": "You can use the password in this text file to connect via the network to Tamako's homepage.",
+        "ja": "このテキストファイル中のパスワードを使ってネットワークを経由してタマコのホームページに接続できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-039",
+      "name": {
+        "zh": "WH通行碼",
+        "en": "WH Passcode",
+        "ja": "WHパスコード"
+      },
+      "description": {
+        "zh": "可以使用這文字檔中的密碼透過網路連接至醫院的電腦2",
+        "en": "You can use the password in this text file to connect via the network to Hospital Computer 2.",
+        "ja": "このテキストファイル中のパスワードを使ってネットワークを経由して病院のパソコン2に接続できる"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-040",
+      "name": {
+        "zh": "C秋原車票",
+        "en": "C Akiharu Ticket",
+        "ja": "C秋原チケット"
+      },
+      "description": {
+        "zh": "這是一張可以搭乘電腦地鐵前往秋原町車站的車票",
+        "en": "A ticket to ride the Cyber Metro to Akiharacho Station.",
+        "ja": "電脳地下鉄に乗って秋原町駅へ向かうためのチケット"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-041",
+      "name": {
+        "zh": "C科學車票",
+        "en": "C Science Ticket",
+        "ja": "C科学チケット"
+      },
+      "description": {
+        "zh": "這是一張可以搭乘電腦地鐵前往科學省車站的車票",
+        "en": "A ticket to ride the Cyber Metro to Science Station.",
+        "ja": "電脳地下鉄に乗って科学省駅へ向かうためのチケット"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-042",
+      "name": {
+        "zh": "C余余車票",
+        "en": "C Yoyo Ticket",
+        "ja": "Cヨヨチケット"
+      },
+      "description": {
+        "zh": "這是一張可以搭乘電腦地鐵前往余余村車站的車票",
+        "en": "A ticket to ride the Cyber Metro to Yoyo Village Station.",
+        "ja": "電脳地下鉄に乗ってヨヨ村駅へ向かうためのチケット"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    },
+    {
+      "id": "exe3-item-043",
+      "name": {
+        "zh": "C海濱車票",
+        "en": "C Beach Ticket",
+        "ja": "C海浜チケット"
+      },
+      "description": {
+        "zh": "這是一張可以搭乘電腦地鐵前往海濱車站的車票",
+        "en": "A ticket to ride the Cyber Metro to Beach Station.",
+        "ja": "電脳地下鉄に乗って海浜駅へ向かうためのチケット"
+      },
+      "obtain": null,
+      "versions": [
+        "exe3"
+      ]
+    }
+  ]
+}
