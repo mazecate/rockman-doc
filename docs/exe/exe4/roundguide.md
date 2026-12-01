@@ -4,7 +4,7 @@ aside: false
 outline: [2, 4]
 ---
 
-# 洛克人EXE4 神秘資料與 PA 組合
+# 洛克人EXE4 多周目注意事項
 
 <script setup>
 import { computed } from 'vue'

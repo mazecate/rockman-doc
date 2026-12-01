@@ -14,67 +14,67 @@
         {
           "area": { "zh": "秋原區域２", "en": "ACDC Area 2", "ja": "秋原エリア2" },
           "run1": { "name": { "zh": "間歇泉 L", "en": "Geyser L", "ja": "カンケツセン L" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "避電針 H", "en": "Anti Elec H", "ja": "ヒライシン H" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "都市區域１", "en": "Town Area 1", "ja": "タウンエリア1" },
           "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "綠色旋轉", "en": "SpinGreen", "ja": "スピングリーン" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "都市區域２ 下層", "en": "Town Area 2 (Lower)", "ja": "タウンエリア2 下層" },
           "run1": { "name": { "zh": "盲目＊", "en": "Invisible ＊", "ja": "インビジブル ＊" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "替身 M", "en": "Anti Damage M", "ja": "カワリミ M" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "都市區域３ 下層", "en": "Town Area 3 (Lower)", "ja": "タウンエリア3 下層" },
-          "run1": { "name": { "zh": "改裝劍Ｂ", "en": "Custom Sword B", "ja": "カスタムソード B" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run1": { "name": { "zh": "改裝劍 B", "en": "Custom Sword B", "ja": "カスタムソード B" } },
+          "run2": { "name": { "zh": "HP+400", "en": "HP+400", "ja": "HP+400" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "都市區域４", "en": "Town Area 4", "ja": "タウンエリア4" },
           "run1": { "name": { "zh": "風神球拍 A", "en": "フウジンラケット A", "ja": "WindRack A" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "大洪水 D", "en": "Anti Water D", "ja": "ダイコウズイ D" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "樂園區域２", "en": "Park Area 2", "ja": "パークエリア2" },
           "run1": { "name": { "zh": "變化劍Ｖ", "en": "Variable Sword A", "ja": "バリアブルソード V" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "BUG碎片x5", "en": "BugFrags x5", "ja": "BugFrags x5" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "樂園區域３ 下層", "en": "Park Area 3 (Lower)", "ja": "パークエリア3 下層" },
           "run1": { "name": { "zh": "色點＊", "en": "Color Point ＊", "ja": "カラーポイント ＊" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "雙重點數 ＊", "en": "Double Point ＊", "ja": "ダブルポイント ＊" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "雅吉納區域", "en": "Netopia Area", "ja": "アジーナエリア" },
           "run1": { "name": { "zh": "竹槍 G", "en": "Bamboo Lance G", "ja": "バンブーランス G" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "BUG修正 B", "en": "Bug Fix B", "ja": "バグシュウセイ B" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "夏羅區域", "en": "Sharo Area", "ja": "シャーロエリア" },
           "run1": { "name": { "zh": "黑色炸彈 Z", "en": "Black Bomb Z", "ja": "ブラックボム Z" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "黑色炸彈 Z", "en": "Black Bomb Z", "ja": "ブラックボム Z" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "裏網路１", "en": "Undernet 1", "ja": "ウラインターネット1" },
           "run1": { "name": { "zh": "招來蛇 M", "en": "Snake M", "ja": "カモンスネーク M" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "神之鎚 G", "en": "God Hammer G", "ja": "ゴッドハンマー G" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
           "run1": { "name": { "zh": "地藏像 O", "en": "オジゾウサン O", "ja": "Guardian O" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "黑暗線 L", "en": "Dark Line L", "ja": "ダークライン L" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         }
       ]
@@ -92,37 +92,31 @@
         {
           "area": { "zh": "樂園區域２", "en": "Park Area 2", "ja": "パークエリア2" },
           "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "BUG碎片x1", "en": "BugFrags x1", "ja": "バグのかけら x1" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "樂園區域３", "en": "Park Area 3", "ja": "パークエリア3" },
           "run1": { "name": { "zh": "MEGA資料1", "en": "Mega Folder 1", "ja": "メガフォルダ1" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "4000z", "en": "4000 Zenny", "ja": "4000 ゼニー" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "亞弗利克區域", "en": "Netfrica Area", "ja": "アッフリクエリア" },
           "run1": { "name": { "zh": "叢林地帶", "en": "Jungle", "ja": "ジャングル" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "2300z", "en": "2300 Zenny", "ja": "2300 ゼニー" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "雅吉納區域", "en": "Netopia Area", "ja": "アジーナエリア" },
           "run1": { "name": { "zh": "竹槍 G", "en": "Bamboo Lance G", "ja": "バンブーランス G" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "BUG修正 B", "en": "Bug Fix B", "ja": "バグシュウセイ B" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
-          "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
-        },
-        {
-          "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
-          "run1": { "name": { "zh": "改裝1", "en": "Custom 1", "ja": "カスタム1" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run1": { "name": { "zh": "HP記憶體 & 改裝1", "en": "HP Memory & Custom 1", "ja": "HPメモリ & カスタム1" } },
+          "run2": { "name": { "zh": "BUG炸彈＊ & MEGA加農砲 G", "en": "Bug Bomb ＊ & Mega Cannon G", "ja": "バグボム ＊ & メガキャノン G" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         }
       ]
@@ -140,25 +134,25 @@
         {
           "area": { "zh": "秋原區域１", "en": "ACDC Area 1", "ja": "秋原エリア1" },
           "run1": { "name": { "zh": "BUG停止器", "en": "BugStopper", "ja": "バグストッパー" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "常規強化+2", "en": "Regular Up +2", "ja": "レギュラーUP+2" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "秋原區域３", "en": "ACDC Area 3", "ja": "秋原エリア3" },
           "run1": { "name": { "zh": "嫉妒 J", "en": "Jealousy J", "ja": "ジェラシー J" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "集氣+1", "en": "Charge+1", "ja": "チャージ+1" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "亞美羅帕區域", "en": "Ameropa Area", "ja": "アメロッパエリア" },
           "run1": { "name": { "zh": "超級裝甲", "en": "Super Armor", "ja": "スーパーアーマー" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "BUG碎片x2", "en": "BugFrags x2", "ja": "バグのかけら x2" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
           "area": { "zh": "夏羅區域", "en": "Sharo Area", "ja": "シャーロエリア" },
           "run1": { "name": { "zh": "HP+200", "en": "HP+200", "ja": "HP+200" } },
-          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         }
       ]

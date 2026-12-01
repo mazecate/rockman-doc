@@ -42,8 +42,8 @@
       { "name": "HP記憶體", "nameEn": "", "nameJp": "", "price": 6000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "", "nameJp": "", "price": 10000, "quantity": 1 },
       { "name": "加農砲 C", "nameEn": "", "nameJp": "", "price": 2000, "quantity": 1 },
-      { "name": "隱身 *", "nameEn": "", "nameJp": "", "price": 3300, "quantity": 1 },
-      { "name": "回復80 B", "nameEn": "", "nameJp": "", "price": 5000, "quantity": 1 },
+      { "name": "隱身 *", "nameEn": "", "nameJp": "", "price": 3300, "quantity": 4 },
+      { "name": "回復80 B", "nameEn": "", "nameJp": "", "price": 5000, "quantity": 3 },
       { "name": "定時炸彈 K", "nameEn": "", "nameJp": "", "price": 12000, "quantity": 1 }
     ]
   },

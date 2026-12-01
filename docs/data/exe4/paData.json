@@ -218,7 +218,7 @@
     "nameZh": "GIGA 定時炸彈",
     "nameEn": "",
     "damage": 600,
-    "combination": ["S142 定時炸彈 J", "S144 定時炸彈 J", "M14 定時炸彈 J"],
+    "combination": ["S93 定時炸彈 J", "S93 定時炸彈 K", "S93 定時炸彈 L"],
     "description": "在敵方區域放置定時炸彈！"
   },
   {
