@@ -175,7 +175,7 @@
         "en": "A water gun that can extinguish fires in the cyber world.",
         "ja": "電脳世界の火災を消すことができる水鉄砲。"
       },
-      "obtain": "水人事件",
+      "obtain": "火槍人事件",
       "image": null,
       "versions": [
         "exe4"
@@ -193,7 +193,7 @@
         "en": "A bullet that extinguishes fire with powerful water pressure.",
         "ja": "強い水力で火を消す弾。"
       },
-      "obtain": "水人事件",
+      "obtain": "火槍人事件",
       "image": null,
       "versions": [
         "exe4"
@@ -211,7 +211,7 @@
         "en": "A plane ticket needed to travel abroad!",
         "ja": "外国へ行くのに必要な飛行機のチケット！"
       },
-      "obtain": null,
+      "obtain": "前往阿美羅帕時取得",
       "image": null,
       "versions": [
         "exe4"
@@ -229,7 +229,7 @@
         "en": "With this, you can freely travel networks around the world.",
         "ja": "これがあれば、世界各地のネットワークを自由に行き来できる。"
       },
-      "obtain": null,
+      "obtain": "從網路對戰協會幹部中取得",
       "image": null,
       "versions": [
         "exe4"
