@@ -232,16 +232,16 @@ const getVersionClass = (version?: string) => {
 
 /* 紅太陽版限定樣式 */
 .ribbon-red {
-  background-color: #fd351b;
-  color: #fdd617;
-  border: 1px solid #ee7042;
+  background-color: #d92614;
+  color: #fff08a;
+  border: 1px solid #ff9442;
 }
 
 /* 藍月亮版限定樣式 */
 .ribbon-blue {
-  background-color: #0279d7;
-  color: #00d4cb;
-  border: 1px solid #8a8fe9;
+  background-color: #143d8f;
+  color: #e0f7ff;
+  border: 1px solid #7dd3fc;
 }
 
 .card-header {
