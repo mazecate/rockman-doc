@@ -158,6 +158,36 @@
       ]
     },
     {
+      "id": "special-chips",
+      "type": "chips",
+      "category": "chips",
+      "title": {
+        "zh": "太陽槍",
+        "en": "Gun del Sol",
+        "ja": "ガンデルソル"
+      },
+      "items": [
+        {
+          "area": { "zh": "吸血鬼之館", "en": "Vampire Manor", "ja": "きゅうけつきのやかた" },
+          "run1": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } },
+          "run2": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } },
+          "run3": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } }
+        },
+        {
+          "area": { "zh": "都市區域4", "en": "Town Area 4", "ja": "タウンエリア4" },
+          "run1": { "name": { "zh": "太陽槍 2 G", "en": "Gun del Sol 2 G", "ja": "ガンデルソル 2 G" } },
+          "run2": { "name": { "zh": "太陽槍 2 G", "en": "Gun del Sol 2 G", "ja": "ガンデルソル 2 G" } },
+          "run3": { "name": { "zh": "太陽槍 2 G", "en": "Gun del Sol 2 G", "ja": "ガンデルソル 2 G" } }
+        },
+        {
+          "area": { "zh": "裏網路 4", "en": "Undernet 4", "ja": "ウラインターネット4" },
+          "run1": { "name": { "zh": "太陽槍 3 G", "en": "Gun del Sol 3 G", "ja": "ガンデルソル 3 G" } },
+          "run2": { "name": { "zh": "太陽槍 3 G", "en": "Gun del Sol 3 G", "ja": "ガンデルソル 3 G" } },
+          "run3": { "name": { "zh": "太陽槍 3 G", "en": "Gun del Sol 3 G", "ja": "ガンデルソル 3 G" } }
+        }
+      ]
+    },
+    {
       "id": "pa-combos",
       "type": "pa",
       "category": "pa",
