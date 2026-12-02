@@ -327,10 +327,10 @@
     "no": 19,
     "name": { "zh": "蘿露", "en": "Roll", "ja": "ロール" },
     "element": "回復",
-    "damage": "20",
+    "damage": 20,
     "rarity": 4,
     "memory": "28 MB",
-    "description": { "zh": "攻擊敵人後回復HP", "en": "Attcks an enmy, then heals you", "ja": "" },
+    "description": { "zh": "攻擊1個敵人後以回復愛心回復HP", "en": "", "ja": "" },
     "codes": ["R"]
   },
   {
@@ -339,8 +339,8 @@
     "element": "回復",
     "damage": "???",
     "rarity": 5,
-    "memory": "60 MB",
-    "description": { "zh": "攻擊敵人後回復HP", "en": "Attcks an enmy, then heals you", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "攻擊1個敵人後以回復愛心回復HP", "en": "", "ja": "" },
     "codes": ["R"]
   },
   {
@@ -349,18 +349,18 @@
     "element": "回復",
     "damage": "???",
     "rarity": 5,
-    "memory": "60 MB",
-    "description": { "zh": "攻擊敵人後回復HP", "en": "Attcks an enmy, then heals you", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "攻擊1個敵人後以回復愛心回復HP", "en": "", "ja": "" },
     "codes": ["R"]
   },
   {
     "no": 22,
     "name": { "zh": "氣力人", "en": "Gutsman", "ja": "ガッツマン" },
     "element": "地形破壞",
-    "damage": "80",
+    "damage": 80,
     "rarity": 4,
     "memory": "32 MB",
-    "description": { "zh": "以氣力鎚破壞敵方區域", "en": "GutsHammr destroys enmy area", "ja": "" },
+    "description": { "zh": "氣力鎚！對敵方區域進行碎裂及瓦礫攻擊！", "en": "", "ja": "" },
     "codes": ["G"]
   },
   {
@@ -370,7 +370,7 @@
     "damage": "???",
     "rarity": 5,
     "memory": "68 MB",
-    "description": { "zh": "以氣力鎚破壞敵方區域", "en": "GutsHammr destroys enmy area", "ja": "" },
+    "description": { "zh": "氣力鎚！對敵方區域進行碎裂及瓦礫攻擊！", "en": "", "ja": "" },
     "codes": ["G"]
   },
   {
@@ -379,18 +379,18 @@
     "element": "地形破壞",
     "damage": "???",
     "rarity": 5,
-    "memory": "68 MB",
-    "description": { "zh": "以氣力鎚破壞敵方區域", "en": "GutsHammr destroys enmy area", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "氣力鎚！對敵方區域進行碎裂及瓦礫攻擊！", "en": "", "ja": "" },
     "codes": ["G"]
   },
   {
     "no": 25,
     "name": { "zh": "風人", "en": "Windman", "ja": "ウインドマン" },
     "element": "風",
-    "damage": "40",
+    "damage": 40,
     "rarity": 4,
     "memory": "48 MB",
-    "description": { "zh": "旋風迴旋攻擊前方3格", "en": "Whirlwind that spin acrss 3sq", "ja": "" },
+    "description": { "zh": "從前方1格處釋放會圍繞正方形旋轉的龍捲風！", "en": "", "ja": "" },
     "codes": ["W"]
   },
   {
@@ -400,7 +400,7 @@
     "damage": "???",
     "rarity": 5,
     "memory": "64 MB",
-    "description": { "zh": "旋風迴旋攻擊前方3格", "en": "Whirlwind that spin acrss 3sq", "ja": "" },
+    "description": { "zh": "從前方1格處釋放會圍繞正方形旋轉的龍捲風！", "en": "", "ja": "" },
     "codes": ["W"]
   },
   {
@@ -409,8 +409,8 @@
     "element": "風",
     "damage": "???",
     "rarity": 5,
-    "memory": "64 MB",
-    "description": { "zh": "旋風迴旋攻擊前方3格", "en": "Whirlwind that spin acrss 3sq", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "從前方1格處釋放會圍繞正方形旋轉的龍捲風！", "en": "", "ja": "" },
     "codes": ["W"]
   },
   {
@@ -419,7 +419,7 @@
     "element": "隱身",
     "damage": "20",
     "rarity": 4,
-    "memory": "45 MB",
+    "memory": "xx MB",
     "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
     "codes": ["S"]
   },
@@ -429,7 +429,7 @@
     "element": "隱身",
     "damage": "???",
     "rarity": 5,
-    "memory": "70 MB",
+    "memory": "xx MB",
     "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
     "codes": ["S"]
   },
@@ -439,7 +439,7 @@
     "element": "隱身",
     "damage": "???",
     "rarity": 5,
-    "memory": "70 MB",
+    "memory": "xx MB",
     "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
     "codes": ["S"]
   },
@@ -447,10 +447,10 @@
     "no": 31,
     "name": { "zh": "火焰人", "en": "Fireman", "ja": "ファイアマン" },
     "element": "火",
-    "damage": "100",
+    "damage": 100,
     "rarity": 4,
     "memory": "36 MB",
-    "description": { "zh": "火焰向前方燃燒", "en": "Fire burn to front side", "ja": "" },
+    "description": { "zh": "向前方的橫向1列放出貫穿火焰！火焰臂攻擊！", "en": "", "ja": "" },
     "codes": ["F"]
   },
   {
@@ -460,7 +460,7 @@
     "damage": "???",
     "rarity": 5,
     "memory": "72 MB",
-    "description": { "zh": "火焰向前方燃燒", "en": "Fire burn to front side", "ja": "" },
+    "description": { "zh": "向前方的橫向1列放出貫穿火焰！火焰臂攻擊！", "en": "", "ja": "" },
     "codes": ["F"]
   },
   {
@@ -469,18 +469,18 @@
     "element": "火",
     "damage": "???",
     "rarity": 5,
-    "memory": "72 MB",
-    "description": { "zh": "火焰向前方燃燒", "en": "Fire burn to front side", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "向前方的橫向1列放出貫穿火焰！火焰臂攻擊！", "en": "", "ja": "" },
     "codes": ["F"]
   },
   {
     "no": 34,
     "name": { "zh": "閃電人", "en": "Thunderman", "ja": "サンダーマン" },
     "element": "電",
-    "damage": "90",
+    "damage": 90,
     "rarity": 4,
     "memory": "48 MB",
-    "description": { "zh": "雷電攻擊前方3格", "en": "Lightning strikes 3sq ahead", "ja": "" },
+    "description": { "zh": "向前方3格處的縱向1列降下落雷！完全摧毀地面！", "en": "", "ja": "" },
     "codes": ["T"]
   },
   {
@@ -489,8 +489,8 @@
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "memory": "68 MB",
-    "description": { "zh": "雷電攻擊前方3格", "en": "Lightning strikes 3sq ahead", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "向前方3格處的縱向1列降下落雷！完全摧毀地面！", "en": "", "ja": "" },
     "codes": ["T"]
   },
   {
@@ -499,8 +499,8 @@
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "memory": "68 MB",
-    "description": { "zh": "雷電攻擊前方3格", "en": "Lightning strikes 3sq ahead", "ja": "" },
+    "memory": "xx MB",
+    "description": { "zh": "向前方3格處的縱向1列降下落雷！完全摧毀地面！", "en": "", "ja": "" },
     "codes": ["T"]
   },
   {

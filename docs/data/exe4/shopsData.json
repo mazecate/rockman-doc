@@ -26,7 +26,7 @@
       { "name": "HP記憶體", "nameEn": "", "nameJp": "", "price": 1000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "", "nameJp": "", "price": 3200, "quantity": 1 },
       { "name": "泡沫散彈 R", "nameEn": "", "nameJp": "", "price": 800, "quantity": 1 },
-      { "name": "能量炸彈 E", "nameEn": "", "nameJp": "", "price": 2400, "quantity": 1 },
+      { "name": "能量炸彈 E", "nameEn": "", "nameJp": "", "price": 2400, "quantity": 2 },
       { "name": "散射槍 *", "nameEn": "", "nameJp": "", "price": 3200, "quantity": 1 },
       { "name": "龍捲風 L", "nameEn": "", "nameJp": "", "price": 7600, "quantity": 1 }
     ]

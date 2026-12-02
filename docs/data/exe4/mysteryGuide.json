@@ -15,40 +15,40 @@
           "area": { "zh": "秋原區域２", "en": "ACDC Area 2", "ja": "秋原エリア2" },
           "run1": { "name": { "zh": "間歇泉 L", "en": "Geyser L", "ja": "カンケツセン L" } },
           "run2": { "name": { "zh": "避電針 H", "en": "Anti Elec H", "ja": "ヒライシン H" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+          "run3": { "name": { "zh": "迷惑森林 M", "en": "AntiWood", "ja": "マヨイノモリ" } }
         },
         {
-          "area": { "zh": "都市區域１", "en": "Town Area 1", "ja": "タウンエリア1" },
+          "area": { "zh": "都市區域 1", "en": "Town Area 1", "ja": "タウンエリア1" },
           "run1": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } },
           "run2": { "name": { "zh": "綠色旋轉", "en": "SpinGreen", "ja": "スピングリーン" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+          "run3": { "name": { "zh": "BUG碎片x3", "en": "BugFrags x3", "ja": "BugFrags x3" } }
         },
         {
-          "area": { "zh": "都市區域２ 下層", "en": "Town Area 2 (Lower)", "ja": "タウンエリア2 下層" },
+          "area": { "zh": "都市區域 2 下層", "en": "Town Area 2 (Lower)", "ja": "タウンエリア2 下層" },
           "run1": { "name": { "zh": "盲目＊", "en": "Invisible ＊", "ja": "インビジブル ＊" } },
           "run2": { "name": { "zh": "替身 M", "en": "Anti Damage M", "ja": "カワリミ M" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+          "run3": { "name": { "zh": "藍色旋轉", "en": "SpinBlue", "ja": "スピンブルー" } }
         },
         {
-          "area": { "zh": "都市區域３ 下層", "en": "Town Area 3 (Lower)", "ja": "タウンエリア3 下層" },
+          "area": { "zh": "都市區域 3 下層", "en": "Town Area 3 (Lower)", "ja": "タウンエリア3 下層" },
           "run1": { "name": { "zh": "改裝劍 B", "en": "Custom Sword B", "ja": "カスタムソード B" } },
           "run2": { "name": { "zh": "HP+400", "en": "HP+400", "ja": "HP+400" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+          "run3": { "name": { "zh": "HP記憶體", "en": "HP Memory", "ja": "HPメモリ" } }
         },
         {
-          "area": { "zh": "都市區域４", "en": "Town Area 4", "ja": "タウンエリア4" },
+          "area": { "zh": "都市區域 4", "en": "Town Area 4", "ja": "タウンエリア4" },
           "run1": { "name": { "zh": "風神球拍 A", "en": "フウジンラケット A", "ja": "WindRack A" } },
           "run2": { "name": { "zh": "大洪水 D", "en": "Anti Water D", "ja": "ダイコウズイ D" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
-          "area": { "zh": "樂園區域２", "en": "Park Area 2", "ja": "パークエリア2" },
+          "area": { "zh": "樂園區域 2", "en": "Park Area 2", "ja": "パークエリア2" },
           "run1": { "name": { "zh": "變化劍Ｖ", "en": "Variable Sword A", "ja": "バリアブルソード V" } },
           "run2": { "name": { "zh": "BUG碎片x5", "en": "BugFrags x5", "ja": "BugFrags x5" } },
-          "run3": { "name": { "zh": "", "en": "", "ja": "" } }
+          "run3": { "name": { "zh": "HP+200", "en": "HP+200", "ja": "HP+200" } }
         },
         {
-          "area": { "zh": "樂園區域３ 下層", "en": "Park Area 3 (Lower)", "ja": "パークエリア3 下層" },
+          "area": { "zh": "樂園區域 3 下層", "en": "Park Area 3 (Lower)", "ja": "パークエリア3 下層" },
           "run1": { "name": { "zh": "色點＊", "en": "Color Point ＊", "ja": "カラーポイント ＊" } },
           "run2": { "name": { "zh": "雙重點數 ＊", "en": "Double Point ＊", "ja": "ダブルポイント ＊" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
@@ -66,13 +66,13 @@
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
-          "area": { "zh": "裏網路１", "en": "Undernet 1", "ja": "ウラインターネット1" },
+          "area": { "zh": "裏網路 1", "en": "Undernet 1", "ja": "ウラインターネット1" },
           "run1": { "name": { "zh": "招來蛇 M", "en": "Snake M", "ja": "カモンスネーク M" } },
           "run2": { "name": { "zh": "神之鎚 G", "en": "God Hammer G", "ja": "ゴッドハンマー G" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }
         },
         {
-          "area": { "zh": "裏網路４", "en": "Undernet 4", "ja": "ウラインターネット4" },
+          "area": { "zh": "裏網路 4", "en": "Undernet 4", "ja": "ウラインターネット4" },
           "run1": { "name": { "zh": "地藏像 O", "en": "オジゾウサン O", "ja": "Guardian O" } },
           "run2": { "name": { "zh": "黑暗線 L", "en": "Dark Line L", "ja": "ダークライン L" } },
           "run3": { "name": { "zh": "", "en": "", "ja": "" } }

@@ -5,16 +5,16 @@
     "nameJp": "メテオレッドサン",
     "nameEn": "RedSun",
     "element": "無",
-    "damage": null,
-    "codes": ["B"],
+    "damage": "???",
+    "codes": ["R"],
     "memory": "90 MB",
     "drops": [],
     "rarity": 5,
-    "description": ""
+    "description": "瞄準前方3格處降下紅日的隕石進行攻擊！"
   },
   {
     "no": "2",
-    "nameZh": "",
+    "nameZh": "神聖夢幻",
     "nameJp": "ホーリードリーム",
     "nameEn": "HolyDrem",
     "element": "Obstacle",
@@ -40,7 +40,7 @@
   },
   {
     "no": "4",
-    "nameZh": "",
+    "nameZh": "BUG集氣",
     "nameJp": "バグチャージ",
     "nameEn": "BugCharg",
     "element": "無",
@@ -53,7 +53,7 @@
   },
   {
     "no": "5",
-    "nameZh": "",
+    "nameZh": "黑色防護罩",
     "nameJp": "ブラックバリア",
     "nameEn": "BlakBarr",
     "element": "Sword",
