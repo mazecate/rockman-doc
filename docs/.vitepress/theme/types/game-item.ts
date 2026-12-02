@@ -26,6 +26,7 @@ export interface GameItem {
   description?: LocalizedText;
   /** 入手方法，冇就顯示 '-' */
   obtain?: string | null;
+  image?: string | null;
   /**
    * 版本。留空 / [] 會當共通處理。
    * - 共通：['common']

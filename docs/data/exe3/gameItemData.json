@@ -332,9 +332,9 @@
         "ja": "WWW-ID"
       },
       "description": {
-        "zh": "這是WWW成員的ID卡\n或許我們可以\n拿這個通過某些地方！",
-        "en": "This is a WWW member's ID card\nMaybe we can\nuse this to get through some places!",
-        "ja": "これはWWWメンバーのIDカード\nこれでどこかを通れるかも\nしれないね！"
+        "zh": "這是WWW成員的ID卡，或許我們可以拿這個通過某些地方！",
+        "en": "This is a WWW member's ID card, Maybe we can use this to get through some places!",
+        "ja": "これはWWWメンバーのIDカード、これでどこかを通れるかもしれないね！"
       },
       "obtain": null,
       "versions": [
@@ -370,7 +370,8 @@
         "en": "A tool that lets you remodel your Navi Customizer.",
         "ja": "ナビカスタマイザーを改造できるツール"
       },
-      "obtain": null,
+      "obtain": "海濱地鐵站門口與大叔購買",
+      "image": "/images/exe3/parts/item_00.webp",
       "versions": [
         "exe3"
       ]
@@ -404,7 +405,7 @@
         "en": "This is the wristband Meijin has always worn! I wonder what will happen if I wear it...",
         "ja": "これは名人がずっと着けていた腕輪！僕が着けたらどうなるんだろう…"
       },
-      "obtain": null,
+      "obtain": "在數字交易機輸入「90690648」取得",
       "versions": [
         "exe3"
       ]
@@ -438,7 +439,7 @@
         "en": "You can press L and R to rotate the white program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の白いプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在數字交易機輸入「77955025」取得",
       "versions": [
         "exe3"
       ]
@@ -455,7 +456,8 @@
         "en": "You can press L and R to rotate the pink program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内のピンクのプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "海濱區域1需要用到WH通行碼的紫水晶",
+      "image": "/images/exe3/parts/item_03.webp",
       "versions": [
         "exe3"
       ]
@@ -472,7 +474,8 @@
         "en": "You can press L and R to rotate the yellow program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の黄色いプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "委託任務「幫助我的不孝子！」",
+      "image": "/images/exe3/parts/item_01.webp",
       "versions": [
         "exe3"
       ]
@@ -489,7 +492,7 @@
         "en": "You can press L and R to rotate the red program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の赤いプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在數字交易機輸入「72563938」取得",
       "versions": [
         "exe3"
       ]
@@ -506,7 +509,7 @@
         "en": "You can press L and R to rotate the blue program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の青いプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在數字交易機輸入「11002540」取得",
       "versions": [
         "exe3"
       ]
@@ -523,7 +526,7 @@
         "en": "You can press L and R to rotate the green program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の緑のプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在數字交易機輸入「28274283」取得",
       "versions": [
         "exe3"
       ]
@@ -540,7 +543,8 @@
         "en": "You can press L and R to rotate the orange program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内のオレンジのプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在醫院外面下樓梯後轉向角落的方向與小女孩對話取得",
+      "image": "/images/exe3/parts/item_02.webp",
       "versions": [
         "exe3"
       ]
@@ -557,7 +561,8 @@
         "en": "You can press L and R to rotate the purple program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の紫のプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在海濱街與躲在餐廳後面柱子的女孩子對話取得",
+      "image": "/images/exe3/parts/item_04.webp",
       "versions": [
         "exe3"
       ]
@@ -574,7 +579,8 @@
         "en": "You can press L and R to rotate the dark program part in your Navi Customizer.",
         "ja": "LとRを押すとナビカスタマイザー内の深色のプログラムパーツを回転できる"
       },
-      "obtain": null,
+      "obtain": "在裏網路4與躲在巨大柱子後面的程式君對話獲得",
+      "image": "/images/exe3/parts/item_05.webp",
       "versions": [
         "exe3"
       ]

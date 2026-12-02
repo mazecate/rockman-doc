@@ -51,7 +51,11 @@
           <tbody>
             <template v-for="item in filteredItems" :key="item.id">
               <tr>
-                <td><span class="name-zh">{{ item.name?.zh || '-' }}</span></td>
+                <td>
+                  <ImagePopUp :src="item.image" :alt="item.name?.zh || '-'">
+                    <span class="name-zh" :class="{ 'has-image': !!item.image }">{{ item.name?.zh || '-' }}</span>
+                  </ImagePopUp>
+                </td>
                 <td class="description-cell"><div v-for="(line, i) in splitLines(item.description)" :key="i" class="multi-line">{{ line || '&nbsp;' }}</div></td>
                 <td class="obtain-cell"><div v-for="(line, i) in splitLines(item.obtain)" :key="i" class="multi-line">{{ line || '&nbsp;' }}</div></td>
                 <td>
@@ -224,6 +228,8 @@ const filteredItems = computed(() => {
       (item.name?.en?.toLowerCase().includes(query) ?? false) ||
       (item.name?.ja?.toLowerCase().includes(query) ?? false) ||
       (item.description?.zh.toLowerCase().includes(query) ?? false) ||
+      (item.description?.en?.toLowerCase().includes(query) ?? false) ||
+      (item.description?.ja?.toLowerCase().includes(query) ?? false) ||
       (item.obtain?.toLowerCase().includes(query) ?? false) ||
       versionLabels.includes(query)
     )
@@ -289,6 +295,17 @@ const filteredItems = computed(() => {
 }
 .item-table th { background-color: var(--vp-c-bg-alt); font-weight: 600; }
 .name-zh { font-weight: bold; }
+.name-zh.has-image {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  border-bottom: 1px dashed var(--vp-c-brand-1);
+  padding-bottom: 1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+.name-zh.has-image:hover {
+  color: var(--vp-c-brand-2);
+  border-bottom-color: var(--vp-c-brand-2);
+}
 .description-cell { font-size: 0.9rem; color: var(--vp-c-text-2); white-space: pre; vertical-align: top; }
 .obtain-cell { font-size: 0.9rem; white-space: pre-line; vertical-align: top; }
 .multi-line { white-space: pre-line; line-height: 1.5; }
