@@ -1,3 +1,5 @@
+import type { LocalizedText } from './common'
+
 export interface NaviPartItem {
   nameZh: string;        // 中文名稱
   nameEn: string;        // 英文名稱
@@ -28,4 +30,10 @@ export interface NaviRotateItem {
 export interface NaviRotateItemTableData {
   series: string;
   items: NaviRotateItem[];
+}
+
+export interface CustCodeItem {
+  code: string
+  effect: LocalizedText
+  demerit: LocalizedText
 }

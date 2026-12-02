@@ -1,0 +1,472 @@
+{
+  "data": [
+    {
+      "code": "KTEIUE2D",
+      "effect": {
+        "zh": "霸體",
+        "en": "Super Armor",
+        "ja": "スーパーアーマー"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SI1IEMGO",
+      "effect": {
+        "zh": "破防破壞",
+        "en": "Break Buster",
+        "ja": "ブレイクバスター"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 2 張",
+        "en": "-2 starting chips in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-2枚"
+      }
+    },
+    {
+      "code": "SKDSHUEO",
+      "effect": {
+        "zh": "蓄力破防",
+        "en": "Break Charge",
+        "ja": "ブレイクチャージ"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "JDKGJ1U2",
+      "effect": {
+        "zh": "超級資料夾 +1",
+        "en": "Mega Folder +1",
+        "ja": "メガフォルダ1"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "3DIVNEIQ",
+      "effect": {
+        "zh": "超級資料夾 +2",
+        "en": "Mega Folder +2",
+        "ja": "メガフォルダ2"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "URY33RRO",
+      "effect": {
+        "zh": "超級資料夾 +3",
+        "en": "Mega Folder +3",
+        "ja": "メガフォルダ3"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "FFIM1OWE",
+      "effect": {
+        "zh": "超級資料夾 +4",
+        "en": "Mega Folder +4",
+        "ja": "メガフォルダ4"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "SKFBM3UW",
+      "effect": {
+        "zh": "超級資料夾 +5",
+        "en": "Mega Folder +5",
+        "ja": "メガフォルダ5"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "ZBKD1UEW",
+      "effect": {
+        "zh": "格擋",
+        "en": "Block",
+        "ja": "ブロック"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "EIR3BM3I",
+      "effect": {
+        "zh": "護盾",
+        "en": "Shield",
+        "ja": "シールド"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SK13EO1M",
+      "effect": {
+        "zh": "反彈",
+        "en": "Reflect",
+        "ja": "リフレクト"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "GKHU1KHI",
+      "effect": {
+        "zh": "暗影鞋",
+        "en": "Shadow Shoes",
+        "ja": "シャドーシューズ"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "PEOTIR2G",
+      "effect": {
+        "zh": "漂浮鞋",
+        "en": "Float Shoes",
+        "ja": "フロートシューズ"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "L3KJGUEO",
+      "effect": {
+        "zh": "替身魔法",
+        "en": "Anti-Damage",
+        "ja": "カワリミマジック"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "UIEU2NGO",
+      "effect": {
+        "zh": "忍者衝刺",
+        "en": "Shinobi Dash",
+        "ja": "シノビダッシュ"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SKJGURN2",
+      "effect": {
+        "zh": "內搭衣（HP 1 時可撐住一次致命傷）",
+        "en": "Undershirt",
+        "ja": "アンダーシャツ"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SJH1UEKA",
+      "effect": {
+        "zh": "幽默感",
+        "en": "Humor Sense",
+        "ja": "ユーモアセンス"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "ZN3UDOIQ",
+      "effect": {
+        "zh": "空氣鞋",
+        "en": "Air Shoes",
+        "ja": "エアシューズ"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "2BKD1UEW",
+      "effect": {
+        "zh": "重型計量表",
+        "en": "Heavy Gauge",
+        "ja": "ヘビーゲージ"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "XBCJF2RI",
+      "effect": {
+        "zh": "快速計量表",
+        "en": "Quick Gauge",
+        "ja": "クイックゲージ"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 2 張",
+        "en": "-2 starting chips in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-2枚"
+      }
+    },
+    {
+      "code": "KSIK1EIG",
+      "effect": {
+        "zh": "千兆資料夾 +1",
+        "en": "Giga Folder +1",
+        "ja": "ギガフォルダ1"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "JIEU1AWT",
+      "effect": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "U2IEOSKW",
+      "effect": {
+        "zh": "HP+150",
+        "en": "HP+150",
+        "ja": "HP+150"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "ASK3IETN",
+      "effect": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SIE1TMSD",
+      "effect": {
+        "zh": "HP+250",
+        "en": "HP+250",
+        "ja": "HP+250"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "SEIUT1NG",
+      "effect": {
+        "zh": "HP+300",
+        "en": "HP+300",
+        "ja": "HP+300"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "GJHURIE2",
+      "effect": {
+        "zh": "HP+350",
+        "en": "HP+350",
+        "ja": "HP+350"
+      },
+      "demerit": {
+        "zh": "-",
+        "en": "-",
+        "ja": "-"
+      }
+    },
+    {
+      "code": "AWE3ETSW",
+      "effect": {
+        "zh": "HP+400",
+        "en": "HP+400",
+        "ja": "HP+400"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "3MZNBXH1",
+      "effect": {
+        "zh": "HP+450",
+        "en": "HP+450",
+        "ja": "HP+450"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "2YTIWOAM",
+      "effect": {
+        "zh": "HP+500",
+        "en": "HP+500",
+        "ja": "HP+500"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "O3IUTNWQ",
+      "effect": {
+        "zh": "HP+550",
+        "en": "HP+550",
+        "ja": "HP+550"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 1 張",
+        "en": "-1 starting chip in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-1枚"
+      }
+    },
+    {
+      "code": "ZMJ1IGIE",
+      "effect": {
+        "zh": "HP+600",
+        "en": "HP+600",
+        "ja": "HP+600"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 2 張",
+        "en": "-2 starting chips in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-2枚"
+      }
+    },
+    {
+      "code": "SRUEIT3A",
+      "effect": {
+        "zh": "HP+650",
+        "en": "HP+650",
+        "ja": "HP+650"
+      },
+      "demerit": {
+        "zh": "自訂畫面初始可選晶片減少 2 張",
+        "en": "-2 starting chips in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップが-2枚"
+      }
+    },
+    {
+      "code": "DMGEIO3W",
+      "effect": {
+        "zh": "HP+800",
+        "en": "HP+800",
+        "ja": "HP+800"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "SM2UIROA",
+      "effect": {
+        "zh": "HP+900",
+        "en": "HP+900",
+        "ja": "HP+900"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    },
+    {
+      "code": "CNJDU2EM",
+      "effect": {
+        "zh": "HP+1000",
+        "en": "HP+1000",
+        "ja": "HP+1000"
+      },
+      "demerit": {
+        "zh": "走過的格子會變成毒格",
+        "en": "Panels walked on become Poison panels",
+        "ja": "歩いたマスが毒パネルになる"
+      }
+    }
+  ]  
+}

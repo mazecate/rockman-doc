@@ -21,6 +21,7 @@ import TaCompetition from './components/TaCompetition.vue'
 import BugFragList from './components/BugFragList.vue'
 import GameItem from './components/GameItem.vue'
 import MysteryTable from './components/MysteryTable.vue'
+import CustCodeTable from './components/CustCodeTable.vue'
 import './custom.css'
 
 export default {
@@ -47,5 +48,6 @@ export default {
     app.component('BugFragList', BugFragList)
     app.component('GameItem', GameItem)
     app.component('MysteryTable', MysteryTable)
+    app.component('CustCodeTable', CustCodeTable)
   }
 } satisfies Theme

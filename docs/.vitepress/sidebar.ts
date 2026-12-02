@@ -68,7 +68,7 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
 
 function getNaviCustMenuItems(folderPath: string, config: boolean | NaviCustSubmenuConfig): SidebarItem[] {
   const subConfig = typeof config === 'object' ? config : { intro: true, programs: true };
-  const { intro = true, programs = true, rotate = false } = subConfig;
+  const { intro = true, programs = true, rotate = false, custcode = false } = subConfig;
 
   const subItems: SidebarItem[] = [];
 
@@ -81,6 +81,7 @@ function getNaviCustMenuItems(folderPath: string, config: boolean | NaviCustSubm
 
   if (programs) subItems.push({ text: '程式零件', link: `${folderPath}/navicust/programs` });
   // if (rotate) subItems.push({ text: '旋轉道具', link: `${folderPath}/navicust/rotate` });
+  if (custcode) subItems.push({ text: '改造密碼', link: `${folderPath}/navicust/custcode` });
 
   return subItems;
 }
@@ -175,7 +176,8 @@ export const sidebar: DefaultTheme.Sidebar = {
         navicust: {
           intro: 'https://game.capcom.com/manual/REXEAC/vol1/zh-hant/switch/page/3/4',
           programs: true,
-          rotate: false
+          rotate: false,
+          custcode: true,
         },
         virusbreeding: true,
         ta: true,
