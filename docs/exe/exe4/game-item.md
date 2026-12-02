@@ -6,11 +6,11 @@ aside: false
 # EXE 4 遊戲道具
 
 <script setup>
-// import gameItemArr from '@/data/exe1/gameItemData.json'
+import gameItemArr from '@/data/exe4/gameItemData.json'
 </script>
 
 <ClientOnly>
-  <!-- <GameItem :items="gameItemArr" /> -->
+  <GameItem :items="gameItemArr" />
 </ClientOnly>
 
 

@@ -60,7 +60,7 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
     }
   }
 
-  if (dark)     subItems.push({ text: '暗黑晶片', link: `${folderPath}/chips/dark` });
+  if (dark)     subItems.push({ text: '黑暗晶片', link: `${folderPath}/chips/dark` });
   if (secret)   subItems.push({ text: '秘密晶片', link: `${folderPath}/chips/secret` });
 
   return subItems;
@@ -202,6 +202,7 @@ export const sidebar: DefaultTheme.Sidebar = {
         chips: {
           standard: true,
           secret: true,
+          dark: true,
           versions: {
             redSun: { mega: true, giga: true },
             blueMoon: { mega: true, giga: true }

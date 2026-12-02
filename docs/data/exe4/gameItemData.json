@@ -1,0 +1,1067 @@
+{
+  "series": "exe4",
+  "data": [
+    {
+      "id": "exe4-item-001",
+      "name": {
+        "zh": "PET",
+        "en": "PET",
+        "ja": "PET"
+      },
+      "description": {
+        "zh": "這是熱斗的攜帶型終端機，我就是被安裝在這台PET之中喔。",
+        "en": "This is Netto's portable terminal. I'm the one installed in this PET!",
+        "ja": "これは熱斗の携帯型端末、僕はこのPETの中にインストールされているんだ。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-002",
+      "name": {
+        "zh": "耳機",
+        "en": "Earphones",
+        "ja": "イヤホン"
+      },
+      "description": {
+        "zh": "新款的耳機好像可以阻隔外部的聲音呢。",
+        "en": "New earphones seems like they can block out outside sounds.",
+        "ja": "新しいイヤホン外部の音を遮断できるみたい。"
+      },
+      "obtain": "在立體音響的電腦戰勝綠色領航員取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-003",
+      "name": {
+        "zh": "啟動資料A",
+        "en": "Startup Data A",
+        "ja": "起動データA"
+      },
+      "description": {
+        "zh": "這是驅動電波塔電腦中的聲納系統所需的資料喔。",
+        "en": "This is the data needed to drive the sonar system in the radio tower computer.",
+        "ja": "電波塔のパソコンの中のソナーシステムを駆動するのに必要なデータだよ。"
+      },
+      "obtain": "在電波塔的電腦1與程式君對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-004",
+      "name": {
+        "zh": "啟動資料B",
+        "en": "Startup Data B",
+        "ja": "起動データB"
+      },
+      "description": {
+        "zh": "這是驅動電波塔電腦中的聲納系統所需的資料喔。",
+        "en": "This is the data needed to drive the sonar system in the radio tower computer.",
+        "ja": "電波塔のパソコンの中のソナーシステムを駆動するのに必要なデータだよ。"
+      },
+      "obtain": "在電波塔的電腦2與程式君對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-005",
+      "name": {
+        "zh": "紙片",
+        "en": "Scrap of Paper",
+        "ja": "紙切れ"
+      },
+      "description": {
+        "zh": "1：JO-MON的數量\n2: 秋原區域2的廣場之中分出去的主要街道有幾條？\n3:「電腦蝙蝠」總共有幾隻？\n4: 目前在電波塔的電腦中領航員的數量\n5: 都市區域2的坡道的數量\n6: 都市區域3中指著上方或下方的三角形記號的數量\n7: 秋原町中熊玩偶的數量。",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "火花人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-006",
+      "name": {
+        "zh": "電子佛經",
+        "en": "Electronic Sutra",
+        "ja": "電子仏経"
+      },
+      "description": {
+        "zh": "寫有能鎮住領航員幽靈的電子佛經的卷軸！",
+        "en": "A scroll of electronic sutra that can suppress Navi Ghosts!",
+        "ja": "ナビゴーストを鎮める電子仏経の巻物！"
+      },
+      "obtain": "幽靈女孩優子事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-007",
+      "name": {
+        "zh": "電腦水晶",
+        "en": "Cyber Crystal",
+        "ja": "電脳水晶"
+      },
+      "description": {
+        "zh": "能感應到領航員幽靈所在位置的不可思議的水晶！",
+        "en": "A mysterious crystal that can sense where Navi Ghosts are!",
+        "ja": "ナビゴーストの居場所を感じ取ることができる不思議な水晶！"
+      },
+      "obtain": "幽靈女孩優子事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-008",
+      "name": {
+        "zh": "日暮屋的傳單",
+        "en": "Higurashi Shop Flyer",
+        "ja": "日暮屋のチラシ"
+      },
+      "description": {
+        "zh": "日暮屋的傳單！現在有10枚！",
+        "en": "A Higurashi Shop flyer! You have 10 now!",
+        "ja": "日暮屋のチラシ！今は10枚あるよ！"
+      },
+      "obtain": "數字人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-009",
+      "name": {
+        "zh": "日暮屋電腦鑰匙",
+        "en": "Higurashi Computer Key",
+        "ja": "日暮屋電脳倉庫の鍵"
+      },
+      "description": {
+        "zh": "都市區域的日暮屋倉庫的鑰匙！",
+        "en": "The key to the Higurashi warehouse in the urban area!",
+        "ja": "都市エリアの日暮屋倉庫の鍵！"
+      },
+      "obtain": "數字人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-010",
+      "name": {
+        "zh": "水槍",
+        "en": "Water Gun",
+        "ja": "水鉄砲"
+      },
+      "description": {
+        "zh": "能消除電腦世界火災的水槍。",
+        "en": "A water gun that can extinguish fires in the cyber world.",
+        "ja": "電脳世界の火災を消すことができる水鉄砲。"
+      },
+      "obtain": "水人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-011",
+      "name": {
+        "zh": "滅火彈",
+        "en": "Extinguishing Bullet",
+        "ja": "消火弾"
+      },
+      "description": {
+        "zh": "能以強大的水力滅火的子彈。",
+        "en": "A bullet that extinguishes fire with powerful water pressure.",
+        "ja": "強い水力で火を消す弾。"
+      },
+      "obtain": "水人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-012",
+      "name": {
+        "zh": "機票",
+        "en": "Air Ticket",
+        "ja": "飛行機のチケット"
+      },
+      "description": {
+        "zh": "前往外國需使用的飛機機票！",
+        "en": "A plane ticket needed to travel abroad!",
+        "ja": "外国へ行くのに必要な飛行機のチケット！"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-013",
+      "name": {
+        "zh": "網路護照",
+        "en": "Net Passport",
+        "ja": "ネットパスポート"
+      },
+      "description": {
+        "zh": "有了這個的話，就能自由地來回世界各地的網路了。",
+        "en": "With this, you can freely travel networks around the world.",
+        "ja": "これがあれば、世界各地のネットワークを自由に行き来できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-014",
+      "name": {
+        "zh": "鑰匙資料A",
+        "en": "Key Data A",
+        "ja": "鍵データA"
+      },
+      "description": {
+        "zh": "鑰匙形狀的資料，似乎要集齊4份才能啟動。",
+        "en": "Key-shaped data. Seems you need to collect all 4 to activate it.",
+        "ja": "鍵の形をしたデータ、4つ集めないと起動できないみたい。"
+      },
+      "obtain": "第五章中取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-015",
+      "name": {
+        "zh": "鑰匙資料B",
+        "en": "Key Data B",
+        "ja": "鍵データB"
+      },
+      "description": {
+        "zh": "鑰匙形狀的資料，似乎要集齊4份才能啟動。",
+        "en": "Key-shaped data. Seems you need to collect all 4 to activate it.",
+        "ja": "鍵の形をしたデータ、4つ集めないと起動できないみたい。"
+      },
+      "obtain": "第五章中取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-016",
+      "name": {
+        "zh": "鑰匙資料C",
+        "en": "Key Data C",
+        "ja": "鍵データC"
+      },
+      "description": {
+        "zh": "鑰匙形狀的資料，似乎要集齊4份才能啟動。",
+        "en": "Key-shaped data. Seems you need to collect all 4 to activate it.",
+        "ja": "鍵の形をしたデータ、4つ集めないと起動できないみたい。"
+      },
+      "obtain": "第五章中取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-017",
+      "name": {
+        "zh": "鑰匙資料D",
+        "en": "Key Data D",
+        "ja": "鍵データD"
+      },
+      "description": {
+        "zh": "鑰匙形狀的資料，似乎要集齊4份才能啟動。",
+        "en": "Key-shaped data. Seems you need to collect all 4 to activate it.",
+        "ja": "鍵の形をしたデータ、4つ集めないと起動できないみたい。"
+      },
+      "obtain": "第五章中取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-018",
+      "name": {
+        "zh": "電腦竹刀",
+        "en": "Cyber Shinai",
+        "ja": "電脳竹刀"
+      },
+      "description": {
+        "zh": "電腦竹刀，因為是練習用的所以有點重。",
+        "en": "Cyber bamboo sword, since it's for practice it's a bit heavy.",
+        "ja": "電脳竹刀、練習用なので少し重い。"
+      },
+      "obtain": "劍道人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-019",
+      "name": {
+        "zh": "合格證書1",
+        "en": "Passing Certificate 1",
+        "ja": "合格証書1"
+      },
+      "description": {
+        "zh": "通過劍道人的訓練的證明。",
+        "en": "Proof of passing SwordMan's training.",
+        "ja": "剣道人の訓練を通過した証明。"
+      },
+      "obtain": "劍道人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-020",
+      "name": {
+        "zh": "合格證書2",
+        "en": "Passing Certificate 2",
+        "ja": "合格証書2"
+      },
+      "description": {
+        "zh": "通過劍道人的訓練的證明。",
+        "en": "Proof of passing SwordMan's training.",
+        "ja": "剣道人の訓練を通過した証明。"
+      },
+      "obtain": "劍道人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-021",
+      "name": {
+        "zh": "合格證書3",
+        "en": "Passing Certificate 3",
+        "ja": "合格証書3"
+      },
+      "description": {
+        "zh": "通過劍道人的訓練的證明。",
+        "en": "Proof of passing SwordMan's training.",
+        "ja": "剣道人の訓練を通過した証明。"
+      },
+      "obtain": "劍道人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-022",
+      "name": {
+        "zh": "水神大人",
+        "en": "Water God Statue",
+        "ja": "水神様"
+      },
+      "description": {
+        "zh": "水神大人的神像，持有它就代表你是今年的水神加護者。",
+        "en": "A statue of the Water God. Holding it means you are this year's Water God Guardian.",
+        "ja": "水神様の神像、持っていると今年の水神加護者だということ。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-023",
+      "name": {
+        "zh": "獅子的鑰匙",
+        "en": "Lion Key",
+        "ja": "獅子の鍵"
+      },
+      "description": {
+        "zh": "用來開啟亞弗利克區域某扇門的鑰匙。",
+        "en": "A key to open a door in the Africa Area.",
+        "ja": "アフリックエリアのあるドアを開けるための鍵。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-024",
+      "name": {
+        "zh": "紅色的鑰匙",
+        "en": "Red Key",
+        "ja": "赤の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-025",
+      "name": {
+        "zh": "藍色的鑰匙",
+        "en": "Blue Key",
+        "ja": "青の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-026",
+      "name": {
+        "zh": "綠色的鑰匙",
+        "en": "Green Key",
+        "ja": "緑の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-027",
+      "name": {
+        "zh": "黃色的鑰匙",
+        "en": "Yellow Key",
+        "ja": "黄色の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-028",
+      "name": {
+        "zh": "白色的鑰匙",
+        "en": "White Key",
+        "ja": "白の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-029",
+      "name": {
+        "zh": "黑色的鑰匙",
+        "en": "Black Key",
+        "ja": "黒の鍵"
+      },
+      "description": {
+        "zh": "用來開啟星雲設置的門的鑰匙。",
+        "en": "A key to open a door set by Nebula.",
+        "ja": "星雲が設置したドアを開けるための鍵。"
+      },
+      "obtain": "布魯斯事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-030",
+      "name": {
+        "zh": "發信器",
+        "en": "Transmitter",
+        "ja": "発信器"
+      },
+      "description": {
+        "zh": "可以從現實世界知道我的所在位置的發信器。",
+        "en": "A transmitter that lets you know my location from the real world.",
+        "ja": "現実世界から、僕の居場所を知ることができる発信器。"
+      },
+      "obtain": "最終章最得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-031",
+      "name": {
+        "zh": "都市鑰匙資料",
+        "en": "Urban Key Data",
+        "ja": "都市鍵データ"
+      },
+      "description": {
+        "zh": "可以打開都市區域2中電腦門的鑰匙。",
+        "en": "A key that can open the cyber door in Urban Area 2.",
+        "ja": "都市エリア2にある電脳ドアを開けることができる鍵。"
+      },
+      "obtain": "亞美羅帕公職人員對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-032",
+      "name": {
+        "zh": "爸爸的信",
+        "en": "Dad's Letter",
+        "ja": "パパの手紙"
+      },
+      "description": {
+        "zh": "爸爸寫給熱斗的郵件！",
+        "en": "An email from Dad to Netto!",
+        "ja": "パパが熱斗に書いたメールだ！"
+      },
+      "obtain": "與NASA的職員對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-033",
+      "name": {
+        "zh": "C滑軌",
+        "en": "C Slider",
+        "ja": "Cスライダー"
+      },
+      "description": {
+        "zh": "可以在電腦世界中奔馳的交通工具！",
+        "en": "A vehicle that can speed through the cyber world!",
+        "ja": "電脳世界を駆け抜ける交通ツール！"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-034",
+      "name": {
+        "zh": "星雲通行碼",
+        "en": "Nebula Passcode",
+        "ja": "星雲通行証"
+      },
+      "description": {
+        "zh": "似乎是星雲團員持有的秘密鑰匙。",
+        "en": "Seems to be the secret key held by Nebula members.",
+        "ja": "星雲団員が持っている秘密の鍵のようだ。"
+      },
+      "obtain": "完成裏網路4的「我們的太陽」支線任務",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-035",
+      "name": {
+        "zh": "迷你獎盃",
+        "en": "Mini Trophy",
+        "ja": "ミニトロフィー"
+      },
+      "description": {
+        "zh": "這是電算市中首席網路對戰員的象徵呢！",
+        "en": "This is the symbol of the top NetBattler in DenTech City!",
+        "ja": "これは電算市で首席ネットバトラーの象徴だね！"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-036",
+      "name": {
+        "zh": "中獎盃",
+        "en": "Medium Trophy",
+        "ja": "中トロフィー"
+      },
+      "description": {
+        "zh": "是日本第一的網路對戰員的象徵呢！",
+        "en": "The symbol of Japan's No.1 NetBattler!",
+        "ja": "日本一のネットバトラーの象徴だね！"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-037",
+      "name": {
+        "zh": "白色旋轉",
+        "en": "White Spinner",
+        "ja": "白のスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉白色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the white program part.",
+        "ja": "カスタマイザーの中でL・Rを使って白いプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-038",
+      "name": {
+        "zh": "粉色旋轉",
+        "en": "Pink Spinner",
+        "ja": "ピンクのスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉粉紅色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the pink program part.",
+        "ja": "カスタマイザーの中でL・Rを使ってピンクのプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-039",
+      "name": {
+        "zh": "黃色旋轉",
+        "en": "Yellow Spinner",
+        "ja": "黄色のスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉黃色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the yellow program part.",
+        "ja": "カスタマイザーの中でL・Rを使って黄色のプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-040",
+      "name": {
+        "zh": "紅色旋轉",
+        "en": "Red Spinner",
+        "ja": "赤のスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉紅色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the red program part.",
+        "ja": "カスタマイザーの中でL・Rを使って赤いプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-041",
+      "name": {
+        "zh": "藍色旋轉",
+        "en": "Blue Spinner",
+        "ja": "青のスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉藍色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the blue program part.",
+        "ja": "カスタマイザーの中でL・Rを使って青いプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-042",
+      "name": {
+        "zh": "綠色旋轉",
+        "en": "Green Spinner",
+        "ja": "緑のスピン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L·R來旋轉綠色的程式零件。",
+        "en": "In the Customizer, you can use L and R to rotate the green program part.",
+        "ja": "カスタマイザーの中でL・Rを使って緑のプログラムパーツを回転できる。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-043",
+      "name": {
+        "zh": "美露的通行碼",
+        "en": "Mayl's Passcode",
+        "ja": "メイルのパスコード"
+      },
+      "description": {
+        "zh": "寫著將美露的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Mayl's homepage to the network.",
+        "ja": "メイルのホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-044",
+      "name": {
+        "zh": "迪卡歐的通行碼",
+        "en": "Dex's Passcode",
+        "ja": "デカオのパスコード"
+      },
+      "description": {
+        "zh": "寫著將迪卡歐的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Dex's homepage to the network.",
+        "ja": "デカオのホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "郵件取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-045",
+      "name": {
+        "zh": "雅伊朵的通行碼",
+        "en": "Yai's Passcode",
+        "ja": "ヤイトのパスコード"
+      },
+      "description": {
+        "zh": "寫著將雅伊朵的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Yai's homepage to the network.",
+        "ja": "ヤイトのホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "郵件取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-046",
+      "name": {
+        "zh": "上文電器通行碼",
+        "en": "Kamifumi Electric Passcode",
+        "ja": "上文電器パスコード"
+      },
+      "description": {
+        "zh": "寫著將上文電器的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Kamifumi Electric's homepage to the network.",
+        "ja": "上文電器のホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "電氣街廣場與大叔對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-047",
+      "name": {
+        "zh": "天空之城通行碼",
+        "en": "Sky Castle Passcode",
+        "ja": "天空の城パスコード"
+      },
+      "description": {
+        "zh": "寫著將天空之城的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Sky Castle's homepage to the network.",
+        "ja": "天空の城のホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "在天空之城的首頁與傳送點的程式君對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-048",
+      "name": {
+        "zh": "旅館的通行碼",
+        "en": "Hotel Passcode",
+        "ja": "旅館のパスコード"
+      },
+      "description": {
+        "zh": "寫著將亞美羅帕大飯店的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Ameropa Hotel's homepage to the network.",
+        "ja": "アメロッパ大飯店のホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": null,
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-049",
+      "name": {
+        "zh": "太空通行碼",
+        "en": "Space Passcode",
+        "ja": "宇宙パスコード"
+      },
+      "description": {
+        "zh": "寫著將夏羅宇宙基地的首頁與網路連結的通行碼文件。",
+        "en": "A passcode file that links Sharo Space Base's homepage to the network.",
+        "ja": "シャロ宇宙基地のホームページをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "裏網路3與公職領航員對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-050",
+      "name": {
+        "zh": "雅吉納通行碼",
+        "en": "Yaguna Passcode",
+        "ja": "ヤグナパスコード"
+      },
+      "description": {
+        "zh": "寫著將雅吉納佛像的電腦與網路連結的通行碼文件。",
+        "en": "A passcode file that links Yaguna Buddha's computer to the network.",
+        "ja": "ヤグナ仏像のパソコンをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "在佛像的電腦給6000Z比紫色領航員",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-051",
+      "name": {
+        "zh": "亞弗利克通行碼",
+        "en": "Africa Passcode",
+        "ja": "アフリックパスコード"
+      },
+      "description": {
+        "zh": "寫著將努波波像的電腦與網路連結的通行碼文件。",
+        "en": "A passcode file that links Nubobo statue's computer to the network.",
+        "ja": "ヌボボ像のパソコンをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "努波波像的電腦與傳送點附近的領航員對話後連續3場病毒戰，戰勝後取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-052",
+      "name": {
+        "zh": "夏羅通行碼",
+        "en": "Sharo Passcode",
+        "ja": "シャロパスコード"
+      },
+      "description": {
+        "zh": "寫著將夏羅的計算機的電腦與網路連結的通行碼文件。",
+        "en": "A passcode file that links Sharo's computer to the network.",
+        "ja": "シャロの計算機のパソコンをネットワークに接続するパスコードファイル。"
+      },
+      "obtain": "夏羅區域與綠色領航員對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-053",
+      "name": {
+        "zh": "美露的橫幅圖像",
+        "en": "Mayl's Banner Image",
+        "ja": "メイルのバナー画像"
+      },
+      "description": {
+        "zh": "美露的首頁橫幅圖像！",
+        "en": "Mayl's Homepage banner image!",
+        "ja": "メイルのホームページバナー画像！"
+      },
+      "obtain": "在美露的首頁與程式君對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-054",
+      "name": {
+        "zh": "迪卡歐的橫幅圖像",
+        "en": "Dex's Banner Image",
+        "ja": "デカオのバナー画像"
+      },
+      "description": {
+        "zh": "迪卡歐的首頁橫幅圖像！",
+        "en": "Dex's Homepage banner image!",
+        "ja": "デカオのホームページバナー画像！"
+      },
+      "obtain": "在迪卡歐的首頁與程式君對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-055",
+      "name": {
+        "zh": "雅伊朵的橫幅圖像",
+        "en": "Yai's Banner Image",
+        "ja": "ヤイトのバナー画像"
+      },
+      "description": {
+        "zh": "雅伊朵的首頁橫幅圖像！",
+        "en": "Yai's Homepage banner image!",
+        "ja": "ヤイトのホームページバナー画像！"
+      },
+      "obtain": "在雅伊朵的首頁與程式君對話取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-056",
+      "name": {
+        "zh": "上文電器的橫幅圖像",
+        "en": "Kamifumi Electric Banner Image",
+        "ja": "上文電器のバナー画像"
+      },
+      "description": {
+        "zh": "上文電器的首頁橫幅圖像！",
+        "en": "Kamifumi Electric's Homepage banner image!",
+        "ja": "上文電器のホームページバナー画像！"
+      },
+      "obtain": "在天空之城完成收集50pt後，郵件取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-057",
+      "name": {
+        "zh": "天空之城的橫幅圖像",
+        "en": "Sky Castle Banner Image",
+        "ja": "天空の城のバナー画像"
+      },
+      "description": {
+        "zh": "天空之城的首頁橫幅圖像！",
+        "en": "Sky Castle's Homepage banner image!",
+        "ja": "天空の城のホームページバナー画像！"
+      },
+      "obtain": "在天空之城的首頁與程式君對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-058",
+      "name": {
+        "zh": "旅館的橫幅圖像",
+        "en": "Hotel Banner Image",
+        "ja": "旅館のバナー画像"
+      },
+      "description": {
+        "zh": "亞美羅帕大飯店的首頁橫幅圖像！",
+        "en": "Ameropa Hotel's Homepage banner image!",
+        "ja": "アメロッパ大飯店のホームページバナー画像！"
+      },
+      "obtain": "郵件取得",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-059",
+      "name": {
+        "zh": "太空橫幅圖像",
+        "en": "Space Banner Image",
+        "ja": "宇宙バナー画像"
+      },
+      "description": {
+        "zh": "夏羅宇宙基地的首頁橫幅圖像！",
+        "en": "Sharo Space Base's Homepage banner image!",
+        "ja": "シャロ宇宙基地のホームページバナー画像！"
+      },
+      "obtain": "在宇宙基地的首頁與程式君對話",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    }
+  ]
+}

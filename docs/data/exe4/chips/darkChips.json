@@ -1,0 +1,154 @@
+[
+  {
+    "no": "1",
+    "name": {
+      "zh": "黑暗加農砲",
+      "en": "Dark Cannon",
+      "ja": "ダークキャノン"
+    },
+    "element": "無",
+    "damage": "???",
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "2",
+    "name": {
+      "zh": "黑暗劍",
+      "en": "Dark Sword",
+      "ja": "ダークソード"
+    },
+    "element": "劍",
+    "damage": "???",
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "3",
+    "name": {
+      "zh": "黑暗槍",
+      "en": "Dark Lance",
+      "ja": "ダークランス"
+    },
+    "element": "無",
+    "damage": "???",
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "4",
+    "name": {
+      "zh": "黑暗散射",
+      "en": "Dark Spread",
+      "ja": "ダークスプレッド"
+    },
+    "element": "無",
+    "damage": 400,
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "5",
+    "name": {
+      "zh": "黑暗火神砲",
+      "en": "Dark Vulcan",
+      "ja": "ダークバルカン"
+    },
+    "element": "無",
+    "damage": 20,
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "6",
+    "name": {
+      "zh": "黑暗戰場",
+      "en": "Dark Stage",
+      "ja": "ダークステージ"
+    },
+    "element": "無",
+    "damage": 0,
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "7",
+    "name": {
+      "zh": "黑暗炸彈",
+      "en": "Dark Bomb",
+      "ja": "ダークボム"
+    },
+    "element": "無",
+    "damage": 200,
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  },
+  {
+    "no": "8",
+    "name": {
+      "zh": "黑暗回復",
+      "en": "Dark Recover",
+      "ja": "ダークリカバリー"
+    },
+    "element": "無",
+    "damage": 200,
+    "codes": [],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 0,
+    "description": {
+      "zh": "從一己私慾中誕生惡魔的黑暗晶片・・・",
+      "en": "A dark chip of a demon born from selfish desire...",
+      "ja": "身勝手な欲望から悪魔を生み出すダークチップ・・・"
+    }
+  }
+]

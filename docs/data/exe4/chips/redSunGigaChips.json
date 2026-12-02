@@ -1,67 +1,97 @@
 [
   {
     "no": "1",
-    "nameZh": "流星紅日",
-    "nameJp": "メテオレッドサン",
-    "nameEn": "RedSun",
+    "name": {
+      "zh": "流星紅日",
+      "en": "RedSun",
+      "ja": "メテオレッドサン"
+    },
     "element": "無",
     "damage": "???",
     "codes": ["R"],
     "memory": "90 MB",
     "drops": [],
     "rarity": 5,
-    "description": "瞄準前方3格處降下紅日的隕石進行攻擊！"
+    "description": {
+      "zh": "瞄準前方3格處降下紅日的隕石進行攻擊！",
+      "en": "Rain RedSun meteors down 3 panels ahead!",
+      "ja": "前3マスにレッドサンの隕石を降らせ攻撃！"
+    }
   },
   {
     "no": "2",
-    "nameZh": "神聖夢幻",
-    "nameJp": "ホーリードリーム",
-    "nameEn": "HolyDrem",
+    "name": {
+      "zh": "神聖夢幻",
+      "en": "HolyDrem",
+      "ja": "ホーリードリーム"
+    },
     "element": "Obstacle",
     "damage": 50,
     "codes": ["S"],
     "memory": "92 MB",
     "drops": [],
     "rarity": 5,
-    "description": ""
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
   },
   {
     "no": "3",
-    "nameZh": "佛魯迪",
-    "nameJp": "フォルテ",
-    "nameEn": "Bass",
+    "name": {
+      "zh": "佛魯迪",
+      "en": "Bass",
+      "ja": "フォルテ"
+    },
     "element": "無",
     "damage": 60,
     "codes": ["X"],
     "memory": "95 MB",
     "drops": [],
     "rarity": 5,
-    "description": ""
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
   },
   {
     "no": "4",
-    "nameZh": "BUG集氣",
-    "nameJp": "バグチャージ",
-    "nameEn": "BugCharg",
+    "name": {
+      "zh": "BUG集氣",
+      "en": "BugCharg",
+      "ja": "バグチャージ"
+    },
     "element": "無",
     "damage": 80,
     "codes": ["C"],
     "memory": "77 MB",
     "drops": [],
     "rarity": 5,
-    "description": ""
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
   },
   {
     "no": "5",
-    "nameZh": "黑色防護罩",
-    "nameJp": "ブラックバリア",
-    "nameEn": "BlakBarr",
+    "name": {
+      "zh": "黑色防護罩",
+      "en": "BlakBarr",
+      "ja": "ブラックバリア"
+    },
     "element": "Sword",
     "damage": null,
     "codes": ["Z"],
     "memory": "87 MB",
     "drops": [],
     "rarity": 5,
-    "description": ""
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
   }
 ]

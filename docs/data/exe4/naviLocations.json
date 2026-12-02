@@ -17,7 +17,7 @@
       {
         "versionType": "V2",
         "location": "秋原區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/aquaman_v2.webp",
         "locationEn": "Akihara Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": false,
@@ -70,7 +70,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 6",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/protoman_v2.webp",
         "locationEn": "Undernet 6",
         "locationJp": "ウラインターネット6",
         "isRandom": false,
@@ -123,7 +123,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 2",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/junkman_v2.webp",
         "locationEn": "Undernet 2",
         "locationJp": "ウラインターネット2",
         "isRandom": false,
@@ -176,7 +176,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 3",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/metalman_v2.webp",
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
@@ -229,7 +229,7 @@
       {
         "versionType": "V2",
         "location": "都市區域 4",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/numberman_v2.webp",
         "locationEn": "Town Area 4",
         "locationJp": "タウンエリア4",
         "isRandom": false,
@@ -282,7 +282,7 @@
       {
         "versionType": "V2",
         "location": "樂園區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/woodman_v2.webp",
         "locationEn": "Park Area 1",
         "locationJp": "パークエリア1",
         "isRandom": false,
@@ -335,7 +335,7 @@
       {
         "versionType": "V2",
         "location": "都市區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/fireman_v2.webp",
         "locationEn": "Town Area 2",
         "locationJp": "タウンエリア2",
         "isRandom": false,
@@ -388,7 +388,7 @@
       {
         "versionType": "V2",
         "location": "秋原區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/gutsman_v2.webp",
         "locationEn": "Akihara Area 2",
         "locationJp": "秋原エリア2",
         "isRandom": false,
@@ -441,7 +441,7 @@
       {
         "versionType": "V2",
         "location": "都市區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/roll_v2.webp",
         "locationEn": "Town Area 3",
         "locationJp": "タウンエリア3",
         "isRandom": false,
@@ -494,7 +494,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 1",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/xxx.webp",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": false,
@@ -547,7 +547,7 @@
       {
         "versionType": "V2",
         "location": "亞美羅帕區域",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/thunderman_v2.webp",
         "locationEn": "Ameroppa Area",
         "locationJp": "アメロッパエリア",
         "isRandom": false,
@@ -600,7 +600,7 @@
       {
         "versionType": "V2",
         "location": "雅吉納區域",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/windman_v2.webp",
         "locationEn": "YumLand Area",
         "locationJp": "アジーナエリア",
         "isRandom": false,
@@ -653,7 +653,7 @@
       {
         "versionType": "V2",
         "location": "夏羅區域",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/coldman_v2.webp",
         "locationEn": "Sharo Area",
         "locationJp": "シャーロエリア",
         "isRandom": false,
@@ -697,7 +697,7 @@
       {
         "versionType": "V2",
         "location": "亞弗利克區域",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/xxxxx.webp",
         "locationEn": "Affric Area",
         "locationJp": "アッフリクエリア",
         "isRandom": false,
@@ -741,7 +741,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 5",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/xxxxx.webp",
         "locationEn": "Undernet 5",
         "locationJp": "ウラインターネット5",
         "isRandom": false,
@@ -785,7 +785,7 @@
       {
         "versionType": "V2",
         "location": "秋原區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/sparkman_v2.webp",
         "locationEn": "Akihara Area 3",
         "locationJp": "秋原エリア3",
         "isRandom": false,
@@ -829,7 +829,7 @@
       {
         "versionType": "V2",
         "location": "都市區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/topman_v2.webp",
         "locationEn": "Town Area 1",
         "locationJp": "タウンエリア1",
         "isRandom": false,
@@ -873,7 +873,7 @@
       {
         "versionType": "V2",
         "location": "樂園區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/videoman_v2.webp",
         "locationEn": "Park Area 3",
         "locationJp": "パークエリア3",
         "isRandom": false,
@@ -917,7 +917,7 @@
       {
         "versionType": "V2",
         "location": "樂園區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/burnman_v2.webp",
         "locationEn": "Park Area 2",
         "locationJp": "パークエリア2",
         "isRandom": false,
