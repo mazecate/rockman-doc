@@ -760,7 +760,7 @@
         "en": "Automatically shrinks body size through narrow paths",
         "ja": "狭い通路を通る際、自動的に体サイズを圧縮する"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/press_program.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -785,7 +785,7 @@
         "en": "Converts Fire and Aqua chips into energy released from body!",
         "ja": "炎・水属性チップを力に変換し体から放出する！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/press_program.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -810,7 +810,7 @@
         "en": "Reveals hidden prototypes in paths and areas",
         "ja": "通路などに隠れているプロトが見えるようになる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/proto_scope.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1010,7 +1010,7 @@
         "en": "Increases Regular Memory by 5MB!",
         "ja": "レギュラー容量が5MBアップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/regular_up_plus_5_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1035,7 +1035,7 @@
         "en": "Increases Regular Memory by 5MB!",
         "ja": "レギュラー容量が5MBアップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/regular_up_plus_5_yellow.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1510,7 +1510,7 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/weapon_plus_1_pink.png",
       "obtainImage": "/images/exe3/parts/parts_10.webp",
       "compressionCommand": ""
     },
@@ -1535,7 +1535,7 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/weapon_plus_1_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1560,7 +1560,7 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/weapon_plus_1_yellow.png",
       "obtainImage": "/images/exe3/parts/parts_17.webp",
       "compressionCommand": ""
     },
