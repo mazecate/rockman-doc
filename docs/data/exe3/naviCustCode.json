@@ -3,7 +3,7 @@
     {
       "code": "KTEIUE2D",
       "effect": {
-        "zh": "霸體",
+        "zh": "超級裝甲",
         "en": "Super Armor",
         "ja": "スーパーアーマー"
       },
@@ -16,7 +16,7 @@
     {
       "code": "SI1IEMGO",
       "effect": {
-        "zh": "破防破壞",
+        "zh": "破碎飛彈",
         "en": "Break Buster",
         "ja": "ブレイクバスター"
       },
@@ -29,7 +29,7 @@
     {
       "code": "SKDSHUEO",
       "effect": {
-        "zh": "蓄力破防",
+        "zh": "破碎集氣",
         "en": "Break Charge",
         "ja": "ブレイクチャージ"
       },
@@ -42,7 +42,7 @@
     {
       "code": "JDKGJ1U2",
       "effect": {
-        "zh": "超級資料夾 +1",
+        "zh": "MEGA資料夾 +1",
         "en": "Mega Folder +1",
         "ja": "メガフォルダ1"
       },
@@ -55,7 +55,7 @@
     {
       "code": "3DIVNEIQ",
       "effect": {
-        "zh": "超級資料夾 +2",
+        "zh": "MEGA資料夾 +2",
         "en": "Mega Folder +2",
         "ja": "メガフォルダ2"
       },
@@ -68,7 +68,7 @@
     {
       "code": "URY33RRO",
       "effect": {
-        "zh": "超級資料夾 +3",
+        "zh": "MEGA資料夾 +3",
         "en": "Mega Folder +3",
         "ja": "メガフォルダ3"
       },
@@ -81,7 +81,7 @@
     {
       "code": "FFIM1OWE",
       "effect": {
-        "zh": "超級資料夾 +4",
+        "zh": "MEGA資料夾 +4",
         "en": "Mega Folder +4",
         "ja": "メガフォルダ4"
       },
@@ -94,7 +94,7 @@
     {
       "code": "SKFBM3UW",
       "effect": {
-        "zh": "超級資料夾 +5",
+        "zh": "MEGA資料夾 +5",
         "en": "Mega Folder +5",
         "ja": "メガフォルダ5"
       },
@@ -120,7 +120,7 @@
     {
       "code": "EIR3BM3I",
       "effect": {
-        "zh": "護盾",
+        "zh": "盾",
         "en": "Shield",
         "ja": "シールド"
       },
@@ -133,7 +133,7 @@
     {
       "code": "SK13EO1M",
       "effect": {
-        "zh": "反彈",
+        "zh": "反射",
         "en": "Reflect",
         "ja": "リフレクト"
       },
@@ -146,7 +146,7 @@
     {
       "code": "GKHU1KHI",
       "effect": {
-        "zh": "暗影鞋",
+        "zh": "影子鞋",
         "en": "Shadow Shoes",
         "ja": "シャドーシューズ"
       },
@@ -172,7 +172,7 @@
     {
       "code": "L3KJGUEO",
       "effect": {
-        "zh": "替身魔法",
+        "zh": "替身魔術",
         "en": "Anti-Damage",
         "ja": "カワリミマジック"
       },
@@ -185,7 +185,7 @@
     {
       "code": "UIEU2NGO",
       "effect": {
-        "zh": "忍者衝刺",
+        "zh": "忍術衝刺",
         "en": "Shinobi Dash",
         "ja": "シノビダッシュ"
       },
@@ -198,7 +198,7 @@
     {
       "code": "SKJGURN2",
       "effect": {
-        "zh": "內搭衣（HP 1 時可撐住一次致命傷）",
+        "zh": "緊身衣",
         "en": "Undershirt",
         "ja": "アンダーシャツ"
       },
@@ -224,7 +224,7 @@
     {
       "code": "ZN3UDOIQ",
       "effect": {
-        "zh": "空氣鞋",
+        "zh": "飛行鞋",
         "en": "Air Shoes",
         "ja": "エアシューズ"
       },
@@ -250,7 +250,7 @@
     {
       "code": "XBCJF2RI",
       "effect": {
-        "zh": "快速計量表",
+        "zh": "快速量表",
         "en": "Quick Gauge",
         "ja": "クイックゲージ"
       },
@@ -263,7 +263,7 @@
     {
       "code": "KSIK1EIG",
       "effect": {
-        "zh": "千兆資料夾 +1",
+        "zh": "GIGA資料夾 +1",
         "en": "Giga Folder +1",
         "ja": "ギガフォルダ1"
       },
@@ -468,5 +468,5 @@
         "ja": "歩いたマスが毒パネルになる"
       }
     }
-  ]  
+  ]
 }
