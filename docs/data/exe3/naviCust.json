@@ -2,762 +2,1714 @@
   "series": "exe3",
   "parts": [
     {
-      "nameZh": "超級裝甲",
-      "nameEn": "Super Armor",
-      "nameJp": "スーパーアーマー",
-      "color": "紅",
-      "method": "氣力型態升級至 LV2",
-      "effect": "就算受到攻擊也不會硬直！",
+      "name": {
+        "zh": "超級裝甲",
+        "en": "Super Armor",
+        "ja": "スーパーアーマー"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "氣力型態升級至 LV2",
+        "en": "Upgrade Guts Style to Lv.2",
+        "ja": "ガッツスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "就算受到攻擊也不會硬直！",
+        "en": "Prevents flinching when taking damage!",
+        "ja": "ダメージを受けてもひるまなくなる！"
+      },
       "programImage": "/images/exe3/parts/super_armor.png",
       "obtainImage": "",
       "compressionCommand": "↑→↑Ｒ↑↓"
     },
     {
-      "nameZh": "破碎飛彈",
-      "nameEn": "Break Buster",
-      "nameJp": "ブレイクバスター",
-      "color": "紅",
-      "method": "氣力型態升級至 LV3",
-      "effect": "洛克砲會變得能貫通對手的防禦！",
+      "name": {
+        "zh": "破碎飛彈",
+        "en": "Break Buster",
+        "ja": "ブレイクバスター"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "氣力型態升級至 LV3",
+        "en": "Upgrade Guts Style to Lv.3",
+        "ja": "ガッツスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "洛克砲會變得能貫通對手的防禦！",
+        "en": "Buster shots pierce enemy guards!",
+        "ja": "ロックバスターがガードを貫通するようになる！"
+      },
       "programImage": "/images/exe3/parts/break_buster.png",
       "obtainImage": null,
       "compressionCommand": "RAB↓LL"
     },
     {
-      "nameZh": "破碎集氣",
-      "nameEn": "Break Charge",
-      "nameJp": "ブレイクチャージ",
-      "color": "紅",
-      "method": "氣力型態升級至 LV4",
-      "effect": "集氣射擊會變得能貫通對手的防禦！",
+      "name": {
+        "zh": "破碎集氣",
+        "en": "Break Charge",
+        "ja": "ブレイクチャージ"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "氣力型態升級至 LV4",
+        "en": "Upgrade Guts Style to Lv.4",
+        "ja": "ガッツスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "集氣射擊會變得能貫通對手的防禦！",
+        "en": "Charge shots pierce enemy guards!",
+        "ja": "チャージショットがガードを貫通するようになる！"
+      },
       "programImage": "/images/exe3/parts/break_charge_red.png",
       "obtainImage": null,
       "compressionCommand": "BA←L↑B",
       "isGet": false
     },
     {
-      "nameZh": "破碎集氣",
-      "nameEn": "Break Charge",
-      "nameJp": "ブレイクチャージ",
-      "color": "橙",
-      "method": "第4章電視台大廳取得",
-      "effect": "集氣射擊會變得能貫通對手的防禦！",
+      "name": {
+        "zh": "破碎集氣",
+        "en": "Break Charge",
+        "ja": "ブレイクチャージ"
+      },
+      "color": {
+        "zh": "橙",
+        "en": "Orange",
+        "ja": "オレンジ"
+      },
+      "method": {
+        "zh": "第4章電視台大廳取得",
+        "en": "Obtained in TV Station Lobby in Chapter 4",
+        "ja": "第4章 テレビ局ロビーで入手"
+      },
+      "effect": {
+        "zh": "集氣射擊會變得能貫通對手的防禦！",
+        "en": "Charge shots pierce enemy guards!",
+        "ja": "チャージショットがガードを貫通するようになる！"
+      },
       "programImage": "/images/exe3/parts/break_charge_orange.png",
       "obtainImage": "/images/exe3/parts/parts_14.webp",
       "compressionCommand": "BA←L↑B"
     },
     {
-      "nameZh": "改裝1",
-      "nameEn": "Custom 1",
-      "nameJp": "カスタム 1",
-      "color": "藍",
-      "method": "改裝型態升級至 LV2",
-      "effect": "在改裝視窗最初可選的晶片枚數+1",
+      "name": {
+        "zh": "改裝1",
+        "en": "Custom 1",
+        "ja": "カスタム 1"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "改裝型態升級至 LV2",
+        "en": "Upgrade Custom Style to Lv.2",
+        "ja": "カスタムスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "在改裝視窗最初可選的晶片枚數+1",
+        "en": "+1 starting chip selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+1"
+      },
       "programImage": "/images/exe3/parts/custom1_blue.png",
       "obtainImage": null,
       "compressionCommand": "→→→↑←B"
     },
     {
-      "nameZh": "改裝1",
-      "nameEn": "Custom 1",
-      "nameJp": "カスタム 1",
-      "color": "黃",
-      "method": "改裝型態升級至 LV3",
-      "effect": "在改裝視窗最初可選的晶片枚數+1",
+      "name": {
+        "zh": "改裝1",
+        "en": "Custom 1",
+        "ja": "カスタム 1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "改裝型態升級至 LV3",
+        "en": "Upgrade Custom Style to Lv.3",
+        "ja": "カスタムスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "在改裝視窗最初可選的晶片枚數+1",
+        "en": "+1 starting chip selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+1"
+      },
       "programImage": "/images/exe3/parts/custom1_yellow.png",
       "obtainImage": null,
       "compressionCommand": "→→→↑←B"
     },
     {
-      "nameZh": "改裝2",
-      "nameEn": "Custom 2",
-      "nameJp": "カスタム 2",
-      "color": "藍",
-      "method": "改裝型態升級至 LV4",
-      "effect": "在改裝視窗最初可選的晶片枚數+2",
+      "name": {
+        "zh": "改裝2",
+        "en": "Custom 2",
+        "ja": "カスタム 2"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "改裝型態升級至 LV4",
+        "en": "Upgrade Custom Style to Lv.4",
+        "ja": "カスタムスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "在改裝視窗最初可選的晶片枚數+2",
+        "en": "+2 starting chips selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+2"
+      },
       "programImage": "/images/exe3/parts/custom2.png",
       "obtainImage": null,
       "compressionCommand": "A↓↑↓R↓"
     },
     {
-      "nameZh": "MEGA資料1",
-      "nameEn": "Mega Folder 1",
-      "nameJp": "メガフォルダ 1",
-      "color": "綠",
-      "method": "兄弟型態升級至 LV2",
-      "effect": "資料夾可放入的MEGA晶片枚數+1",
+      "name": {
+        "zh": "MEGA資料1",
+        "en": "Mega Folder 1",
+        "ja": "メガフォルダ 1"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "兄弟型態升級至 LV2",
+        "en": "Upgrade Team Style to Lv.2",
+        "ja": "チームスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "資料夾可放入的MEGA晶片枚數+1",
+        "en": "+1 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+1"
+      },
       "programImage": "/images/exe3/parts/mega_folder_1_green.png",
       "obtainImage": null,
       "compressionCommand": "→R↓RL←"
     },
     {
-      "nameZh": "MEGA資料1",
-      "nameEn": "Mega Folder 1",
-      "nameJp": "メガフォルダ 1",
-      "color": "粉紅",
-      "method": "兄弟型態升級至 LV3",
-      "effect": "資料夾可放入的MEGA晶片枚數+1",
+      "name": {
+        "zh": "MEGA資料1",
+        "en": "Mega Folder 1",
+        "ja": "メガフォルダ 1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "兄弟型態升級至 LV3",
+        "en": "Upgrade Team Style to Lv.3",
+        "ja": "チームスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "資料夾可放入的MEGA晶片枚數+1",
+        "en": "+1 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+1"
+      },
       "programImage": "/images/exe3/parts/mega_folder_1_pink.png",
       "obtainImage": null,
       "compressionCommand": "→R↓RL←"
     },
     {
-      "nameZh": "MEGA資料夾2",
-      "nameEn": "Mega Folder 2",
-      "nameJp": "メガフォルダ 2",
-      "color": "綠",
-      "method": "兄弟型態升級至 LV4",
-      "effect": "資料夾可放入的MEGA晶片枚數+2",
+      "name": {
+        "zh": "MEGA資料夾2",
+        "en": "Mega Folder 2",
+        "ja": "メガフォルダ 2"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "兄弟型態升級至 LV4",
+        "en": "Upgrade Team Style to Lv.4",
+        "ja": "チームスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "資料夾可放入的MEGA晶片枚數+2",
+        "en": "+2 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+2"
+      },
       "programImage": "/images/exe3/parts/mega_folder_2.png",
       "obtainImage": null,
       "compressionCommand": "AR↓↓→←"
     },
     {
-      "nameZh": "格擋",
-      "nameEn": "Block",
-      "nameJp": "ブロック",
-      "color": "藍",
-      "method": "盾型態升級至 LV2",
-      "effect": "使用B+←的指令將傷害半減的格擋！",
+      "name": {
+        "zh": "格擋",
+        "en": "Block",
+        "ja": "ブロック"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "盾型態升級至 LV2",
+        "en": "Upgrade Shield Style to Lv.2",
+        "ja": "シールドスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "使用B+←的指令將傷害半減的格擋！",
+        "en": "Halves damage with B+Left input!",
+        "ja": "B+←の入力でダメージを半減するブロック！"
+      },
       "programImage": "/images/exe3/parts/block.png",
       "obtainImage": null,
       "compressionCommand": "↓B↑↓A←",
       "isGet": false
     },
     {
-      "nameZh": "盾",
-      "nameEn": "Shield",
-      "nameJp": "シールド",
-      "color": "藍",
-      "method": "盾型態升級至 LV3",
-      "effect": "使用B+←的指令將傷害100%防禦的盾！",
+      "name": {
+        "zh": "盾",
+        "en": "Shield",
+        "ja": "シールド"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "盾型態升級至 LV3",
+        "en": "Upgrade Shield Style to Lv.3",
+        "ja": "シールドスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "使用B+←的指令將傷害100%防禦的盾！",
+        "en": "Blocks 100% of damage with B+Left input!",
+        "ja": "B+←の入力でダメージを100%防ぐシールド！"
+      },
       "programImage": "/images/exe3/parts/shield.png",
       "obtainImage": null,
       "compressionCommand": "←→↓R↓R",
       "isGet": false
     },
     {
-      "nameZh": "反射",
-      "nameEn": "Reflect",
-      "nameJp": "リフレクト",
-      "color": "藍",
-      "method": "盾型態升級至 LV4",
-      "effect": "使用B+←的指令將傷害彈回的反射！",
+      "name": {
+        "zh": "反射",
+        "en": "Reflect",
+        "ja": "リフレクト"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "盾型態升級至 LV4",
+        "en": "Upgrade Shield Style to Lv.4",
+        "ja": "シールドスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "使用B+←的指令將傷害彈回的反射！",
+        "en": "Reflects damage back with B+Left input!",
+        "ja": "B+←の入力でダメージを跳ね返すリフレクト！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "B↑A←←B",
       "isGet": false
     },
     {
-      "nameZh": "設置綠",
-      "nameEn": "Set Green",
-      "nameJp": "セットグリーン",
-      "color": "綠",
-      "method": "大地型態升級至 LV2",
-      "effect": "將場地上的普通地面變為草原！",
+      "name": {
+        "zh": "設置綠",
+        "en": "Set Green",
+        "ja": "セットグリーン"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "大地型態升級至 LV2",
+        "en": "Upgrade Ground Style to Lv.2",
+        "ja": "グラウンドスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "將場地上的普通地面變為草原！",
+        "en": "Turns normal panels on the field into Grass panels!",
+        "ja": "フィールド上のノーマルパネルを草パネルに変える！"
+      },
       "programImage": "/images/exe3/parts/set_green.png",
       "obtainImage": null,
       "compressionCommand": "↓RR↓B←",
       "isGet": false
     },
     {
-      "nameZh": "設置冰",
-      "nameEn": "Set Ice",
-      "nameJp": "セットアイス",
-      "color": "綠",
-      "method": "大地型態升級至 LV3",
-      "effect": "將場地上的普通地面變為冰！",
+      "name": {
+        "zh": "設置冰",
+        "en": "Set Ice",
+        "ja": "セットアイス"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "大地型態升級至 LV3",
+        "en": "Upgrade Ground Style to Lv.3",
+        "ja": "グラウンドスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "將場地上的普通地面變為冰！",
+        "en": "Turns normal panels on the field into Ice panels!",
+        "ja": "フィールド上のノーマルパネルを氷パネルに変える！"
+      },
       "programImage": "/images/exe3/parts/set_ice.png",
       "obtainImage": null,
       "compressionCommand": "A↑A↑←R",
       "isGet": false
     },
     {
-      "nameZh": "設置岩漿",
-      "nameEn": "Set Lava",
-      "nameJp": "セットマグマ",
-      "color": "綠",
-      "method": "大地型態升級至 LV4",
-      "effect": "將場地上的普通地面變為岩漿！",
+      "name": {
+        "zh": "設置岩漿",
+        "en": "Set Lava",
+        "ja": "セットマグマ"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "大地型態升級至 LV4",
+        "en": "Upgrade Ground Style to Lv.4",
+        "ja": "グラウンドスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "將場地上的普通地面變為岩漿！",
+        "en": "Turns normal panels on the field into Lava panels!",
+        "ja": "フィールド上のノーマルパネルをマグマパネルに変える！"
+      },
       "programImage": "/images/exe3/parts/set_lava.png",
       "obtainImage": null,
       "compressionCommand": "B→→BRA",
       "isGet": false
     },
     {
-      "nameZh": "設置神聖",
-      "nameEn": "Set Holy",
-      "nameJp": "セットホーリー",
-      "color": "綠",
-      "method": "大地型態升級至 LV5",
-      "effect": "將自己區域中的普通地面變為神聖地面！",
+      "name": {
+        "zh": "設置神聖",
+        "en": "Set Holy",
+        "ja": "セットホーリー"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "大地型態升級至 LV5",
+        "en": "Upgrade Ground Style to Lv.5",
+        "ja": "グラウンドスタイルをLV5にアップ"
+      },
+      "effect": {
+        "zh": "將自己區域中的普通地面變為神聖地面！",
+        "en": "Turns normal panels in your area into Holy panels!",
+        "ja": "自分のエリアのノーマルパネルをホーリーパネルに変える！"
+      },
       "programImage": "/images/exe3/parts/set_holy.png",
       "obtainImage": null,
       "compressionCommand": "ABRR←R",
       "isGet": false
     },
     {
-      "nameZh": "影子鞋",
-      "nameEn": "ShadowShoes",
-      "nameJp": "シャドーシューズ",
-      "color": "紅",
-      "method": "陰影型態升級至 LV2",
-      "effect": "使用忍法忍術腳站在碎地上，地面也不會破掉！",
+      "name": {
+        "zh": "影子鞋",
+        "en": "Shadow Shoes",
+        "ja": "シャドーシューズ"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "陰影型態升級至 LV2",
+        "en": "Upgrade Shadow Style to Lv.2",
+        "ja": "シャドウスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "使用忍法忍術腳站在碎地上，地面也不會破掉！",
+        "en": "Cracked panels won't break when stepped on!",
+        "ja": "ひびパネルに乗ってもパネルが割れなくなる！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "↑←→L↑R",
       "isGet": false
     },
     {
-      "nameZh": "漂浮鞋",
-      "nameEn": "FloatShoes",
-      "nameJp": "フロートシューズ",
-      "color": "紅",
-      "method": "陰影型態升級至 LV3",
-      "effect": "從地面上稍微浮起而不會受到地面的影響",
+      "name": {
+        "zh": "漂浮鞋",
+        "en": "Float Shoes",
+        "ja": "フロートシューズ"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "陰影型態升級至 LV3",
+        "en": "Upgrade Shadow Style to Lv.3",
+        "ja": "シャドウスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "從地面上稍微浮起而不會受到地面的影響",
+        "en": "Floats slightly above panels to ignore panel effects",
+        "ja": "パネルから少し浮いてパネルの影響を受けなくなる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "←↓←↓←L",
       "isGet": false
     },
     {
-      "nameZh": "替身魔術",
-      "nameEn": "AntiDamage",
-      "nameJp": "カワリミマジック",
-      "color": "紅",
-      "method": "陰影型態升級至 LV4",
-      "effect": "使用B+←的指令假裝受到攻擊而投出手裡劍！",
+      "name": {
+        "zh": "替身魔術",
+        "en": "Anti Damage",
+        "ja": "カワリミマジック"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "陰影型態升級至 LV4",
+        "en": "Upgrade Shadow Style to Lv.4",
+        "ja": "シャドウスタイルをLV4にアップ"
+      },
+      "effect": {
+        "zh": "使用B+←的指令假裝受到攻擊而投出手裡劍！",
+        "en": "Throws a shuriken as a decoy with B+Left input!",
+        "ja": "B+←の入力でダメージを受けたふりをして手裏剣を投げる！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "L←RA→↓",
       "isGet": false
     },
     {
-      "nameZh": "BUG停止器",
-      "nameEn": "BugStop",
-      "nameJp": "バグストッパー",
-      "color": "白",
-      "method": "BUG型態升級至 LV2",
-      "effect": "能抑止BUG發生的特殊程式",
+      "name": {
+        "zh": "BUG停止器",
+        "en": "Bug Stop",
+        "ja": "バグストッパー"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "BUG型態升級至 LV2",
+        "en": "Upgrade Bug Style to Lv.2",
+        "ja": "バグスタイルをLV2にアップ"
+      },
+      "effect": {
+        "zh": "能抑止BUG發生的特殊程式",
+        "en": "Special program that suppresses bugs from occurring",
+        "ja": "バグの発生を抑止する特殊プログラム"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "B↓↑B↓B",
       "isGet": false
     },
     {
-      "nameZh": "黑暗執照",
-      "nameEn": "Dark License",
-      "nameJp": "ダークライセンス",
-      "color": "灰",
-      "method": "BUG型態升級至 LV3",
-      "effect": "能夠與闇之居民取得聯繫，危險的程式",
+      "name": {
+        "zh": "黑暗執照",
+        "en": "Dark License",
+        "ja": "ダークライセンス"
+      },
+      "color": {
+        "zh": "灰",
+        "en": "Gray",
+        "ja": "灰"
+      },
+      "method": {
+        "zh": "BUG型態升級至 LV3",
+        "en": "Upgrade Bug Style to Lv.3",
+        "ja": "バグスタイルをLV3にアップ"
+      },
+      "effect": {
+        "zh": "能夠與闇之居民取得聯繫，危險的程式",
+        "en": "Dangerous program that lets you contact Dark inhabitants",
+        "ja": "闇の住人と連絡を取れるようになる危険なプログラム"
+      },
       "programImage": "/images/exe3/parts/dark_license.png",
       "obtainImage": null,
       "compressionCommand": "RLR↓←BR",
       "isGet": false
     },
     {
-      "nameZh": "設置沙",
-      "nameEn": "Set Sand",
-      "nameJp": "セットサンド",
-      "color": "綠",
-      "method": "數字交易機",
-      "effect": "將場地上的普通地面變為沙子",
+      "name": {
+        "zh": "設置沙",
+        "en": "Set Sand",
+        "ja": "セットサンド"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "數字交易機",
+        "en": "Number Trader",
+        "ja": "ナンバーズトレーダー"
+      },
+      "effect": {
+        "zh": "將場地上的普通地面變為沙子",
+        "en": "Turns normal panels on the field into Sand panels",
+        "ja": "フィールド上のノーマルパネルを砂パネルに変える"
+      },
       "programImage": "/images/exe3/parts/set_sand.png",
       "obtainImage": null,
       "compressionCommand": "←AAB↑←"
     },
     {
-      "nameZh": "設置金屬",
-      "nameEn": "Set Metal",
-      "nameJp": "セットメタル",
-      "color": "綠",
-      "method": "裏廣場商店",
-      "effect": "將場地上的普通地面變為金屬",
+      "name": {
+        "zh": "設置金屬",
+        "en": "Set Metal",
+        "ja": "セットメタル"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "裏廣場商店",
+        "en": "Undernet Square Shop",
+        "ja": "ウラスクエアのショップ"
+      },
+      "effect": {
+        "zh": "將場地上的普通地面變為金屬",
+        "en": "Turns normal panels on the field into Metal panels",
+        "ja": "フィールド上のノーマルパネルをメタルパネルに変える"
+      },
       "programImage": "/images/exe3/parts/set_metal.png",
       "obtainImage": null,
       "compressionCommand": "BR→→LL"
     },
     {
-      "nameZh": "緊身衣",
-      "nameEn": "",
-      "nameJp": "アンダーシャツ",
-      "color": "白",
-      "method": "取得領航員個人化裝置同時",
-      "effect": "即使受到致死量的攻擊會硬是以 HP 1 撐住！",
+      "name": {
+        "zh": "緊身衣",
+        "en": "Undershirt",
+        "ja": "アンダーシャツ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "即使受到致死量的攻擊會硬是以 HP 1 撐住！",
+        "en": "Survives fatal damage with 1 HP!",
+        "ja": "致死量のダメージを受けてもHP1で踏ん張る！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "←↑BL←↑"
     },
     {
-      "nameZh": "幽默感",
-      "nameEn": "",
-      "nameJp": "ユーモアセンス",
-      "color": "粉紅",
-      "method": "委託任務「請讓我恢復以前的生活」的報酬",
-      "effect": "裝在過度認真的領航員上再按L對話試試看",
+      "name": {
+        "zh": "幽默感",
+        "en": "Humor Sense",
+        "ja": "ユーモアセンス"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "委託任務「請讓我恢復以前的生活」的報酬",
+        "en": "Reward from Job \"Return My Old Life\"",
+        "ja": "依頼「元の生活に戻して」の報酬"
+      },
+      "effect": {
+        "zh": "裝在過度認真的領航員上再按L對話試試看",
+        "en": "Equip on a serious Navi and press L to talk",
+        "ja": "まじめなナビにつけてLボタンで話しかけてみよう"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_07.webp",
       "compressionCommand": "↑RA←→→"
     },
     {
-      "nameZh": "黑色心靈",
-      "nameEn": "",
-      "nameJp": "ブラックマインド",
-      "color": "白",
-      "method": "第7章取得",
-      "effect": "能夠醞釀出邪惡氣息的偽裝程式",
+      "name": {
+        "zh": "黑色心靈",
+        "en": "Black Mind",
+        "ja": "ブラックマインド"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "第7章取得",
+        "en": "Obtained in Chapter 7",
+        "ja": "第7章で入手"
+      },
+      "effect": {
+        "zh": "能夠醞釀出邪惡氣息的偽裝程式",
+        "en": "Disguise program that gives off an evil aura",
+        "ja": "邪悪な雰囲気を醸し出す偽装プログラム"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "→←→↓R↓"
     },
     {
-      "nameZh": "飛行鞋",
-      "nameEn": "",
-      "nameJp": "エアシューズ",
-      "color": "白",
-      "method": "數字交易機",
-      "effect": "在沒有地面的格子上也變得能夠移動！",
+      "name": {
+        "zh": "飛行鞋",
+        "en": "Air Shoes",
+        "ja": "エアシューズ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "數字交易機",
+        "en": "Number Trader",
+        "ja": "ナンバーズトレーダー"
+      },
+      "effect": {
+        "zh": "在沒有地面的格子上也變得能夠移動！",
+        "en": "Allows moving over empty/missing panels!",
+        "ja": "パネルのないマスでも移動できるようになる！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "↑BB↓AR"
     },
     {
-      "nameZh": "收藏家之眼",
-      "nameEn": "",
-      "nameJp": "コレクターズアイ",
-      "color": "粉紅",
-      "method": "威利城 - 外牆的電腦",
-      "effect": "提升從敵人殘骸中找到晶片資料的眼力",
+      "name": {
+        "zh": "收藏家之眼",
+        "en": "Collectors Eye",
+        "ja": "コレクターズアイ"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "威利城 - 外牆的電腦",
+        "en": "Wily Castle - Outer Wall Comp",
+        "ja": "ワイリー城・外壁の電脳"
+      },
+      "effect": {
+        "zh": "提升從敵人殘骸中找到晶片資料的眼力",
+        "en": "Increases chance of getting chip data from enemy busts",
+        "ja": "敵の残骸からチップデータを見つける目利きが上がる"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_12.webp",
       "compressionCommand": "B↓→R→→"
     },
     {
-      "nameZh": "壓縮程式",
-      "nameEn": "PRESS PROGRAM",
-      "nameJp": "プレスプログラム",
-      "color": "白",
-      "method": "第3章取得",
-      "effect": "在通過狹小亮路時自動地壓縮身體尺寸",
+      "name": {
+        "zh": "壓縮程式",
+        "en": "PRESS PROGRAM",
+        "ja": "プレスプログラム"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "第3章取得",
+        "en": "Obtained in Chapter 3",
+        "ja": "第3章で入手"
+      },
+      "effect": {
+        "zh": "在通過狹小亮路時自動地壓縮身體尺寸",
+        "en": "Automatically shrinks body size through narrow paths",
+        "ja": "狭い通路を通る際、自動的に体サイズを圧縮する"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "能量轉換",
-      "nameEn": "",
-      "nameJp": "エナジーチェンジ",
-      "color": "白",
-      "method": "第5章取得",
-      "effect": "將火、水屬性的晶片變換為力量，由身體放出！",
+      "name": {
+        "zh": "能量轉換",
+        "en": "Energy Change",
+        "ja": "エナジーチェンジ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "第5章取得",
+        "en": "Obtained in Chapter 5",
+        "ja": "第5章で入手"
+      },
+      "effect": {
+        "zh": "將火、水屬性的晶片變換為力量，由身體放出！",
+        "en": "Converts Fire and Aqua chips into energy released from body!",
+        "ja": "炎・水属性チップを力に変換し体から放出する！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "原型鏡",
-      "nameEn": "",
-      "nameJp": "プロトスコープ",
-      "color": "粉紅",
-      "method": "第8章取得",
-      "effect": "能夠看到隱藏在通路中等原型",
+      "name": {
+        "zh": "原型鏡",
+        "en": "Proto Scope",
+        "ja": "プロトスコープ"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "第8章取得",
+        "en": "Obtained in Chapter 8",
+        "ja": "第8章で入手"
+      },
+      "effect": {
+        "zh": "能夠看到隱藏在通路中等原型",
+        "en": "Reveals hidden prototypes in paths and areas",
+        "ja": "通路などに隠れているプロトが見えるようになる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+100",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "黃",
-      "method": "動物園電腦4",
-      "effect": "最大HP增加100！",
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "動物園電腦4",
+        "en": "Zoo Comp 4",
+        "ja": "動物園の電脳4"
+      },
+      "effect": {
+        "zh": "最大HP增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_01.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+100",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "粉紅",
-      "method": "轉播車的電腦",
-      "effect": "最大HP增加100！",
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "轉播車的電腦",
+        "en": "Broadcast Truck Comp",
+        "ja": "中継車の電脳"
+      },
+      "effect": {
+        "zh": "最大HP增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_04.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+100",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "白",
-      "method": "裏網路6的BUG商店",
-      "effect": "最大HP增加100！",
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "最大HP增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+200",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "粉紅",
-      "method": "裏網路1",
-      "effect": "最大HP增加200！",
+      "name": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "裏網路1",
+        "en": "Undernet 1",
+        "ja": "ウラインターネット1"
+      },
+      "effect": {
+        "zh": "最大HP增加200！",
+        "en": "Increases Max HP by 200!",
+        "ja": "最大HPが200アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_08.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+200",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "黃",
-      "method": "裏網路6的BUG商店",
-      "effect": "最大HP增加200！",
+      "name": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "最大HP增加200！",
+        "en": "Increases Max HP by 200!",
+        "ja": "最大HPが200アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+300",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "粉紅",
-      "method": "裏廣場商店",
-      "effect": "最大HP增加300！",
+      "name": {
+        "zh": "HP+300",
+        "en": "HP+300",
+        "ja": "HP+300"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "裏廣場商店",
+        "en": "Undernet Square Shop",
+        "ja": "ウラスクエアのショップ"
+      },
+      "effect": {
+        "zh": "最大HP增加300！",
+        "en": "Increases Max HP by 300!",
+        "ja": "最大HPが300アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "HP+500",
-      "nameEn": "",
-      "nameJp": "",
-      "color": "黃",
-      "method": "秘密區域 2",
-      "effect": "最大HP增加500！",
+      "name": {
+        "zh": "HP+500",
+        "en": "HP+500",
+        "ja": "HP+500"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "秘密區域 2",
+        "en": "Secret Area 2",
+        "ja": "シークレットエリア2"
+      },
+      "effect": {
+        "zh": "最大HP增加500！",
+        "en": "Increases Max HP by 500!",
+        "ja": "最大HPが500アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_16.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "常規+5",
-      "nameEn": "",
-      "nameJp": "レギュラー＋5",
-      "color": "白",
-      "method": "海濱廣場商店",
-      "effect": "常規容量上升5MB！",
+      "name": {
+        "zh": "常規+5",
+        "en": "Regular Up +5",
+        "ja": "レギュラー＋5"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "海濱廣場商店",
+        "en": "Beach Square Shop",
+        "ja": "ビーチスクエアのショップ"
+      },
+      "effect": {
+        "zh": "常規容量上升5MB！",
+        "en": "Increases Regular Memory by 5MB!",
+        "ja": "レギュラー容量が5MBアップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "常規+5",
-      "nameEn": "",
-      "nameJp": "レギュラー＋5",
-      "color": "黃",
-      "method": "裏網路6的BUG商店",
-      "effect": "常規容量上升5MB！",
+      "name": {
+        "zh": "常規+5",
+        "en": "Regular Up +5",
+        "ja": "レギュラー＋5"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "常規容量上升5MB！",
+        "en": "Increases Regular Memory by 5MB!",
+        "ja": "レギュラー容量が5MBアップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "快速量表",
-      "nameEn": "",
-      "nameJp": "クイックゲージ",
-      "color": "粉紅",
-      "method": "數字交易機",
-      "effect": "在戰鬥中提升改裝計量表增加速度",
+      "name": {
+        "zh": "快速量表",
+        "en": "Quick Gauge",
+        "ja": "クイックゲージ"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "數字交易機",
+        "en": "Number Trader",
+        "ja": "ナンバーズトレーダー"
+      },
+      "effect": {
+        "zh": "在戰鬥中提升改裝計量表增加速度",
+        "en": "Speeds up Custom Gauge fill rate in battle",
+        "ja": "バトル中、カスタムゲージのたまるスピードが上がる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "B↓AR←R"
     },
     {
-      "nameZh": "忍術衝刺",
-      "nameEn": "",
-      "nameJp": "シノビダッシュ",
-      "color": "黃",
-      "method": "動物園電腦3",
-      "effect": "不會遭遇比自己弱的敵人",
+      "name": {
+        "zh": "忍術衝刺",
+        "en": "Shinobi Dash",
+        "ja": "シノビダッシュ"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "動物園電腦3",
+        "en": "Zoo Comp 3",
+        "ja": "動物園の電脳3"
+      },
+      "effect": {
+        "zh": "不會遭遇比自己弱的敵人",
+        "en": "Prevents encounters with weaker viruses",
+        "ja": "自分より弱い敵とエンカウントしなくなる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "RLB↓↓↓"
     },
     {
-      "nameZh": "油性體質",
-      "nameEn": "",
-      "nameJp": "オイルボディ",
-      "color": "黃",
-      "method": "醫院的電腦1",
-      "effect": "塗上火屬性病毒最喜歡的油，而容易被盯上！",
+      "name": {
+        "zh": "油性體質",
+        "en": "Oil Body",
+        "ja": "オイルボディ"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "醫院的電腦1",
+        "en": "Hospital Comp 1",
+        "ja": "病院の電脳1"
+      },
+      "effect": {
+        "zh": "塗上火屬性病毒最喜歡的油，而容易被盯上！",
+        "en": "Smears oil favored by Fire viruses, attracting them!",
+        "ja": "火属性ウイルスが好むオイルを塗り、狙われやすくなる！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "↑→AAR↑"
     },
     {
-      "nameZh": "我是魚",
-      "nameEn": "",
-      "nameJp": "アイムフィッシュ",
-      "color": "粉紅",
-      "method": "海濱廣場商店",
-      "effect": "假扮成魚，而容易被水屬性病毒發現",
+      "name": {
+        "zh": "我是魚",
+        "en": "I'm Fish",
+        "ja": "アイムフィッシュ"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "海濱廣場商店",
+        "en": "Beach Square Shop",
+        "ja": "ビーチスクエアのショップ"
+      },
+      "effect": {
+        "zh": "假扮成魚，而容易被水屬性病毒發現",
+        "en": "Disguises as a fish, making Aqua viruses spot you easily",
+        "ja": "魚になりきり、水属性ウイルスに見つかりやすくなる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "LR↓↑←→"
     },
     {
-      "nameZh": "電池模式",
-      "nameEn": "",
-      "nameJp": "バッテリーモード",
-      "color": "黃",
-      "method": "裏廣場商店",
-      "effect": "以電池狀態讓電屬性病毒自動靠近",
+      "name": {
+        "zh": "電池模式",
+        "en": "Battery Mode",
+        "ja": "バッテリーモード"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "裏廣場商店",
+        "en": "Undernet Square Shop",
+        "ja": "ウラスクエアのショップ"
+      },
+      "effect": {
+        "zh": "以電池狀態讓電屬性病毒自動靠近",
+        "en": "Acts like a battery to attract Elec viruses",
+        "ja": "電池状態になり電属性ウイルスを近づけさせる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "→R→RL←"
     },
     {
-      "nameZh": "叢林地帶",
-      "nameEn": "JUNGLE LAND",
-      "nameJp": "ジャングルランド",
-      "color": "白",
-      "method": "WWW的電腦3",
-      "effect": "放出叢林的香味吸引木屬性病毒",
+      "name": {
+        "zh": "叢林地帶",
+        "en": "JUNGLE LAND",
+        "ja": "ジャングルランド"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "WWW的電腦3",
+        "en": "WWW Comp 3",
+        "ja": "WWWの電脳3"
+      },
+      "effect": {
+        "zh": "放出叢林的香味吸引木屬性病毒",
+        "en": "Emits a jungle scent to attract Wood viruses",
+        "ja": "ジャングルの香りを放ち木属性ウイルスを引き寄せる"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_13.webp",
       "compressionCommand": "AR←BBA"
     },
     {
-      "nameZh": "攻擊+1",
-      "nameEn": "",
-      "nameJp": "アタック＋1",
-      "color": "粉紅",
-      "method": "取得領航員個人化裝置同時",
-      "effect": "洛克砲攻擊力上升1！",
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "攻擊+1",
-      "nameEn": "",
-      "nameJp": "アタック＋1",
-      "color": "粉紅",
-      "method": "電視台控制面板的電腦 (紫水晶)",
-      "effect": "洛克砲攻擊力上升1！",
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "電視台控制面板的電腦 (紫水晶)",
+        "en": "TV Station Control Panel Comp (Amethyst)",
+        "ja": "テレビ局コントロールパネルの電脳（アメジスト）"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_05.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "攻擊+1",
-      "nameEn": "",
-      "nameJp": "アタック＋1",
-      "color": "黃",
-      "method": "醫院的電腦2",
-      "effect": "洛克砲攻擊力上升1！",
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "醫院的電腦2",
+        "en": "Hospital Comp 2",
+        "ja": "病院の電脳2"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_09.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "攻擊+1",
-      "nameEn": "",
-      "nameJp": "アタック＋1",
-      "color": "白",
-      "method": "海濱廣場商店",
-      "effect": "洛克砲攻擊力上升1！",
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "海濱廣場商店",
+        "en": "Beach Square Shop",
+        "ja": "ビーチスクエアのショップ"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "連射＋1",
-      "nameEn": "",
-      "nameJp": "ラピッド＋1",
-      "color": "黃",
-      "method": "余余區域1",
-      "effect": "洛克砲連射力上升1！",
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "余余區域1",
+        "en": "Yoka Area 1",
+        "ja": "ヨーカエリア1"
+      },
+      "effect": {
+        "zh": "洛克砲連射力上升1！",
+        "en": "Increases Buster Rapid by 1!",
+        "ja": "ロックバスターの連射力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_02.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "連射＋1",
-      "nameEn": "",
-      "nameJp": "ラピッド＋1",
-      "color": "白",
-      "method": "取得領航員個人化裝置同時",
-      "effect": "洛克砲連射力上升1！",
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "洛克砲連射力上升1！",
+        "en": "Increases Buster Rapid by 1!",
+        "ja": "ロックバスターの連射力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "連射＋1",
-      "nameEn": "",
-      "nameJp": "ラピッド＋1",
-      "color": "白",
-      "method": "裏網路4",
-      "effect": "洛克砲連射力上升1！",
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "裏網路4",
+        "en": "Undernet 4",
+        "ja": "ウラインターネット4"
+      },
+      "effect": {
+        "zh": "洛克砲連射力上升1！",
+        "en": "Increases Buster Rapid by 1!",
+        "ja": "ロックバスターの連射力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_11.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "連射＋1",
-      "nameEn": "",
-      "nameJp": "ラピッド＋1",
-      "color": "粉紅",
-      "method": "裏網路6的BUG商店",
-      "effect": "洛克砲連射力上升1！",
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "洛克砲連射力上升1！",
+        "en": "Increases Buster Rapid by 1!",
+        "ja": "ロックバスターの連射力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "集氣＋1",
-      "nameEn": "",
-      "nameJp": "チャージ＋1",
-      "color": "粉紅",
-      "method": "動物園電腦2",
-      "effect": "洛克砲集氣力上升1！",
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "動物園電腦2",
+        "en": "Zoo Comp 2",
+        "ja": "動物園の電脳2"
+      },
+      "effect": {
+        "zh": "洛克砲集氣力上升1！",
+        "en": "Increases Buster Charge by 1!",
+        "ja": "ロックバスターのチャージ力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "集氣＋1",
-      "nameEn": "",
-      "nameJp": "チャージ＋1",
-      "color": "粉紅",
-      "method": "海濱區域1",
-      "effect": "洛克砲集氣力上升1！",
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "海濱區域1",
+        "en": "Beach Area 1",
+        "ja": "ビーチエリア1"
+      },
+      "effect": {
+        "zh": "洛克砲集氣力上升1！",
+        "en": "Increases Buster Charge by 1!",
+        "ja": "ロックバスターのチャージ力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_03.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "集氣＋1",
-      "nameEn": "",
-      "nameJp": "チャージ＋1",
-      "color": "黃",
-      "method": "醫院的電腦5",
-      "effect": "洛克砲集氣力上升1！",
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "醫院的電腦5",
+        "en": "Hospital Comp 5",
+        "ja": "病院の電脳5"
+      },
+      "effect": {
+        "zh": "洛克砲集氣力上升1！",
+        "en": "Increases Buster Charge by 1!",
+        "ja": "ロックバスターのチャージ力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_06.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "集氣＋1",
-      "nameEn": "",
-      "nameJp": "チャージ＋1",
-      "color": "白",
-      "method": "海濱廣場商店",
-      "effect": "洛克砲集氣力上升1！",
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "海濱廣場商店",
+        "en": "Beach Square Shop",
+        "ja": "ビーチスクエアのショップ"
+      },
+      "effect": {
+        "zh": "洛克砲集氣力上升1！",
+        "en": "Increases Buster Charge by 1!",
+        "ja": "ロックバスターのチャージ力が1アップ！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "武器等級+1",
-      "nameEn": "",
-      "nameJp": "ウエポンLV+1",
-      "color": "粉紅",
-      "method": "惡魔像的電腦",
-      "effect": "讓集氣攻擊等級+1！",
+      "name": {
+        "zh": "武器等級+1",
+        "en": "Weapon Lv+1",
+        "ja": "ウエポンLV+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "惡魔像的電腦",
+        "en": "Gargoyle Comp",
+        "ja": "ガーゴイルの電脳"
+      },
+      "effect": {
+        "zh": "讓集氣攻擊等級+1！",
+        "en": "Increases Charge Shot level by 1!",
+        "ja": "チャージ攻撃レベルを+1する！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_10.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "武器等級+1",
-      "nameEn": "",
-      "nameJp": "ウエポンLV+1",
-      "color": "白",
-      "method": "數字交易機",
-      "effect": "讓集氣攻擊等級+1！",
+      "name": {
+        "zh": "武器等級+1",
+        "en": "Weapon Lv+1",
+        "ja": "ウエポンLV+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "數字交易機",
+        "en": "Number Trader",
+        "ja": "ナンバーズトレーダー"
+      },
+      "effect": {
+        "zh": "讓集氣攻擊等級+1！",
+        "en": "Increases Charge Shot level by 1!",
+        "ja": "チャージ攻撃レベルを+1する！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": ""
     },
     {
-      "nameZh": "武器等級+1",
-      "nameEn": "",
-      "nameJp": "ウエポンLV+1",
-      "color": "黃",
-      "method": "裏網路6",
-      "effect": "讓集氣攻擊等級+1！",
+      "name": {
+        "zh": "武器等級+1",
+        "en": "Weapon Lv+1",
+        "ja": "ウエポンLV+1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "裏網路6",
+        "en": "Undernet 6",
+        "ja": "ウラインターネット6"
+      },
+      "effect": {
+        "zh": "讓集氣攻擊等級+1！",
+        "en": "Increases Charge Shot level by 1!",
+        "ja": "チャージ攻撃レベルを+1する！"
+      },
       "programImage": null,
       "obtainImage": "/images/exe3/parts/parts_17.webp",
       "compressionCommand": ""
     },
     {
-      "nameZh": "萊西支援",
-      "nameEn": "RUSH SUPPORT",
-      "nameJp": "ラッシュサポート",
-      "color": "黃",
-      "method": "裏網路6的BUG商店",
-      "effect": "對戰專用！嗅出消失對手的氣味跳出攻擊",
+      "name": {
+        "zh": "萊西支援",
+        "en": "Rush Support",
+        "ja": "ラッシュサポート"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "對戰專用！嗅出消失對手的氣味跳出攻擊",
+        "en": "NetBattle only! Sniffs out invisible foes and attacks",
+        "ja": "対戦専用！消えた相手の気配を嗅ぎつけ飛び出して攻撃"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "LA↓BBB"
     },
     {
-      "nameZh": "比特支援",
-      "nameEn": "BEAT SUPPORT",
-      "nameJp": "ビートサポート",
-      "color": "白",
-      "method": "裏廣場商店",
-      "effect": "對戰專用！MEGA以上的晶片會被奪走",
+      "name": {
+        "zh": "比特支援",
+        "en": "Beat Support",
+        "ja": "ビートサポート"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "裏廣場商店",
+        "en": "Undernet Square Shop",
+        "ja": "ウラスクエアのショップ"
+      },
+      "effect": {
+        "zh": "對戰專用！MEGA以上的晶片會被奪走",
+        "en": "NetBattle only! Steals Mega chips or higher",
+        "ja": "対戦専用！メガ以上のチップが奪われる"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "A↓AARA"
     },
     {
-      "nameZh": "探戈支援",
-      "nameEn": "TANGO SUPPORT",
-      "nameJp": "タンゴサポート",
-      "color": "粉紅",
-      "method": "裏廣場商店",
-      "effect": "對戰專用！在瀕死的時候協助治療！",
+      "name": {
+        "zh": "探戈支援",
+        "en": "Tango Support",
+        "ja": "タンゴサポート"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "裏廣場商店",
+        "en": "Undernet Square Shop",
+        "ja": "ウラスクエアのショップ"
+      },
+      "effect": {
+        "zh": "對戰專用！在瀕死的時候協助治療！",
+        "en": "NetBattle only! Heals when in critical HP!",
+        "ja": "対戦専用！ピンチのときに回復を手助け！"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "A↓←LLR"
     },
     {
-      "nameZh": "子彈MAX",
-      "nameEn": "",
-      "nameJp": "バスターMAX",
-      "color": "粉紅",
-      "method": "裏網路6的BUG商店",
-      "effect": "讓子彈性能全部最大化，危險的程式",
+      "name": {
+        "zh": "子彈MAX",
+        "en": "Buster MAX",
+        "ja": "バスターMAX"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "裏網路6的BUG商店",
+        "en": "Undernet 6 Bug Frag Trader",
+        "ja": "ウラインターネット6のバグのかけら交換所"
+      },
+      "effect": {
+        "zh": "讓子彈性能全部最大化，危險的程式",
+        "en": "Dangerous program that maxes out all Buster stats",
+        "ja": "バスター性能をすべて最大化する危険なプログラム"
+      },
       "programImage": null,
       "obtainImage": null,
       "compressionCommand": "↓ARRL←←"
     },
     {
-      "nameZh": "GIGA資料夾 1",
-      "nameEn": "Giga Folder 1",
-      "nameJp": "ギガフォルダ 1",
-      "color": "紫",
-      "method": "裏網路7",
-      "effect": "資料夾內可放入的GIGA晶片+1，危險的程式",
+      "name": {
+        "zh": "GIGA資料夾 1",
+        "en": "Giga Folder 1",
+        "ja": "ギガフォルダ 1"
+      },
+      "color": {
+        "zh": "紫",
+        "en": "Purple",
+        "ja": "紫"
+      },
+      "method": {
+        "zh": "裏網路7",
+        "en": "Undernet 7",
+        "ja": "ウラインターネット7"
+      },
+      "effect": {
+        "zh": "資料夾內可放入的GIGA晶片+1，危險的程式",
+        "en": "Dangerous program that adds +1 Giga chip capacity",
+        "ja": "フォルダに入れられるギガチップ+1、危険なプログラム"
+      },
       "programImage": "/images/exe3/parts/giga_folder_1.png",
       "obtainImage": null,
       "compressionCommand": "L↓A↓RB↑"
     },
     {
-      "nameZh": "彩斗修正檔",
-      "nameEn": "Hub Batch",
-      "nameJp": "サイトバッチ",
-      "color": "橙",
-      "method": "秘密區域3",
-      "effect": "讓領航員與操作員完全同步，危險的程式",
+      "name": {
+        "zh": "彩斗修正檔",
+        "en": "Hub Batch",
+        "ja": "サイトバッチ"
+      },
+      "color": {
+        "zh": "橙",
+        "en": "Orange",
+        "ja": "オレンジ"
+      },
+      "method": {
+        "zh": "秘密區域3",
+        "en": "Secret Area 3",
+        "ja": "シークレットエリア3"
+      },
+      "effect": {
+        "zh": "讓領航員與操作員完全同步，危險的程式",
+        "en": "Dangerous program that fully syncs Navi and Operator",
+        "ja": "ナビとオペレーターを完全にシンクロさせる危険なプログラム"
+      },
       "programImage": "/images/exe3/parts/hub_batch.png",
       "obtainImage": "/images/exe3/parts/parts_15.webp",
       "compressionCommand": "B←A↓↓↑L"

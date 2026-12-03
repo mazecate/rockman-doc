@@ -9,5 +9,5 @@ import custCodes from '@/data/exe3/naviCustCode.json'
 
 # EXE 3 改造碼
 <ClientOnly>
-  <CustCodeTable :items="custCodes.data" />
+  <NaviCustCodeTable :items="custCodes.data" />
 </ClientOnly>

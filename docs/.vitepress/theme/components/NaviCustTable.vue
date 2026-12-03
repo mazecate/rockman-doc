@@ -21,22 +21,23 @@ const totalColumns = computed(() => {
   return count
 })
 
-// 根據顏色內容動態套用樣式
-const getColorClass = (colorStr: string) => {
-  if (!colorStr) return 'color-default'
-  if (colorStr.includes('粉紅')) return 'color-pink'
-  if (colorStr.includes('紅')) return 'color-red'
-  if (colorStr.includes('黃')) return 'color-yellow'
-  if (colorStr.includes('藍')) return 'color-blue'
-  if (colorStr.includes('綠')) return 'color-green'
-  if (colorStr.includes('橙')) return 'color-orange'
-  if (colorStr.includes('紫')) return 'color-purple'
-  if (colorStr.includes('白')) return 'color-white'
-  if (colorStr.includes('灰')) return 'color-gray'
+// 根據顏色內容動態套用樣式（支援中/英/日文顏色字詞）
+const getColorClass = (colorObj?: { zh?: string; en?: string; ja?: string }) => {
+  const combined = `${colorObj?.zh ?? ''} ${colorObj?.en ?? ''} ${colorObj?.ja ?? ''}`.toLowerCase()
+  if (!combined.trim()) return 'color-default'
+  if (combined.includes('粉紅') || combined.includes('pink') || combined.includes('ピンク')) return 'color-pink'
+  if (combined.includes('紅') || combined.includes('red') || combined.includes('赤')) return 'color-red'
+  if (combined.includes('黃') || combined.includes('yellow') || combined.includes('黄')) return 'color-yellow'
+  if (combined.includes('藍') || combined.includes('blue') || combined.includes('青')) return 'color-blue'
+  if (combined.includes('綠') || combined.includes('green') || combined.includes('緑')) return 'color-green'
+  if (combined.includes('橙') || combined.includes('orange') || combined.includes('オレンジ')) return 'color-orange'
+  if (combined.includes('紫') || combined.includes('purple') || combined.includes('紫')) return 'color-purple'
+  if (combined.includes('白') || combined.includes('white') || combined.includes('白')) return 'color-white'
+  if (combined.includes('灰') || combined.includes('gray') || combined.includes('grey') || combined.includes('灰')) return 'color-gray'
   return 'color-default'
 }
 
-// 過濾部件列表
+// 過濾部件列表（比對中/英/日三語欄位與壓縮指令）
 const filteredParts = computed(() => {
   if (!props.data?.parts) return []
   
@@ -44,13 +45,31 @@ const filteredParts = computed(() => {
   if (!query) return props.data.parts
 
   return props.data.parts.filter(part => {
+    const matchName =
+      (part.name?.zh?.toLowerCase().includes(query) ?? false) ||
+      (part.name?.en?.toLowerCase().includes(query) ?? false) ||
+      (part.name?.ja?.toLowerCase().includes(query) ?? false)
+
+    const matchColor =
+      (part.color?.zh?.toLowerCase().includes(query) ?? false) ||
+      (part.color?.en?.toLowerCase().includes(query) ?? false) ||
+      (part.color?.ja?.toLowerCase().includes(query) ?? false)
+
+    const matchMethod =
+      (part.method?.zh?.toLowerCase().includes(query) ?? false) ||
+      (part.method?.en?.toLowerCase().includes(query) ?? false) ||
+      (part.method?.ja?.toLowerCase().includes(query) ?? false)
+
+    const matchEffect =
+      (part.effect?.zh?.toLowerCase().includes(query) ?? false) ||
+      (part.effect?.en?.toLowerCase().includes(query) ?? false) ||
+      (part.effect?.ja?.toLowerCase().includes(query) ?? false)
+
     return (
-      (part.nameZh?.toLowerCase().includes(query) ?? false) ||
-      (part.nameEn?.toLowerCase().includes(query) ?? false) ||
-      (part.nameJp?.toLowerCase().includes(query) ?? false) ||
-      (part.color?.toLowerCase().includes(query) ?? false) ||
-      (part.method?.toLowerCase().includes(query) ?? false) ||
-      (part.effect?.toLowerCase().includes(query) ?? false) ||
+      matchName ||
+      matchColor ||
+      matchMethod ||
+      matchEffect ||
       (part.compressionCommand?.toLowerCase().includes(query) ?? false)
     )
   })
@@ -88,23 +107,23 @@ const filteredParts = computed(() => {
           <tbody>
             <tr v-for="(part, index) in filteredParts" :key="index">
               <td>
-                <ImagePopUp v-if="part.programImage" :src="`${part.programImage}`" :alt="part.nameZh">
-                  <span class="name-zh has-image">{{ part.nameZh || '-' }}</span>
+                <ImagePopUp v-if="part.programImage" :src="`${part.programImage}`" :alt="part.name?.zh || part.name?.en || part.name?.ja || ''">
+                  <span class="name-zh has-image">{{ part.name?.zh || '-' }}</span>
                 </ImagePopUp>
-                <span v-else class="name-zh">{{ part.nameZh || '-' }}</span>
+                <span v-else class="name-zh">{{ part.name?.zh || '-' }}</span>
               </td>
               <td>
                 <span :class="['color-badge', getColorClass(part.color)]">
-                  {{ part.color }}
+                  {{ part.color?.zh || '-' }}
                 </span>
               </td>
               <td class="method-cell">
-                <ImagePopUp v-if="part.obtainImage" :src="`${part.obtainImage}`" :alt="part.nameZh">
-                  <span class="obtain has-image">{{ part.method }}</span>
+                <ImagePopUp v-if="part.obtainImage" :src="`${part.obtainImage}`" :alt="part.name?.zh || part.name?.en || part.name?.ja || ''">
+                  <span class="obtain has-image">{{ part.method?.zh || '-' }}</span>
                 </ImagePopUp>
-                <span v-else>{{ part.method }}</span>
+                <span v-else>{{ part.method?.zh || '-' }}</span>
               </td>
-              <td class="effect-cell">{{ part.effect || '-' }}</td>
+              <td class="effect-cell">{{ part.effect?.zh || '-' }}</td>
               <td v-if="showCompression">
                 <span v-if="part.compressionCommand" class="code-tag">{{ part.compressionCommand }}</span>
                 <span v-else>-</span>
