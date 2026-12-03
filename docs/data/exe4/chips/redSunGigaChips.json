@@ -27,12 +27,12 @@
     },
     "element": "Obstacle",
     "damage": 50,
-    "codes": ["S"],
+    "codes": ["H"],
     "memory": "92 MB",
     "drops": [],
     "rarity": 5,
     "description": {
-      "zh": "",
+      "zh": "吸收神聖地面向前方發射神聖攻擊！",
       "en": "",
       "ja": ""
     }

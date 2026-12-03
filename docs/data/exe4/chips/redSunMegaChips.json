@@ -419,8 +419,8 @@
     "element": "隱身",
     "damage": "20",
     "rarity": 4,
-    "memory": "xx MB",
-    "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
+    "memory": "45 MB",
+    "description": { "zh": "按住A停住準星，並使用狙擊槍進行5連射！", "en": "", "ja": "" },
     "codes": ["S"]
   },
   {
@@ -430,7 +430,7 @@
     "damage": "???",
     "rarity": 5,
     "memory": "xx MB",
-    "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
+    "description": { "zh": "按住A停住準星，並使用狙擊槍進行5連射！", "en": "", "ja": "" },
     "codes": ["S"]
   },
   {
@@ -440,7 +440,7 @@
     "damage": "???",
     "rarity": 5,
     "memory": "xx MB",
-    "description": { "zh": "停下瞄準連射5發", "en": "Stop site and fire 5 shots", "ja": "" },
+    "description": { "zh": "按住A停住準星，並使用狙擊槍進行5連射！", "en": "", "ja": "" },
     "codes": ["S"]
   },
   {

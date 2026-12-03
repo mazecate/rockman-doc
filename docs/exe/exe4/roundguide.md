@@ -1,5 +1,5 @@
 ---
-title: EXE 4 神秘資料與 PA 組合
+title: EXE 4 多周目注意事項
 aside: false
 outline: [2, 4]
 ---
