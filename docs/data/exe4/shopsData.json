@@ -72,10 +72,10 @@
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 6000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 10000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 14000, "quantity": 1 },
-      { "name": "修復 P", "nameEn": "", "nameJp": "", "price": 4000, "quantity": 1 },
+      { "name": "修復 P", "nameEn": "", "nameJp": "", "price": 4000, "quantity": 2 },
       { "name": "灼熱吐息 K", "nameEn": "", "nameJp": "", "price": 5000, "quantity": 1 },
-      { "name": "火神砲2 H", "nameEn": "", "nameJp": "", "price": 6300, "quantity": 1 },
-      { "name": "居合架式 R", "nameEn": "", "nameJp": "", "price": 8800, "quantity": 1 },
+      { "name": "火神砲2 H", "nameEn": "", "nameJp": "", "price": 6300, "quantity": 3 },
+      { "name": "居合架式 R", "nameEn": "", "nameJp": "", "price": 8800, "quantity": 2 },
       { "name": "偷竊懲罰 P", "nameEn": "", "nameJp": "", "price": 9500, "quantity": 1 }
     ]
   },
