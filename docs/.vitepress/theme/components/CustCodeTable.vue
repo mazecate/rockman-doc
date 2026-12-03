@@ -1,6 +1,10 @@
 ```vue
 <template>
   <div class="edit-code-container">
+    <div class="remind-box">
+      💡 <strong>提示：</strong>在程式零件按住 ZL/ZR 鍵就可以開始輸入壓縮指令。
+    </div>
+
     <div class="search-box">
       <input
         v-model="searchQuery"
@@ -67,6 +71,15 @@ const filteredItems = computed(() => {
 <style scoped>
 .edit-code-container {
   margin: 1rem 0;
+}
+.remind-box {
+  padding: 10px 14px;
+  margin-bottom: 1rem;
+  background-color: var(--vp-c-bg-alt);
+  border-left: 4px solid var(--vp-c-brand-1);
+  border-radius: 4px;
+  font-size: 0.95rem;
+  color: var(--vp-c-text-1);
 }
 .search-box {
   margin-bottom: 1rem;
