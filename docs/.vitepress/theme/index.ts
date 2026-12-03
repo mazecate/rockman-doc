@@ -22,6 +22,7 @@ import BugFragList from './components/BugFragList.vue'
 import GameItem from './components/GameItem.vue'
 import MysteryTable from './components/MysteryTable.vue'
 import NaviCustCodeTable from './components/NaviCustCodeTable.vue'
+import ErrorCodeTable from './components/ErrorCodeTable.vue'
 import './custom.css'
 
 export default {
@@ -49,5 +50,6 @@ export default {
     app.component('GameItem', GameItem)
     app.component('MysteryTable', MysteryTable)
     app.component('NaviCustCodeTable', NaviCustCodeTable)
+    app.component('ErrorCodeTable', ErrorCodeTable)
   }
 } satisfies Theme

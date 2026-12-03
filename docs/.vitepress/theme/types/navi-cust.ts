@@ -35,3 +35,12 @@ export interface CustCodeItem {
   effect: LocalizedText
   demerit: LocalizedText
 }
+
+export interface ErrorCodeItem {
+  errorNo: string
+  code: string
+}
+
+export interface ErrorCodeData {
+  data: ErrorCodeItem[]
+}

@@ -2,7 +2,8 @@ export interface NaviCustSubmenuConfig {
   intro?: boolean | string;
   programs?: boolean;          // 程式零件
   rotate?: boolean;          // 旋轉零件 deprecated
-  custcode?: boolean;          // 旋轉零件 deprecated
+  custcode?: boolean;          // Custom Code
+  errorcode?: boolean;          // Error Code
 }
 
 export interface ChipsSubmenuConfig {
