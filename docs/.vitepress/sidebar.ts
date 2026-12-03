@@ -1,5 +1,5 @@
 import type { DefaultTheme } from 'vitepress';
-import type { MenuConfig, ChipsSubmenuConfig, NaviCustSubmenuConfig } from '@/theme/types';
+import type { MenuConfig, ChipsSubmenuConfig, NaviCustSubmenuConfig, StyleChangeSubmenuConfig } from '@/theme/types';
 
 // Ref: https://vitepress.dev/reference/default-theme-config#sidebar
 
@@ -19,6 +19,28 @@ const VERSION_NAME_MAP: Record<string, string> = {
 
 function getVersionDisplayName(key: string): string {
   return VERSION_NAME_MAP[key] || `${key} 版`;
+}
+
+function getStyleChangeMenuItems(folderPath: string, config: boolean | string | StyleChangeSubmenuConfig): SidebarItem[] {
+  if (typeof config === 'string') {
+    return [];
+  }
+
+  const subConfig = typeof config === 'object' ? config : { counter: true };
+  const { intro = false, counter = false } = subConfig;
+  const subItems: SidebarItem[] = [];
+
+  if (intro) {
+    const introLink = typeof intro === 'string' ? intro : `${folderPath}/style-change/intro`;
+    subItems.push({ text: '官方簡介', link: introLink });
+  }
+
+  if (counter) {
+    const counterLink = typeof counter === 'string' ? counter : `${folderPath}/style-change/counter`;
+    subItems.push({ text: '計算戰鬥次數', link: counterLink });
+  }
+
+  return subItems;
 }
 
 function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): SidebarItem[] {
@@ -94,6 +116,7 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     trader = true,
     naviloc = true,
     navicust = false,
+    styleChange = false,
     pa = true,
     chips = true,
     powerups = true,
@@ -139,6 +162,29 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     }
   }
 
+  // === 型態轉換 / 靈魂共鳴 Submenu 邏輯 ===
+  if (styleChange) {
+    const isSoulUnison = folderPath.endsWith('/exe4') || folderPath.endsWith('/exe5');
+    const menuTitle = isSoulUnison ? '靈魂共鳴' : '型態轉換';
+
+    if (typeof styleChange === 'string') {
+      items.push({ text: menuTitle, link: styleChange });
+    } else if (typeof styleChange === 'object') {
+      const subItems = getStyleChangeMenuItems(folderPath, styleChange);
+      if (subItems.length > 0) {
+        items.push({
+          text: menuTitle,
+          collapsed: true,
+          items: subItems,
+        });
+      } else {
+        items.push({ text: menuTitle, link: `${folderPath}/style-change` });
+      }
+    } else {
+      items.push({ text: menuTitle, link: `${folderPath}/style-change` });
+    }
+  }
+
   if (pa)        items.push({ text: '程式進化 (PA)', link: `${folderPath}/program-advances` });
   if (trader)    items.push({ text: '數字交易機', link: `${folderPath}/trader` });
   if (naviloc)   items.push({ text: '領航員位置', link: `${folderPath}/navi-locations` });
@@ -162,13 +208,18 @@ export const sidebar: DefaultTheme.Sidebar = {
     { text: '📌 系列簡介', link: '/exe/overview' },
     {
       text: '洛克人 EXE 1',
-      collapsed: false,
+      collapsed: true,
       items: getSubMenuItems('/exe/exe1', { trader: false, chips: true })
     },
     {
       text: '洛克人 EXE 2',
       collapsed: true,
-      items: getSubMenuItems('/exe/exe2', { trader: false, chips: true, bugfrags: true })
+      items: getSubMenuItems('/exe/exe2', {
+        styleChange: 'https://game.capcom.com/manual/REXEAC/vol1/zh-hant/switch/page/2/3',
+        trader: false,
+        chips: true, 
+        bugfrags: true
+      })
     },
     {
       text: '洛克人 EXE 3',
@@ -180,6 +231,10 @@ export const sidebar: DefaultTheme.Sidebar = {
           rotate: false,
           custcode: true,
           errorcode: true
+        },
+        styleChange: {
+          intro: 'https://game.capcom.com/manual/REXEAC/vol1/zh-hant/switch/page/3/3',
+          counter: true,
         },
         virusbreeding: true,
         ta: true,
@@ -201,6 +256,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/1/4',
           programs: true
         },
+        styleChange: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/1/3',
         chiptrade: false,
         roundguide: true,
         chips: {
@@ -222,6 +278,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/5',
           programs: true
         },
+        styleChange: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/3',
         chips: true
       })
     },

@@ -1,0 +1,84 @@
+{
+  "series": "exe3",
+  "mode": [
+    {
+      "id": "transform",
+      "name": "0. 型態轉換",
+      "isTransform": true,
+      "versions": ["white", "black"],
+      "levels": {
+        "LV1": { "target": 100, "reward": "更換型態", "tagClass": "tag-purple" }
+      }
+    },
+    {
+      "id": "power",
+      "name": "1. 氣力型態",
+      "versions": ["white", "black"],
+      "levels": {
+        "LV2": { "target": 80, "reward": "超級裝甲", "tagClass": "tag-red" },
+        "LV3": { "target": 100, "reward": "破碎飛彈", "tagClass": "tag-red" },
+        "LV4": { "target": 130, "reward": "破碎集氣", "tagClass": "tag-red" }
+      }
+    },
+    {
+      "id": "custom",
+      "name": "2. 改裝型態",
+      "versions": ["white", "black"],
+      "levels": {
+        "LV2": { "target": 50, "reward": "改裝1", "tagClass": "tag-blue" },
+        "LV3": { "target": 100, "reward": "改裝1", "tagClass": "tag-yellow" },
+        "LV4": { "target": 160, "reward": "改裝2", "tagClass": "tag-blue" }
+      }
+    },
+    {
+      "id": "brother",
+      "name": "3. 兄弟型態",
+      "versions": ["white", "black"],
+      "levels": {
+        "LV2": { "target": 50, "reward": "MEGA+1", "tagClass": "tag-green" },
+        "LV3": { "target": 100, "reward": "MEGA+1", "tagClass": "tag-pink" },
+        "LV4": { "target": 160, "reward": "MEGA+2", "tagClass": "tag-green" }
+      }
+    },
+    {
+      "id": "shield",
+      "name": "4. 盾型態",
+      "versions": ["white", "black"],
+      "levels": {
+        "LV2": { "target": 60, "reward": "格擋", "tagClass": "tag-blue" },
+        "LV3": { "target": 80, "reward": "盾", "tagClass": "tag-blue" },
+        "LV4": { "target": 180, "reward": "反射", "tagClass": "tag-blue" }
+      }
+    },
+    {
+      "id": "shadow",
+      "name": "5. 陰影型態",
+      "versions": ["black"],
+      "levels": {
+        "LV2": { "target": 60, "reward": "影子鞋", "tagClass": "tag-red" },
+        "LV3": { "target": 140, "reward": "漂浮鞋", "tagClass": "tag-red" },
+        "LV4": { "target": 150, "reward": "替身魔術", "tagClass": "tag-red" }
+      }
+    },
+    {
+      "id": "bug",
+      "name": "6. BUG型態",
+      "versions": ["white", "black"],
+      "levels": {
+        "LV2": { "target": 120, "reward": "BUG停止器", "tagClass": "tag-white" },
+        "LV3": { "target": 200, "reward": "黑暗執照", "tagClass": "tag-black" }
+      }
+    },
+    {
+      "id": "ground",
+      "name": "7. 地面型態",
+      "versions": ["white"],
+      "levels": {
+        "LV2": { "target": 50, "reward": "設置綠", "tagClass": "tag-green" },
+        "LV3": { "target": 50, "reward": "設置冰", "tagClass": "tag-green" },
+        "LV4": { "target": 50, "reward": "設置岩漿", "tagClass": "tag-green" },
+        "LV5": { "target": 200, "reward": "設置聖域", "tagClass": "tag-green" }
+      }
+    }
+  ]
+}

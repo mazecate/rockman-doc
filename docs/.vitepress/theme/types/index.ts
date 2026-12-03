@@ -14,3 +14,4 @@ export * from './time-attack';
 export * from './bugFrag';
 export * from './game-item';
 export * from './mysteryGuide'
+export * from './exe3-style'

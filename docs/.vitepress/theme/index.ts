@@ -23,6 +23,7 @@ import GameItem from './components/GameItem.vue'
 import MysteryTable from './components/MysteryTable.vue'
 import NaviCustCodeTable from './components/NaviCustCodeTable.vue'
 import ErrorCodeTable from './components/ErrorCodeTable.vue'
+import Exe3StyleCounter from './components/Exe3StyleCounter.vue'
 import './custom.css'
 
 export default {
@@ -51,5 +52,6 @@ export default {
     app.component('MysteryTable', MysteryTable)
     app.component('NaviCustCodeTable', NaviCustCodeTable)
     app.component('ErrorCodeTable', ErrorCodeTable)
+    app.component('Exe3StyleCounter', Exe3StyleCounter)
   }
 } satisfies Theme

@@ -84,6 +84,10 @@ const DATABASE: Record<string, { title: string; url: string }> = {
     title: 'ロックマンエグゼ3（完） タイムアタック（シークレットエリア2～3）',
     url: 'https://www.youtube.com/watch?v=cuRa94FQyD4'
   },
+  therockmanexezone: {
+    title: 'The Rockman EXE Zone',
+    url: 'https://www.therockmanexezone.com/wiki/Style_Change_(MMBN3)'
+  }
 }
 
 const selectedReferences = computed(() => {

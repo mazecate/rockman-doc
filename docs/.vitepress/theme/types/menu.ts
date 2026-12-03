@@ -1,3 +1,8 @@
+export interface StyleChangeSubmenuConfig {
+  intro?: boolean | string; // 說明 / 總覽連結
+  counter?: boolean | string; // EXE 3 戰鬥次數
+}
+
 export interface NaviCustSubmenuConfig {
   intro?: boolean | string;
   programs?: boolean;          // 程式零件
@@ -25,6 +30,7 @@ export interface MenuConfig {
   naviloc?: boolean; // 機兵位置
   pa?: boolean; // 程式進化
   navicust?: boolean | NaviCustSubmenuConfig;
+  styleChange?: boolean | string | StyleChangeSubmenuConfig; // 型態轉換 (EXE 1-3) / 靈魂共鳴 (EXE 4-5)
   chips?: boolean | ChipsSubmenuConfig;
   powerups?: boolean; // 強化部件
   stars?: boolean; // 星之證
