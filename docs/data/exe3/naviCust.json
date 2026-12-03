@@ -533,7 +533,7 @@
         "en": "Special program that suppresses bugs from occurring",
         "ja": "バグの発生を抑止する特殊プログラム"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/bug_stop.png",
       "obtainImage": null,
       "compressionCommand": "B↓↑B↓B",
       "isGet": false
@@ -635,7 +635,7 @@
         "en": "Survives fatal damage with 1 HP!",
         "ja": "致死量のダメージを受けてもHP1で踏ん張る！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/undershirt.png",
       "obtainImage": null,
       "compressionCommand": "←↑BL←↑"
     },
@@ -685,7 +685,7 @@
         "en": "Disguise program that gives off an evil aura",
         "ja": "邪悪な雰囲気を醸し出す偽装プログラム"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/black_mind.png",
       "obtainImage": null,
       "compressionCommand": "→←→↓R↓"
     },
@@ -710,7 +710,7 @@
         "en": "Allows moving over empty/missing panels!",
         "ja": "パネルのないマスでも移動できるようになる！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/air_shoes.png",
       "obtainImage": null,
       "compressionCommand": "↑BB↓AR"
     },
@@ -742,7 +742,7 @@
     {
       "name": {
         "zh": "壓縮程式",
-        "en": "PRESS PROGRAM",
+        "en": "Press Program",
         "ja": "プレスプログラム"
       },
       "color": {
@@ -1167,7 +1167,7 @@
     {
       "name": {
         "zh": "叢林地帶",
-        "en": "JUNGLE LAND",
+        "en": "Jungle Land",
         "ja": "ジャングルランド"
       },
       "color": {
@@ -1185,7 +1185,7 @@
         "en": "Emits a jungle scent to attract Wood viruses",
         "ja": "ジャングルの香りを放ち木属性ウイルスを引き寄せる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/jungle_land.png",
       "obtainImage": "/images/exe3/parts/parts_13.webp",
       "compressionCommand": "AR←BBA"
     },
@@ -1585,7 +1585,7 @@
         "en": "NetBattle only! Sniffs out invisible foes and attacks",
         "ja": "対戦専用！消えた相手の気配を嗅ぎつけ飛び出して攻撃"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/rush_support.png",
       "obtainImage": null,
       "compressionCommand": "LA↓BBB"
     },
@@ -1610,7 +1610,7 @@
         "en": "NetBattle only! Steals Mega chips or higher",
         "ja": "対戦専用！メガ以上のチップが奪われる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/parts/beat_support.png",
       "obtainImage": null,
       "compressionCommand": "A↓AARA"
     },
