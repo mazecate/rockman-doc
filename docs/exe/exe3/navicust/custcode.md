@@ -10,4 +10,5 @@ import custCodes from '@/data/exe3/naviCustCode.json'
 # EXE 3 改造碼
 <ClientOnly>
   <NaviCustCodeTable :items="custCodes.data" />
+  <ReferenceList :items="['wel']" />
 </ClientOnly>
