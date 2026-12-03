@@ -218,6 +218,10 @@ export const sidebar: DefaultTheme.Sidebar = {
       text: '洛克人 EXE 5',
       collapsed: true,
       items: getSubMenuItems('/exe/exe5', {
+        navicust: {
+          intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/5',
+          programs: true
+        },
         chips: true
       })
     },
@@ -225,6 +229,10 @@ export const sidebar: DefaultTheme.Sidebar = {
       text: '洛克人 EXE 6',
       collapsed: true,
       items: getSubMenuItems('/exe/exe6', {
+        navicust: {
+          intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/3/5',
+          programs: true
+        },        
         chips: true
       })
     }
