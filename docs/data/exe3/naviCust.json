@@ -2,6 +2,7 @@
   "series": "exe3",
   "parts": [
     {
+      "id": 1,
       "name": {
         "zh": "超級裝甲",
         "en": "Super Armor",
@@ -27,6 +28,7 @@
       "compressionCommand": "↑→↑Ｒ↑↓"
     },
     {
+      "id": 2,
       "name": {
         "zh": "破碎飛彈",
         "en": "Break Buster",
@@ -52,6 +54,7 @@
       "compressionCommand": "RAB↓LL"
     },
     {
+      "id": 3,
       "name": {
         "zh": "破碎集氣",
         "en": "Break Charge",
@@ -78,6 +81,7 @@
       "isGet": false
     },
     {
+      "id": 4,
       "name": {
         "zh": "破碎集氣",
         "en": "Break Charge",
@@ -103,6 +107,7 @@
       "compressionCommand": "BA←L↑B"
     },
     {
+      "id": 5,
       "name": {
         "zh": "改裝1",
         "en": "Custom 1",
@@ -128,6 +133,7 @@
       "compressionCommand": "→→→↑←B"
     },
     {
+      "id": 6,
       "name": {
         "zh": "改裝1",
         "en": "Custom 1",
@@ -153,6 +159,7 @@
       "compressionCommand": "→→→↑←B"
     },
     {
+      "id": 7,
       "name": {
         "zh": "改裝2",
         "en": "Custom 2",
@@ -178,6 +185,7 @@
       "compressionCommand": "A↓↑↓R↓"
     },
     {
+      "id": 8,
       "name": {
         "zh": "MEGA資料1",
         "en": "Mega Folder 1",
@@ -203,6 +211,7 @@
       "compressionCommand": "→R↓RL←"
     },
     {
+      "id": 9,
       "name": {
         "zh": "MEGA資料1",
         "en": "Mega Folder 1",
@@ -228,6 +237,7 @@
       "compressionCommand": "→R↓RL←"
     },
     {
+      "id": 10,
       "name": {
         "zh": "MEGA資料夾2",
         "en": "Mega Folder 2",
@@ -253,6 +263,7 @@
       "compressionCommand": "AR↓↓→←"
     },
     {
+      "id": 11,
       "name": {
         "zh": "格擋",
         "en": "Block",
@@ -279,6 +290,7 @@
       "isGet": false
     },
     {
+      "id": 12,
       "name": {
         "zh": "盾",
         "en": "Shield",
@@ -305,6 +317,7 @@
       "isGet": false
     },
     {
+      "id": 13,
       "name": {
         "zh": "反射",
         "en": "Reflect",
@@ -331,6 +344,7 @@
       "isGet": false
     },
     {
+      "id": 14,
       "name": {
         "zh": "設置綠",
         "en": "Set Green",
@@ -357,6 +371,7 @@
       "isGet": false
     },
     {
+      "id": 15,
       "name": {
         "zh": "設置冰",
         "en": "Set Ice",
@@ -383,6 +398,7 @@
       "isGet": false
     },
     {
+      "id": 16,
       "name": {
         "zh": "設置岩漿",
         "en": "Set Lava",
@@ -409,6 +425,7 @@
       "isGet": false
     },
     {
+      "id": 17,
       "name": {
         "zh": "設置神聖",
         "en": "Set Holy",
@@ -435,6 +452,7 @@
       "isGet": false
     },
     {
+      "id": 18,
       "name": {
         "zh": "影子鞋",
         "en": "Shadow Shoes",
@@ -461,6 +479,7 @@
       "isGet": false
     },
     {
+      "id": 19,
       "name": {
         "zh": "漂浮鞋",
         "en": "Float Shoes",
@@ -487,6 +506,7 @@
       "isGet": false
     },
     {
+      "id": 20,
       "name": {
         "zh": "替身魔術",
         "en": "Anti Damage",
@@ -513,6 +533,7 @@
       "isGet": false
     },
     {
+      "id": 21,
       "name": {
         "zh": "BUG停止器",
         "en": "Bug Stop",
@@ -539,6 +560,7 @@
       "isGet": false
     },
     {
+      "id": 22,
       "name": {
         "zh": "黑暗執照",
         "en": "Dark License",
@@ -565,6 +587,7 @@
       "isGet": false
     },
     {
+      "id": 23,
       "name": {
         "zh": "設置沙",
         "en": "Set Sand",
@@ -590,6 +613,7 @@
       "compressionCommand": "←AAB↑←"
     },
     {
+      "id": 24,
       "name": {
         "zh": "設置金屬",
         "en": "Set Metal",
@@ -615,6 +639,7 @@
       "compressionCommand": "BR→→LL"
     },
     {
+      "id": 25,
       "name": {
         "zh": "緊身衣",
         "en": "Undershirt",
@@ -640,6 +665,7 @@
       "compressionCommand": "←↑BL←↑"
     },
     {
+      "id": 26,
       "name": {
         "zh": "幽默感",
         "en": "Humor Sense",
@@ -665,6 +691,7 @@
       "compressionCommand": "↑RA←→→"
     },
     {
+      "id": 27,
       "name": {
         "zh": "黑色心靈",
         "en": "Black Mind",
@@ -690,6 +717,7 @@
       "compressionCommand": "→←→↓R↓"
     },
     {
+      "id": 28,
       "name": {
         "zh": "飛行鞋",
         "en": "Air Shoes",
@@ -715,6 +743,7 @@
       "compressionCommand": "↑BB↓AR"
     },
     {
+      "id": 29,
       "name": {
         "zh": "收藏家之眼",
         "en": "Collectors Eye",
@@ -740,6 +769,7 @@
       "compressionCommand": "B↓→R→→"
     },
     {
+      "id": 30,
       "name": {
         "zh": "壓縮程式",
         "en": "Press Program",
@@ -765,6 +795,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 31,
       "name": {
         "zh": "能量轉換",
         "en": "Energy Change",
@@ -790,6 +821,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 32,
       "name": {
         "zh": "原型鏡",
         "en": "Proto Scope",
@@ -815,6 +847,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 33,
       "name": {
         "zh": "HP+100",
         "en": "HP+100",
@@ -840,6 +873,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 34,
       "name": {
         "zh": "HP+100",
         "en": "HP+100",
@@ -865,6 +899,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 35,
       "name": {
         "zh": "HP+100",
         "en": "HP+100",
@@ -890,6 +925,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 36,
       "name": {
         "zh": "HP+200",
         "en": "HP+200",
@@ -915,6 +951,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 37,
       "name": {
         "zh": "HP+200",
         "en": "HP+200",
@@ -940,6 +977,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 38,
       "name": {
         "zh": "HP+300",
         "en": "HP+300",
@@ -965,6 +1003,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 39,
       "name": {
         "zh": "HP+500",
         "en": "HP+500",
@@ -990,6 +1029,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 40,
       "name": {
         "zh": "常規+5",
         "en": "Regular Up +5",
@@ -1015,6 +1055,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 41,
       "name": {
         "zh": "常規+5",
         "en": "Regular Up +5",
@@ -1040,6 +1081,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 42,
       "name": {
         "zh": "快速量表",
         "en": "Quick Gauge",
@@ -1065,6 +1107,7 @@
       "compressionCommand": "B↓AR←R"
     },
     {
+      "id": 43,
       "name": {
         "zh": "忍術衝刺",
         "en": "Shinobi Dash",
@@ -1090,6 +1133,7 @@
       "compressionCommand": "RLB↓↓↓"
     },
     {
+      "id": 44,
       "name": {
         "zh": "油性體質",
         "en": "Oil Body",
@@ -1115,6 +1159,7 @@
       "compressionCommand": "↑→AAR↑"
     },
     {
+      "id": 45,
       "name": {
         "zh": "我是魚",
         "en": "I'm Fish",
@@ -1140,6 +1185,7 @@
       "compressionCommand": "LR↓↑←→"
     },
     {
+      "id": 46,
       "name": {
         "zh": "電池模式",
         "en": "Battery Mode",
@@ -1165,6 +1211,7 @@
       "compressionCommand": "→R→RL←"
     },
     {
+      "id": 47,
       "name": {
         "zh": "叢林地帶",
         "en": "Jungle Land",
@@ -1190,6 +1237,7 @@
       "compressionCommand": "AR←BBA"
     },
     {
+      "id": 48,
       "name": {
         "zh": "攻擊+1",
         "en": "Attack +1",
@@ -1215,6 +1263,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 49,
       "name": {
         "zh": "攻擊+1",
         "en": "Attack +1",
@@ -1240,6 +1289,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 50,
       "name": {
         "zh": "攻擊+1",
         "en": "Attack +1",
@@ -1265,6 +1315,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 51,
       "name": {
         "zh": "攻擊+1",
         "en": "Attack +1",
@@ -1290,6 +1341,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 52,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -1315,6 +1367,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 53,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -1340,6 +1393,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 54,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -1365,6 +1419,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 55,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -1390,6 +1445,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 56,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -1415,6 +1471,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 57,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -1440,6 +1497,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 58,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -1465,6 +1523,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 59,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -1490,6 +1549,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 60,
       "name": {
         "zh": "武器等級+1",
         "en": "Weapon Lv+1",
@@ -1515,6 +1575,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 61,
       "name": {
         "zh": "武器等級+1",
         "en": "Weapon Lv+1",
@@ -1540,6 +1601,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 62,
       "name": {
         "zh": "武器等級+1",
         "en": "Weapon Lv+1",
@@ -1565,6 +1627,7 @@
       "compressionCommand": ""
     },
     {
+      "id": 63,
       "name": {
         "zh": "萊西支援",
         "en": "Rush Support",
@@ -1590,6 +1653,7 @@
       "compressionCommand": "LA↓BBB"
     },
     {
+      "id": 64,
       "name": {
         "zh": "比特支援",
         "en": "Beat Support",
@@ -1615,6 +1679,7 @@
       "compressionCommand": "A↓AARA"
     },
     {
+      "id": 65,
       "name": {
         "zh": "探戈支援",
         "en": "Tango Support",
@@ -1640,6 +1705,7 @@
       "compressionCommand": "A↓←LLR"
     },
     {
+      "id": 66,
       "name": {
         "zh": "子彈MAX",
         "en": "Buster MAX",
@@ -1665,6 +1731,7 @@
       "compressionCommand": "↓ARRL←←"
     },
     {
+      "id": 67,
       "name": {
         "zh": "GIGA資料夾 1",
         "en": "Giga Folder 1",
@@ -1690,6 +1757,7 @@
       "compressionCommand": "L↓A↓RB↑"
     },
     {
+      "id": 68,
       "name": {
         "zh": "彩斗修正檔",
         "en": "Hub Batch",
