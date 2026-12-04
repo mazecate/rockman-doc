@@ -99,7 +99,7 @@
         "ja": "チャージショットがガードを貫通するようになる！"
       },
       "programImage": "/images/exe3/programs/break_charge_orange.png",
-      "obtainImage": "/images/exe3/programs/parts_14.webp",
+      "obtainImage": "/images/exe3/parts/parts_14.webp",
       "compressionCommand": "BA←L↑B"
     },
     {
@@ -661,7 +661,7 @@
         "ja": "まじめなナビにつけてLボタンで話しかけてみよう"
       },
       "programImage": "/images/exe3/programs/humor_sense.png",
-      "obtainImage": "/images/exe3/programs/parts_07.webp",
+      "obtainImage": "/images/exe3/parts/parts_07.webp",
       "compressionCommand": "↑RA←→→"
     },
     {
@@ -736,7 +736,7 @@
         "ja": "敵の残骸からチップデータを見つける目利きが上がる"
       },
       "programImage": "/images/exe3/programs/collectors_eye.png",
-      "obtainImage": "/images/exe3/programs/parts_12.webp",
+      "obtainImage": "/images/exe3/parts/parts_12.webp",
       "compressionCommand": "B↓→R→→"
     },
     {
@@ -836,7 +836,7 @@
         "ja": "最大HPが100アップ！"
       },
       "programImage": "/images/exe3/programs/hp_plus_100_yellow.png",
-      "obtainImage": "/images/exe3/programs/parts_01.webp",
+      "obtainImage": "/images/exe3/parts/parts_01.webp",
       "compressionCommand": ""
     },
     {
@@ -861,7 +861,7 @@
         "ja": "最大HPが100アップ！"
       },
       "programImage": "/images/exe3/programs/hp_plus_100_pink.png",
-      "obtainImage": "/images/exe3/programs/parts_04.webp",
+      "obtainImage": "/images/exe3/parts/parts_04.webp",
       "compressionCommand": ""
     },
     {
@@ -911,7 +911,7 @@
         "ja": "最大HPが200アップ！"
       },
       "programImage": "/images/exe3/programs/hp_plus_200_pink.png",
-      "obtainImage": "/images/exe3/programs/parts_08.webp",
+      "obtainImage": "/images/exe3/parts/parts_08.webp",
       "compressionCommand": ""
     },
     {
@@ -986,7 +986,7 @@
         "ja": "最大HPが500アップ！"
       },
       "programImage": "/images/exe3/programs/hp_plus_500.png",
-      "obtainImage": "/images/exe3/programs/parts_16.webp",
+      "obtainImage": "/images/exe3/parts/parts_16.webp",
       "compressionCommand": ""
     },
     {
@@ -1186,7 +1186,7 @@
         "ja": "ジャングルの香りを放ち木属性ウイルスを引き寄せる"
       },
       "programImage": "/images/exe3/programs/jungle_land.png",
-      "obtainImage": "/images/exe3/programs/parts_13.webp",
+      "obtainImage": "/images/exe3/parts/parts_13.webp",
       "compressionCommand": "AR←BBA"
     },
     {
@@ -1236,7 +1236,7 @@
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
       "programImage": "/images/exe3/programs/attack1_pink.png",
-      "obtainImage": "/images/exe3/programs/parts_05.webp",
+      "obtainImage": "/images/exe3/parts/parts_05.webp",
       "compressionCommand": ""
     },
     {
@@ -1261,7 +1261,7 @@
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
       "programImage": "/images/exe3/programs/attack1_yellow.png",
-      "obtainImage": "/images/exe3/programs/parts_09.webp",
+      "obtainImage": "/images/exe3/parts/parts_09.webp",
       "compressionCommand": ""
     },
     {
@@ -1311,7 +1311,7 @@
         "ja": "ロックバスターの連射力が1アップ！"
       },
       "programImage": "/images/exe3/programs/rapid1_yellow.png",
-      "obtainImage": "/images/exe3/programs/parts_02.webp",
+      "obtainImage": "/images/exe3/parts/parts_02.webp",
       "compressionCommand": ""
     },
     {
@@ -1361,7 +1361,7 @@
         "ja": "ロックバスターの連射力が1アップ！"
       },
       "programImage": "/images/exe3/programs/rapid1_white.png",
-      "obtainImage": "/images/exe3/programs/parts_11.webp",
+      "obtainImage": "/images/exe3/parts/parts_11.webp",
       "compressionCommand": ""
     },
     {
@@ -1436,7 +1436,7 @@
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
       "programImage": "/images/exe3/programs/charge1_pink.png",
-      "obtainImage": "/images/exe3/programs/parts_03.webp",
+      "obtainImage": "/images/exe3/parts/parts_03.webp",
       "compressionCommand": ""
     },
     {
@@ -1461,7 +1461,7 @@
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
       "programImage": "/images/exe3/programs/charge1_yellow.png",
-      "obtainImage": "/images/exe3/programs/parts_06.webp",
+      "obtainImage": "/images/exe3/parts/parts_06.webp",
       "compressionCommand": ""
     },
     {
@@ -1511,7 +1511,7 @@
         "ja": "チャージ攻撃レベルを+1する！"
       },
       "programImage": "/images/exe3/programs/weapon_plus_1_pink.png",
-      "obtainImage": "/images/exe3/programs/parts_10.webp",
+      "obtainImage": "/images/exe3/parts/parts_10.webp",
       "compressionCommand": ""
     },
     {
@@ -1561,7 +1561,7 @@
         "ja": "チャージ攻撃レベルを+1する！"
       },
       "programImage": "/images/exe3/programs/weapon_plus_1_yellow.png",
-      "obtainImage": "/images/exe3/programs/parts_17.webp",
+      "obtainImage": "/images/exe3/parts/parts_17.webp",
       "compressionCommand": ""
     },
     {
@@ -1711,7 +1711,7 @@
         "ja": "ナビとオペレーターを完全にシンクロさせる危険なプログラム"
       },
       "programImage": "/images/exe3/programs/hub_batch.png",
-      "obtainImage": "/images/exe3/programs/parts_15.webp",
+      "obtainImage": "/images/exe3/parts/parts_15.webp",
       "compressionCommand": "B←A↓↓↑L"
     }
   ]
