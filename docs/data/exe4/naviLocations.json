@@ -494,7 +494,7 @@
       {
         "versionType": "V2",
         "location": "裏網絡 1",
-        "locationImage": "/images/exe4/navi_location/xxx.webp",
+        "locationImage": "/images/exe4/navi_location/searchman_v2.webp",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": false,
@@ -503,7 +503,6 @@
       {
         "versionType": "V3",
         "location": "裏網絡 1",
-        "locationImage": "",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": true,
@@ -697,7 +696,7 @@
       {
         "versionType": "V2",
         "location": "亞弗利克區域",
-        "locationImage": "/images/exe4/navi_location/xxxxx.webp",
+        "locationImage": "/images/exe4/navi_location/kendoman_v2.webp",
         "locationEn": "Affric Area",
         "locationJp": "アッフリクエリア",
         "isRandom": false,
@@ -741,7 +740,6 @@
       {
         "versionType": "V2",
         "location": "裏網絡 5",
-        "locationImage": "/images/exe4/navi_location/xxxxx.webp",
         "locationEn": "Undernet 5",
         "locationJp": "ウラインターネット5",
         "isRandom": false,
@@ -750,7 +748,7 @@
       {
         "versionType": "V3",
         "location": "裏網絡 5",
-        "locationImage": "",
+        "locationImage": "/images/exe4/navi_location/laserman_v3.webp",
         "locationEn": "Undernet 5",
         "locationJp": "ウラインターネット5",
         "isRandom": true,
