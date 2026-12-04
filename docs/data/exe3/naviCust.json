@@ -22,7 +22,7 @@
         "en": "Prevents flinching when taking damage!",
         "ja": "ダメージを受けてもひるまなくなる！"
       },
-      "programImage": "/images/exe3/parts/super_armor.png",
+      "programImage": "/images/exe3/programs/super_armor.png",
       "obtainImage": "",
       "compressionCommand": "↑→↑Ｒ↑↓"
     },
@@ -47,7 +47,7 @@
         "en": "Buster shots pierce enemy guards!",
         "ja": "ロックバスターがガードを貫通するようになる！"
       },
-      "programImage": "/images/exe3/parts/break_buster.png",
+      "programImage": "/images/exe3/programs/break_buster.png",
       "obtainImage": null,
       "compressionCommand": "RAB↓LL"
     },
@@ -72,7 +72,7 @@
         "en": "Charge shots pierce enemy guards!",
         "ja": "チャージショットがガードを貫通するようになる！"
       },
-      "programImage": "/images/exe3/parts/break_charge_red.png",
+      "programImage": "/images/exe3/programs/break_charge_red.png",
       "obtainImage": null,
       "compressionCommand": "BA←L↑B",
       "isGet": false
@@ -98,8 +98,8 @@
         "en": "Charge shots pierce enemy guards!",
         "ja": "チャージショットがガードを貫通するようになる！"
       },
-      "programImage": "/images/exe3/parts/break_charge_orange.png",
-      "obtainImage": "/images/exe3/parts/parts_14.webp",
+      "programImage": "/images/exe3/programs/break_charge_orange.png",
+      "obtainImage": "/images/exe3/programs/parts_14.webp",
       "compressionCommand": "BA←L↑B"
     },
     {
@@ -123,7 +123,7 @@
         "en": "+1 starting chip selectable in Custom Screen",
         "ja": "カスタム画面で最初に選べるチップ枚数+1"
       },
-      "programImage": "/images/exe3/parts/custom1_blue.png",
+      "programImage": "/images/exe3/programs/custom1_blue.png",
       "obtainImage": null,
       "compressionCommand": "→→→↑←B"
     },
@@ -148,7 +148,7 @@
         "en": "+1 starting chip selectable in Custom Screen",
         "ja": "カスタム画面で最初に選べるチップ枚数+1"
       },
-      "programImage": "/images/exe3/parts/custom1_yellow.png",
+      "programImage": "/images/exe3/programs/custom1_yellow.png",
       "obtainImage": null,
       "compressionCommand": "→→→↑←B"
     },
@@ -173,7 +173,7 @@
         "en": "+2 starting chips selectable in Custom Screen",
         "ja": "カスタム画面で最初に選べるチップ枚数+2"
       },
-      "programImage": "/images/exe3/parts/custom2.png",
+      "programImage": "/images/exe3/programs/custom2.png",
       "obtainImage": null,
       "compressionCommand": "A↓↑↓R↓"
     },
@@ -198,7 +198,7 @@
         "en": "+1 Mega chip capacity in folder",
         "ja": "フォルダに入れられるメガチップ枚数+1"
       },
-      "programImage": "/images/exe3/parts/mega_folder_1_green.png",
+      "programImage": "/images/exe3/programs/mega_folder_1_green.png",
       "obtainImage": null,
       "compressionCommand": "→R↓RL←"
     },
@@ -223,7 +223,7 @@
         "en": "+1 Mega chip capacity in folder",
         "ja": "フォルダに入れられるメガチップ枚数+1"
       },
-      "programImage": "/images/exe3/parts/mega_folder_1_pink.png",
+      "programImage": "/images/exe3/programs/mega_folder_1_pink.png",
       "obtainImage": null,
       "compressionCommand": "→R↓RL←"
     },
@@ -248,7 +248,7 @@
         "en": "+2 Mega chip capacity in folder",
         "ja": "フォルダに入れられるメガチップ枚数+2"
       },
-      "programImage": "/images/exe3/parts/mega_folder_2.png",
+      "programImage": "/images/exe3/programs/mega_folder_2.png",
       "obtainImage": null,
       "compressionCommand": "AR↓↓→←"
     },
@@ -273,7 +273,7 @@
         "en": "Halves damage with B+Left input!",
         "ja": "B+←の入力でダメージを半減するブロック！"
       },
-      "programImage": "/images/exe3/parts/block.png",
+      "programImage": "/images/exe3/programs/block.png",
       "obtainImage": null,
       "compressionCommand": "↓B↑↓A←",
       "isGet": false
@@ -299,7 +299,7 @@
         "en": "Blocks 100% of damage with B+Left input!",
         "ja": "B+←の入力でダメージを100%防ぐシールド！"
       },
-      "programImage": "/images/exe3/parts/shield.png",
+      "programImage": "/images/exe3/programs/shield.png",
       "obtainImage": null,
       "compressionCommand": "←→↓R↓R",
       "isGet": false
@@ -325,7 +325,7 @@
         "en": "Reflects damage back with B+Left input!",
         "ja": "B+←の入力でダメージを跳ね返すリフレクト！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/reflect.png",
       "obtainImage": null,
       "compressionCommand": "B↑A←←B",
       "isGet": false
@@ -351,7 +351,7 @@
         "en": "Turns normal panels on the field into Grass panels!",
         "ja": "フィールド上のノーマルパネルを草パネルに変える！"
       },
-      "programImage": "/images/exe3/parts/set_green.png",
+      "programImage": "/images/exe3/programs/set_green.png",
       "obtainImage": null,
       "compressionCommand": "↓RR↓B←",
       "isGet": false
@@ -377,7 +377,7 @@
         "en": "Turns normal panels on the field into Ice panels!",
         "ja": "フィールド上のノーマルパネルを氷パネルに変える！"
       },
-      "programImage": "/images/exe3/parts/set_ice.png",
+      "programImage": "/images/exe3/programs/set_ice.png",
       "obtainImage": null,
       "compressionCommand": "A↑A↑←R",
       "isGet": false
@@ -403,7 +403,7 @@
         "en": "Turns normal panels on the field into Lava panels!",
         "ja": "フィールド上のノーマルパネルをマグマパネルに変える！"
       },
-      "programImage": "/images/exe3/parts/set_lava.png",
+      "programImage": "/images/exe3/programs/set_lava.png",
       "obtainImage": null,
       "compressionCommand": "B→→BRA",
       "isGet": false
@@ -429,7 +429,7 @@
         "en": "Turns normal panels in your area into Holy panels!",
         "ja": "自分のエリアのノーマルパネルをホーリーパネルに変える！"
       },
-      "programImage": "/images/exe3/parts/set_holy.png",
+      "programImage": "/images/exe3/programs/set_holy.png",
       "obtainImage": null,
       "compressionCommand": "ABRR←R",
       "isGet": false
@@ -455,7 +455,7 @@
         "en": "Cracked panels won't break when stepped on!",
         "ja": "ひびパネルに乗ってもパネルが割れなくなる！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/shadow_shoes.png",
       "obtainImage": null,
       "compressionCommand": "↑←→L↑R",
       "isGet": false
@@ -481,7 +481,7 @@
         "en": "Floats slightly above panels to ignore panel effects",
         "ja": "パネルから少し浮いてパネルの影響を受けなくなる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/float_shoes.png",
       "obtainImage": null,
       "compressionCommand": "←↓←↓←L",
       "isGet": false
@@ -507,7 +507,7 @@
         "en": "Throws a shuriken as a decoy with B+Left input!",
         "ja": "B+←の入力でダメージを受けたふりをして手裏剣を投げる！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/anti_damage.png",
       "obtainImage": null,
       "compressionCommand": "L←RA→↓",
       "isGet": false
@@ -533,7 +533,7 @@
         "en": "Special program that suppresses bugs from occurring",
         "ja": "バグの発生を抑止する特殊プログラム"
       },
-      "programImage": "/images/exe3/parts/bug_stop.png",
+      "programImage": "/images/exe3/programs/bug_stop.png",
       "obtainImage": null,
       "compressionCommand": "B↓↑B↓B",
       "isGet": false
@@ -559,7 +559,7 @@
         "en": "Dangerous program that lets you contact Dark inhabitants",
         "ja": "闇の住人と連絡を取れるようになる危険なプログラム"
       },
-      "programImage": "/images/exe3/parts/dark_license.png",
+      "programImage": "/images/exe3/programs/dark_license.png",
       "obtainImage": null,
       "compressionCommand": "RLR↓←BR",
       "isGet": false
@@ -585,7 +585,7 @@
         "en": "Turns normal panels on the field into Sand panels",
         "ja": "フィールド上のノーマルパネルを砂パネルに変える"
       },
-      "programImage": "/images/exe3/parts/set_sand.png",
+      "programImage": "/images/exe3/programs/set_sand.png",
       "obtainImage": null,
       "compressionCommand": "←AAB↑←"
     },
@@ -610,7 +610,7 @@
         "en": "Turns normal panels on the field into Metal panels",
         "ja": "フィールド上のノーマルパネルをメタルパネルに変える"
       },
-      "programImage": "/images/exe3/parts/set_metal.png",
+      "programImage": "/images/exe3/programs/set_metal.png",
       "obtainImage": null,
       "compressionCommand": "BR→→LL"
     },
@@ -635,7 +635,7 @@
         "en": "Survives fatal damage with 1 HP!",
         "ja": "致死量のダメージを受けてもHP1で踏ん張る！"
       },
-      "programImage": "/images/exe3/parts/undershirt.png",
+      "programImage": "/images/exe3/programs/undershirt.png",
       "obtainImage": null,
       "compressionCommand": "←↑BL←↑"
     },
@@ -660,8 +660,8 @@
         "en": "Equip on a serious Navi and press L to talk",
         "ja": "まじめなナビにつけてLボタンで話しかけてみよう"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_07.webp",
+      "programImage": "/images/exe3/programs/humor_sense.png",
+      "obtainImage": "/images/exe3/programs/parts_07.webp",
       "compressionCommand": "↑RA←→→"
     },
     {
@@ -685,7 +685,7 @@
         "en": "Disguise program that gives off an evil aura",
         "ja": "邪悪な雰囲気を醸し出す偽装プログラム"
       },
-      "programImage": "/images/exe3/parts/black_mind.png",
+      "programImage": "/images/exe3/programs/black_mind.png",
       "obtainImage": null,
       "compressionCommand": "→←→↓R↓"
     },
@@ -710,7 +710,7 @@
         "en": "Allows moving over empty/missing panels!",
         "ja": "パネルのないマスでも移動できるようになる！"
       },
-      "programImage": "/images/exe3/parts/air_shoes.png",
+      "programImage": "/images/exe3/programs/air_shoes.png",
       "obtainImage": null,
       "compressionCommand": "↑BB↓AR"
     },
@@ -735,8 +735,8 @@
         "en": "Increases chance of getting chip data from enemy busts",
         "ja": "敵の残骸からチップデータを見つける目利きが上がる"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_12.webp",
+      "programImage": "/images/exe3/programs/collectors_eye.png",
+      "obtainImage": "/images/exe3/programs/parts_12.webp",
       "compressionCommand": "B↓→R→→"
     },
     {
@@ -760,7 +760,7 @@
         "en": "Automatically shrinks body size through narrow paths",
         "ja": "狭い通路を通る際、自動的に体サイズを圧縮する"
       },
-      "programImage": "/images/exe3/parts/press_program.png",
+      "programImage": "/images/exe3/programs/press_program.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -785,7 +785,7 @@
         "en": "Converts Fire and Aqua chips into energy released from body!",
         "ja": "炎・水属性チップを力に変換し体から放出する！"
       },
-      "programImage": "/images/exe3/parts/press_program.png",
+      "programImage": "/images/exe3/programs/energy_change.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -810,7 +810,7 @@
         "en": "Reveals hidden prototypes in paths and areas",
         "ja": "通路などに隠れているプロトが見えるようになる"
       },
-      "programImage": "/images/exe3/parts/proto_scope.png",
+      "programImage": "/images/exe3/programs/proto_scope.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -835,8 +835,8 @@
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_01.webp",
+      "programImage": "/images/exe3/programs/hp_plus_100_yellow.png",
+      "obtainImage": "/images/exe3/programs/parts_01.webp",
       "compressionCommand": ""
     },
     {
@@ -860,8 +860,8 @@
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_04.webp",
+      "programImage": "/images/exe3/programs/hp_plus_100_pink.png",
+      "obtainImage": "/images/exe3/programs/parts_04.webp",
       "compressionCommand": ""
     },
     {
@@ -885,7 +885,7 @@
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/hp_plus_100_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -910,8 +910,8 @@
         "en": "Increases Max HP by 200!",
         "ja": "最大HPが200アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_08.webp",
+      "programImage": "/images/exe3/programs/hp_plus_200_pink.png",
+      "obtainImage": "/images/exe3/programs/parts_08.webp",
       "compressionCommand": ""
     },
     {
@@ -935,7 +935,7 @@
         "en": "Increases Max HP by 200!",
         "ja": "最大HPが200アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/hp_plus_200_yellow.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -960,7 +960,7 @@
         "en": "Increases Max HP by 300!",
         "ja": "最大HPが300アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/hp_plus_300.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -985,8 +985,8 @@
         "en": "Increases Max HP by 500!",
         "ja": "最大HPが500アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_16.webp",
+      "programImage": "/images/exe3/programs/hp_plus_500.png",
+      "obtainImage": "/images/exe3/programs/parts_16.webp",
       "compressionCommand": ""
     },
     {
@@ -1010,7 +1010,7 @@
         "en": "Increases Regular Memory by 5MB!",
         "ja": "レギュラー容量が5MBアップ！"
       },
-      "programImage": "/images/exe3/parts/regular_up_plus_5_white.png",
+      "programImage": "/images/exe3/programs/regular_up_plus_5_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1035,7 +1035,7 @@
         "en": "Increases Regular Memory by 5MB!",
         "ja": "レギュラー容量が5MBアップ！"
       },
-      "programImage": "/images/exe3/parts/regular_up_plus_5_yellow.png",
+      "programImage": "/images/exe3/programs/regular_up_plus_5_yellow.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1060,7 +1060,7 @@
         "en": "Speeds up Custom Gauge fill rate in battle",
         "ja": "バトル中、カスタムゲージのたまるスピードが上がる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/quick_gauge.png",
       "obtainImage": null,
       "compressionCommand": "B↓AR←R"
     },
@@ -1085,7 +1085,7 @@
         "en": "Prevents encounters with weaker viruses",
         "ja": "自分より弱い敵とエンカウントしなくなる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/shinobi_dash.png",
       "obtainImage": null,
       "compressionCommand": "RLB↓↓↓"
     },
@@ -1110,7 +1110,7 @@
         "en": "Smears oil favored by Fire viruses, attracting them!",
         "ja": "火属性ウイルスが好むオイルを塗り、狙われやすくなる！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/oil_body.png",
       "obtainImage": null,
       "compressionCommand": "↑→AAR↑"
     },
@@ -1135,7 +1135,7 @@
         "en": "Disguises as a fish, making Aqua viruses spot you easily",
         "ja": "魚になりきり、水属性ウイルスに見つかりやすくなる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/i_am_fish.png",
       "obtainImage": null,
       "compressionCommand": "LR↓↑←→"
     },
@@ -1160,7 +1160,7 @@
         "en": "Acts like a battery to attract Elec viruses",
         "ja": "電池状態になり電属性ウイルスを近づけさせる"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/battery_mode.png",
       "obtainImage": null,
       "compressionCommand": "→R→RL←"
     },
@@ -1185,8 +1185,8 @@
         "en": "Emits a jungle scent to attract Wood viruses",
         "ja": "ジャングルの香りを放ち木属性ウイルスを引き寄せる"
       },
-      "programImage": "/images/exe3/parts/jungle_land.png",
-      "obtainImage": "/images/exe3/parts/parts_13.webp",
+      "programImage": "/images/exe3/programs/jungle_land.png",
+      "obtainImage": "/images/exe3/programs/parts_13.webp",
       "compressionCommand": "AR←BBA"
     },
     {
@@ -1210,7 +1210,7 @@
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/attack1_pink.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1235,8 +1235,8 @@
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_05.webp",
+      "programImage": "/images/exe3/programs/attack1_pink.png",
+      "obtainImage": "/images/exe3/programs/parts_05.webp",
       "compressionCommand": ""
     },
     {
@@ -1260,8 +1260,8 @@
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_09.webp",
+      "programImage": "/images/exe3/programs/attack1_yellow.png",
+      "obtainImage": "/images/exe3/programs/parts_09.webp",
       "compressionCommand": ""
     },
     {
@@ -1285,7 +1285,7 @@
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/attack1_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1310,8 +1310,8 @@
         "en": "Increases Buster Rapid by 1!",
         "ja": "ロックバスターの連射力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_02.webp",
+      "programImage": "/images/exe3/programs/rapid1_yellow.png",
+      "obtainImage": "/images/exe3/programs/parts_02.webp",
       "compressionCommand": ""
     },
     {
@@ -1335,7 +1335,7 @@
         "en": "Increases Buster Rapid by 1!",
         "ja": "ロックバスターの連射力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/rapid1_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1360,8 +1360,8 @@
         "en": "Increases Buster Rapid by 1!",
         "ja": "ロックバスターの連射力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_11.webp",
+      "programImage": "/images/exe3/programs/rapid1_white.png",
+      "obtainImage": "/images/exe3/programs/parts_11.webp",
       "compressionCommand": ""
     },
     {
@@ -1385,7 +1385,7 @@
         "en": "Increases Buster Rapid by 1!",
         "ja": "ロックバスターの連射力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/rapid1_pink.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1410,7 +1410,7 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/charge1_pink.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1435,8 +1435,8 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_03.webp",
+      "programImage": "/images/exe3/programs/charge1_pink.png",
+      "obtainImage": "/images/exe3/programs/parts_03.webp",
       "compressionCommand": ""
     },
     {
@@ -1460,8 +1460,8 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": null,
-      "obtainImage": "/images/exe3/parts/parts_06.webp",
+      "programImage": "/images/exe3/programs/charge1_yellow.png",
+      "obtainImage": "/images/exe3/programs/parts_06.webp",
       "compressionCommand": ""
     },
     {
@@ -1485,7 +1485,7 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/charge1_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1510,8 +1510,8 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": "/images/exe3/parts/weapon_plus_1_pink.png",
-      "obtainImage": "/images/exe3/parts/parts_10.webp",
+      "programImage": "/images/exe3/programs/weapon_plus_1_pink.png",
+      "obtainImage": "/images/exe3/programs/parts_10.webp",
       "compressionCommand": ""
     },
     {
@@ -1535,7 +1535,7 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": "/images/exe3/parts/weapon_plus_1_white.png",
+      "programImage": "/images/exe3/programs/weapon_plus_1_white.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1560,8 +1560,8 @@
         "en": "Increases Charge Shot level by 1!",
         "ja": "チャージ攻撃レベルを+1する！"
       },
-      "programImage": "/images/exe3/parts/weapon_plus_1_yellow.png",
-      "obtainImage": "/images/exe3/parts/parts_17.webp",
+      "programImage": "/images/exe3/programs/weapon_plus_1_yellow.png",
+      "obtainImage": "/images/exe3/programs/parts_17.webp",
       "compressionCommand": ""
     },
     {
@@ -1585,7 +1585,7 @@
         "en": "NetBattle only! Sniffs out invisible foes and attacks",
         "ja": "対戦専用！消えた相手の気配を嗅ぎつけ飛び出して攻撃"
       },
-      "programImage": "/images/exe3/parts/rush_support.png",
+      "programImage": "/images/exe3/programs/rush_support.png",
       "obtainImage": null,
       "compressionCommand": "LA↓BBB"
     },
@@ -1610,7 +1610,7 @@
         "en": "NetBattle only! Steals Mega chips or higher",
         "ja": "対戦専用！メガ以上のチップが奪われる"
       },
-      "programImage": "/images/exe3/parts/beat_support.png",
+      "programImage": "/images/exe3/programs/beat_support.png",
       "obtainImage": null,
       "compressionCommand": "A↓AARA"
     },
@@ -1635,7 +1635,7 @@
         "en": "NetBattle only! Heals when in critical HP!",
         "ja": "対戦専用！ピンチのときに回復を手助け！"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/tango_support.png",
       "obtainImage": null,
       "compressionCommand": "A↓←LLR"
     },
@@ -1660,7 +1660,7 @@
         "en": "Dangerous program that maxes out all Buster stats",
         "ja": "バスター性能をすべて最大化する危険なプログラム"
       },
-      "programImage": null,
+      "programImage": "/images/exe3/programs/buster_max.png",
       "obtainImage": null,
       "compressionCommand": "↓ARRL←←"
     },
@@ -1685,7 +1685,7 @@
         "en": "Dangerous program that adds +1 Giga chip capacity",
         "ja": "フォルダに入れられるギガチップ+1、危険なプログラム"
       },
-      "programImage": "/images/exe3/parts/giga_folder_1.png",
+      "programImage": "/images/exe3/programs/giga_folder_1.png",
       "obtainImage": null,
       "compressionCommand": "L↓A↓RB↑"
     },
@@ -1710,8 +1710,8 @@
         "en": "Dangerous program that fully syncs Navi and Operator",
         "ja": "ナビとオペレーターを完全にシンクロさせる危険なプログラム"
       },
-      "programImage": "/images/exe3/parts/hub_batch.png",
-      "obtainImage": "/images/exe3/parts/parts_15.webp",
+      "programImage": "/images/exe3/programs/hub_batch.png",
+      "obtainImage": "/images/exe3/programs/parts_15.webp",
       "compressionCommand": "B←A↓↓↑L"
     }
   ]
