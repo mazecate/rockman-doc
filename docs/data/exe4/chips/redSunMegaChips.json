@@ -339,7 +339,7 @@
     "element": "回復",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "60 MB",
     "description": { "zh": "攻擊1個敵人後以回復愛心回復HP", "en": "", "ja": "" },
     "codes": ["R"]
   },
@@ -415,7 +415,7 @@
   },
   {
     "no": 28,
-    "name": { "zh": "偵察人", "en": "SerchMan", "ja": "サーチマン" },
+    "name": { "zh": "偵察人", "en": "Searchman", "ja": "サーチマン" },
     "element": "隱身",
     "damage": "20",
     "rarity": 4,
@@ -425,17 +425,17 @@
   },
   {
     "no": 29,
-    "name": { "zh": "偵察人SP", "en": "SrchMan SP", "ja": "サーチマン SP" },
+    "name": { "zh": "偵察人SP", "en": "Searchman SP", "ja": "サーチマン SP" },
     "element": "隱身",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "70 MB",
     "description": { "zh": "按住A停住準星，並使用狙擊槍進行5連射！", "en": "", "ja": "" },
     "codes": ["S"]
   },
   {
     "no": 30,
-    "name": { "zh": "偵察人DS", "en": "SrchMan DS", "ja": "サーチマン DS" },
+    "name": { "zh": "偵察人DS", "en": "Searchman DS", "ja": "サーチマン DS" },
     "element": "隱身",
     "damage": "???",
     "rarity": 5,
@@ -485,11 +485,11 @@
   },
   {
     "no": 35,
-    "name": { "zh": "閃電人SP", "en": "Thunderman SP", "ja": "サンダーマン SP" },
+    "name": { "zh": "閃電人SP", "en": "Thunderm SP", "ja": "サンダーマン SP" },
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "68 MB",
     "description": { "zh": "向前方3格處的縱向1列降下落雷！完全摧毀地面！", "en": "", "ja": "" },
     "codes": ["T"]
   },
