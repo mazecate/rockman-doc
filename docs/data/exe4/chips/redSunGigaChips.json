@@ -3,7 +3,7 @@
     "no": "1",
     "name": {
       "zh": "流星紅日",
-      "en": "RedSun",
+      "en": "Red Sun",
       "ja": "メテオレッドサン"
     },
     "element": "無",
@@ -22,7 +22,7 @@
     "no": "2",
     "name": {
       "zh": "神聖夢幻",
-      "en": "HolyDrem",
+      "en": "Holy Dream",
       "ja": "ホーリードリーム"
     },
     "element": "Obstacle",
@@ -40,12 +40,12 @@
   {
     "no": "3",
     "name": {
-      "zh": "佛魯迪",
+      "zh": "佛魯迪 ?????????",
       "en": "Bass",
       "ja": "フォルテ"
     },
     "element": "無",
-    "damage": 60,
+    "damage": null,
     "codes": ["X"],
     "memory": "95 MB",
     "drops": [],
@@ -60,7 +60,7 @@
     "no": "4",
     "name": {
       "zh": "BUG集氣",
-      "en": "BugCharg",
+      "en": "Bug Charge",
       "ja": "バグチャージ"
     },
     "element": "無",
@@ -78,13 +78,13 @@
   {
     "no": "5",
     "name": {
-      "zh": "黑色防護罩",
-      "en": "BlakBarr",
+      "zh": "黑色防護罩 ?????????",
+      "en": "Blak Barrier",
       "ja": "ブラックバリア"
     },
-    "element": "Sword",
+    "element": "無",
     "damage": null,
-    "codes": ["Z"],
+    "codes": ["A"],
     "memory": "87 MB",
     "drops": [],
     "rarity": 5,
