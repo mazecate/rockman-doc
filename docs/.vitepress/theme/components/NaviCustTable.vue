@@ -79,7 +79,7 @@ const filteredParts = computed(() => {
 <template>
   <div class="navicust-container">
     <!-- 頂部提示訊息 -->
-    <div class="remind-box">
+    <div v-if="props.data.series !== 'exe4'" class="remind-box">
       💡 <strong>提示：</strong>在程式零件按住 ZL/ZR 鍵就可以開始輸入壓縮指令。
     </div>
 

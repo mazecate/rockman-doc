@@ -1,0 +1,1539 @@
+{
+  "series": "exe4",
+  "parts": [
+    {
+      "id": 1,
+      "name": {
+        "zh": "超級裝甲",
+        "en": "Super Armor",
+        "ja": "スーパーアーマー"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "即使受到攻擊，也不會硬直！",
+        "en": "Prevents flinching when taking damage!",
+        "ja": "ダメージを受けてもひるまなくなる！"
+      },
+      "programImage": "/images/exe4/programs/super_armor.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 2,
+      "name": {
+        "zh": "改裝1",
+        "en": "Custom 1",
+        "ja": "カスタム 1"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "改裝視窗從一開始可選擇的晶片數量+1",
+        "en": "+1 starting chip selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+1"
+      },
+      "programImage": "/images/exe4/programs/custom1.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 3,
+      "name": {
+        "zh": "改裝2",
+        "en": "Custom 2",
+        "ja": "カスタム 2"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "改裝視窗從一開始可選擇的晶片數量+2",
+        "en": "+2 starting chips selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+2"
+      },
+      "programImage": "/images/exe4/programs/custom2.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 4,
+      "name": {
+        "zh": "MEGA資料1",
+        "en": "Mega Folder 1",
+        "ja": "メガフォルダ 1"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能放入資料夾中的MEGA晶片的數量+1",
+        "en": "+1 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+1"
+      },
+      "programImage": "/images/exe4/programs/mega_folder1.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 5,
+      "name": {
+        "zh": "MEGA資料2",
+        "en": "Mega Folder 2",
+        "ja": "メガフォルダ 2"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能放入資料夾中的MEGA晶片的數量+2",
+        "en": "+2 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+2"
+      },
+      "programImage": "/images/exe4/programs/mega_folder2.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 6,
+      "name": {
+        "zh": "GIGA資料1",
+        "en": "Giga Folder 1",
+        "ja": "ギガフォルダ 1"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能放入資料夾中的GIGA晶片的數量+1",
+        "en": "+1 Giga chip capacity in folder",
+        "ja": "フォルダに入れられるギガチップ枚数+1"
+      },
+      "programImage": "/images/exe4/programs/giga_folder1.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 7,
+      "name": {
+        "zh": "初始防護罩",
+        "en": "First Barrier",
+        "ja": "ファーストバリア"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "戰鬥開始即會裝備上防護罩！",
+        "en": "Starts battle equipped with a Barrier!",
+        "ja": "バトル開始時にバリアを装備する！"
+      },
+      "programImage": "/images/exe4/programs/first_barrier.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "盾",
+        "en": "Shield",
+        "ja": "シールド"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "B+<-可使用，能擋掉大部分攻擊的盾牌！",
+        "en": "B + D-pad to use, blocks most attacks with a Shield!",
+        "ja": "B+十字キーで使用、大部分の攻撃を防ぐシールド！"
+      },
+      "programImage": "/images/exe4/programs/shield.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 9,
+      "name": {
+        "zh": "反射",
+        "en": "Reflect",
+        "ja": "リフレクト"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "B+<-可使用，能反彈攻擊的反射！",
+        "en": "B + D-pad to use, reflects attacks with Reflect!",
+        "ja": "B+十字キーで使用、攻撃を跳ね返すリフレクト！"
+      },
+      "programImage": "/images/exe4/programs/reflect.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 10,
+      "name": {
+        "zh": "替身魔術",
+        "en": "Kawarimi Magic",
+        "ja": "カワリミマジック"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "B+<-能夠於受到攻擊時虛晃一招並投擲手裏劍！",
+        "en": "Use B + D-pad to feint when attacked and throw a shuriken!",
+        "ja": "B+十字キーで攻撃を受けたときにフェイントし、手裏剣を投げる！"
+      },
+      "programImage": "/images/exe4/programs/kawarimi_magic.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 11,
+      "name": {
+        "zh": "漂浮鞋",
+        "en": "Float Shoes",
+        "ja": "フロートシューズ"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能夠稍微漂浮於地面，因此不會受到地面的影響。",
+        "en": "Float slightly above the ground, so panels won't affect you.",
+        "ja": "地面から少し浮くので、パネルの影響を受けなくなる。"
+      },
+      "programImage": "/images/exe4/programs/float_shoes.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 12,
+      "name": {
+        "zh": "飛行鞋",
+        "en": "Air Shoes",
+        "ja": "エアシューズ"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能夠移動至沒有地面的格子！",
+        "en": "Can move onto panels with no ground!",
+        "ja": "地面のないパネルにも移動できる！"
+      },
+      "programImage": "/images/exe4/programs/air_shoes.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 13,
+      "name": {
+        "zh": "緊身衣",
+        "en": "Under Shirt",
+        "ja": "アンダーシャツ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "受到致命傷害時，也會以HP1的狀態活下來！",
+        "en": "Survive a fatal hit with 1 HP!",
+        "ja": "致命的なダメージを受けても、HP1で生き残る！"
+      },
+      "programImage": "/images/exe4/programs/under_shirt.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 14,
+      "name": {
+        "zh": "忍術衝刺",
+        "en": "Shinobi Dash",
+        "ja": "シノビダッシュ"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "不會遇到比自己還弱的敵人！",
+        "en": "Won't encounter enemies weaker than you!",
+        "ja": "自分より弱い敵とエンカウントしなくなる！"
+      },
+      "programImage": "/images/exe4/programs/shinobi_dash.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 15,
+      "name": {
+        "zh": "油性體質",
+        "en": "Oil Body",
+        "ja": "オイルボディ"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "塗上火屬性病毒最喜歡的油，變得更容易被盯上！",
+        "en": "Coated in oil Fire viruses love, so they target you more easily!",
+        "ja": "火属性のウイルスが好む油を塗り、狙われやすくなる！"
+      },
+      "programImage": "/images/exe4/programs/oil_body.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 16,
+      "name": {
+        "zh": "我是魚",
+        "en": "I'm Fish",
+        "ja": "アイムフィッシュ"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "徹底偽裝成一隻魚，變得更容易被水屬性的病毒發現。",
+        "en": "Disguise yourself completely as a fish, making Aqua viruses find you more easily.",
+        "ja": "魚に徹底的に化け、水属性のウイルスに見つかりやすくなる。"
+      },
+      "programImage": "/images/exe4/programs/im_fish.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 17,
+      "name": {
+        "zh": "電池模式",
+        "en": "Battery Mode",
+        "ja": "バッテリーモード"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "切換為電池模式，電屬性的病毒變得更容易主動接近。",
+        "en": "Switch to Battery Mode, making Elec viruses approach you more easily.",
+        "ja": "バッテリーモードに切り替わり、電気属性のウイルスが近づきやすくなる。"
+      },
+      "programImage": "/images/exe4/programs/battery_mode.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 18,
+      "name": {
+        "zh": "叢林地帶",
+        "en": "Jungle Land",
+        "ja": "ジャングルランド"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "放出森林的氣息，變得更容易吸引木屬性的病毒。",
+        "en": "Release a forest scent, making Wood viruses easier to attract.",
+        "ja": "森の香りを放ち、木属性のウイルスを引き寄せやすくなる。"
+      },
+      "programImage": "/images/exe4/programs/jungle_land.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 19,
+      "name": {
+        "zh": "收藏家之眼",
+        "en": "Collector's Eye",
+        "ja": "コレクターズアイ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "提升眼力，變得更容易從敵人的殘骸中搜尋到晶片。",
+        "en": "Sharpen your eyes, making it easier to find chips in enemy remains.",
+        "ja": "目を鍛え、敵の残骸からチップを見つけやすくなる。"
+      },
+      "programImage": "/images/exe4/programs/collectors_eye.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 20,
+      "name": {
+        "zh": "幽默感",
+        "en": "Humor Sense",
+        "ja": "ユーモアセンス"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "把它安裝到太認真的領航員裡，按下L搭話看看吧。",
+        "en": "Install it in a too-serious Navi, then press L to chat with them.",
+        "ja": "真面目すぎるナビに取り付け、Lで話しかけてみよう。"
+      },
+      "programImage": "/images/exe4/programs/humor_sense.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 21,
+      "name": {
+        "zh": "子彈套組",
+        "en": "Buster Pack",
+        "ja": "バスターパック"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "讓子彈的攻擊、連射、集氣各+3！",
+        "en": "Buster Attack, Rapid, and Charge each +3!",
+        "ja": "バスターの攻撃、連射、チャージが各+3！"
+      },
+      "programImage": "/images/exe4/programs/buster_pack.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 22,
+      "name": {
+        "zh": "身體套組",
+        "en": "Body Pack",
+        "ja": "ボディパック"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "超級裝甲、緊身衣、漂浮鞋、飛行鞋的4件組！",
+        "en": "Set of 4: Super Armor, Under Shirt, Float Shoes, and Air Shoes!",
+        "ja": "スーパーアーマー、アンダーシャツ、フロートシューズ、エアシューズの4点セット！"
+      },
+      "programImage": "/images/exe4/programs/body_pack.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 23,
+      "name": {
+        "zh": "彩斗修正檔",
+        "en": "Saito Batch",
+        "ja": "サイトウバッチ"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能讓潛能發揮至100%的危險程式。",
+        "en": "A dangerous program that unleashes your potential to 100%.",
+        "ja": "潜在能力を100%まで発揮させる危険なプログラム。"
+      },
+      "programImage": "/images/exe4/programs/saito_batch.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 24,
+      "name": {
+        "zh": "BUG停止器",
+        "en": "Bug Stopper",
+        "ja": "バグストッパー"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "能抑止BUG發生的特殊程式。",
+        "en": "A special program that prevents bugs from occurring.",
+        "ja": "バグの発生を抑える特殊プログラム。"
+      },
+      "programImage": "/images/exe4/programs/bug_stopper.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 25,
+      "name": {
+        "zh": "靈魂吸塵器",
+        "en": "Soul Cleaner",
+        "ja": "ソウルクリーナー"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "將自身的罪惡洗滌乾淨的修煉程式。",
+        "en": "A training program that washes away your sins.",
+        "ja": "自身の罪を洗い流す修行プログラム。"
+      },
+      "programImage": "/images/exe4/programs/soul_cleaner.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 26,
+      "name": {
+        "zh": "萊西支援",
+        "en": "Rush Support",
+        "ja": "ラッシュサポート"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "對戰專用！能嗅到消失敵人的氣味並撲向他。",
+        "en": "For NetBattle only! Can sniff out a vanished enemy and pounce on them.",
+        "ja": "対戦専用！消えた敵の匂いを嗅ぎ分け、飛びかかる。"
+      },
+      "programImage": "/images/exe4/programs/rush_support.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 27,
+      "name": {
+        "zh": "比特支援",
+        "en": "Beat Support",
+        "ja": "ビートサポート"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "對戰專用！能奪走MEGA以上的晶片。",
+        "en": "For NetBattle only! Can steal Mega and above chips.",
+        "ja": "対戦専用！MEGA以上のチップを奪う。"
+      },
+      "programImage": "/images/exe4/programs/beat_support.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 28,
+      "name": {
+        "zh": "探戈支援",
+        "en": "Tango Support",
+        "ja": "タンゴサポート"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "對戰專用！陷入瀕死狀態時，會為你進行治療！",
+        "en": "For NetBattle only! Heals you when you enter near-death status!",
+        "ja": "対戦専用！瀕死状態になると治療してくれる！"
+      },
+      "programImage": "/images/exe4/programs/tango_support.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 29,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "Rock Buster's attack power +1!",
+        "ja": "ロックバスターの攻撃力+1！"
+      },
+      "programImage": "/images/exe4/programs/attack_plus1_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 30,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "Rock Buster's attack power +1!",
+        "ja": "ロックバスターの攻撃力+1！"
+      },
+      "programImage": "/images/exe4/programs/attack_plus1_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 31,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "Rock Buster's attack power +1!",
+        "ja": "ロックバスターの攻撃力+1！"
+      },
+      "programImage": "/images/exe4/programs/attack_plus1_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 32,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "Rock Buster's attack power +1!",
+        "ja": "ロックバスターの攻撃力+1！"
+      },
+      "programImage": "/images/exe4/programs/attack_plus1_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 33,
+      "name": {
+        "zh": "連射+1",
+        "en": "Rapid +1",
+        "ja": "ラピッド+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "Rock Buster's rapid power +1!",
+        "ja": "ロックバスターの連射力+1！"
+      },
+      "programImage": "/images/exe4/programs/rapid_plus1_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 34,
+      "name": {
+        "zh": "連射+1",
+        "en": "Rapid +1",
+        "ja": "ラピッド+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "Rock Buster's rapid power +1!",
+        "ja": "ロックバスターの連射力+1！"
+      },
+      "programImage": "/images/exe4/programs/rapid_plus1_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 35,
+      "name": {
+        "zh": "連射+1",
+        "en": "Rapid +1",
+        "ja": "ラピッド+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "Rock Buster's rapid power +1!",
+        "ja": "ロックバスターの連射力+1！"
+      },
+      "programImage": "/images/exe4/programs/rapid_plus1_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 36,
+      "name": {
+        "zh": "連射+1",
+        "en": "Rapid +1",
+        "ja": "ラピッド+1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "Rock Buster's rapid power +1!",
+        "ja": "ロックバスターの連射力+1！"
+      },
+      "programImage": "/images/exe4/programs/rapid_plus1_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 37,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge +1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "Rock Buster's charge power +1!",
+        "ja": "ロックバスターのチャージ力+1！"
+      },
+      "programImage": "/images/exe4/programs/charge_plus1_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 38,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge +1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "Rock Buster's charge power +1!",
+        "ja": "ロックバスターのチャージ力+1！"
+      },
+      "programImage": "/images/exe4/programs/charge_plus1_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 39,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge +1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "Rock Buster's charge power +1!",
+        "ja": "ロックバスターのチャージ力+1！"
+      },
+      "programImage": "/images/exe4/programs/charge_plus1_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 40,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge +1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "Rock Buster's charge power +1!",
+        "ja": "ロックバスターのチャージ力+1！"
+      },
+      "programImage": "/images/exe4/programs/charge_plus1_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 41,
+      "name": {
+        "zh": "攻擊MAX",
+        "en": "Attack MAX",
+        "ja": "アタックMAX"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升至MAX！",
+        "en": "Rock Buster's attack power to MAX!",
+        "ja": "ロックバスターの攻撃力をMAXに！"
+      },
+      "programImage": "/images/exe4/programs/attack_max_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 42,
+      "name": {
+        "zh": "連射MAX",
+        "en": "Rapid MAX",
+        "ja": "ラピッドMAX"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升至MAX！",
+        "en": "Rock Buster's rapid power to MAX!",
+        "ja": "ロックバスターの連射力をMAXに！"
+      },
+      "programImage": "/images/exe4/programs/rapid_max_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 43,
+      "name": {
+        "zh": "集氣MAX",
+        "en": "Charge MAX",
+        "ja": "チャージMAX"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升至MAX！",
+        "en": "Rock Buster's charge power to MAX!",
+        "ja": "ロックバスターのチャージ力をMAXに！"
+      },
+      "programImage": "/images/exe4/programs/charge_max_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 44,
+      "name": {
+        "zh": "HP+50",
+        "en": "HP+50",
+        "ja": "HP+50"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "Increases Max HP by 50!",
+        "ja": "最大HPが50アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_50_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 45,
+      "name": {
+        "zh": "HP+50",
+        "en": "HP+50",
+        "ja": "HP+50"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "Increases Max HP by 50!",
+        "ja": "最大HPが50アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_50_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 46,
+      "name": {
+        "zh": "HP+50",
+        "en": "HP+50",
+        "ja": "HP+50"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "Increases Max HP by 50!",
+        "ja": "最大HPが50アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_50_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 47,
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_100_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 48,
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_100_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 49,
+      "name": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "Increases Max HP by 200!",
+        "ja": "最大HPが200アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_200_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 50,
+      "name": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "Increases Max HP by 200!",
+        "ja": "最大HPが200アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_200_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 51,
+      "name": {
+        "zh": "HP+200",
+        "en": "HP+200",
+        "ja": "HP+200"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "Increases Max HP by 200!",
+        "ja": "最大HPが200アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_200_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 52,
+      "name": {
+        "zh": "HP+300",
+        "en": "HP+300",
+        "ja": "HP+300"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "Increases Max HP by 300!",
+        "ja": "最大HPが300アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_300_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 53,
+      "name": {
+        "zh": "HP+300",
+        "en": "HP+300",
+        "ja": "HP+300"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "Increases Max HP by 300!",
+        "ja": "最大HPが300アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_300_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 54,
+      "name": {
+        "zh": "HP+300",
+        "en": "HP+300",
+        "ja": "HP+300"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "Increases Max HP by 300!",
+        "ja": "最大HPが300アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_300_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 55,
+      "name": {
+        "zh": "HP+400",
+        "en": "HP+400",
+        "ja": "HP+400"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "Increases Max HP by 400!",
+        "ja": "最大HPが400アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_400_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 56,
+      "name": {
+        "zh": "HP+400",
+        "en": "HP+400",
+        "ja": "HP+400"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "Increases Max HP by 400!",
+        "ja": "最大HPが400アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_400_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 57,
+      "name": {
+        "zh": "HP+400",
+        "en": "HP+400",
+        "ja": "HP+400"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "Increases Max HP by 400!",
+        "ja": "最大HPが400アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_400_yellow.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 58,
+      "name": {
+        "zh": "HP+500",
+        "en": "HP+500",
+        "ja": "HP+500"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加500！",
+        "en": "Increases Max HP by 500!",
+        "ja": "最大HPが500アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_500_white.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 59,
+      "name": {
+        "zh": "HP+500",
+        "en": "HP+500",
+        "ja": "HP+500"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "HP最大值增加500！",
+        "en": "Increases Max HP by 500!",
+        "ja": "最大HPが500アップ！"
+      },
+      "programImage": "/images/exe4/programs/hp_plus_500_pink.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    }
+  ]
+}
