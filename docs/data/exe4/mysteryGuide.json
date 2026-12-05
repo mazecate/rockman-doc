@@ -174,7 +174,7 @@
       },
       "items": [
         {
-          "area": { "zh": "吸血鬼之館", "en": "Vampire Manor", "ja": "きゅうけつきのやかた" },
+          "area": { "zh": "吸血鬼之館 (與紙版公仔對話)", "en": "Vampire Manor", "ja": "きゅうけつきのやかた" },
           "run1": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } },
           "run2": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } },
           "run3": { "name": { "zh": "太陽槍 1 G", "en": "Gun del Sol 1 G", "ja": "ガンデルソル 1 G" } }
