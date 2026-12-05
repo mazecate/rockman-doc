@@ -142,7 +142,7 @@
       "obtain": "數字人事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -160,7 +160,7 @@
       "obtain": "數字人事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -430,7 +430,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -448,7 +448,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -466,7 +466,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -484,7 +484,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -502,7 +502,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -520,7 +520,7 @@
       "obtain": "布魯斯事件",
       "image": null,
       "versions": [
-        "exe4"
+        "exe4-blue-moon"
       ]
     },
     {
@@ -1062,6 +1062,511 @@
       "versions": [
         "exe4"
       ]
-    }
+    },
+
+    {
+      "id": "exe4-item-060",
+      "name": {
+        "zh": "筆記",
+        "en": "Memo",
+        "ja": "メモ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-061",
+      "name": {
+        "zh": "提示資料",
+        "en": "HintData",
+        "ja": "ヒントデータ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-062",
+      "name": {
+        "zh": "資料1",
+        "en": "Data 1",
+        "ja": "データ１"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-063",
+      "name": {
+        "zh": "資料2",
+        "en": "Data 2",
+        "ja": "データ２"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-064",
+      "name": {
+        "zh": "資料3",
+        "en": "Data 3",
+        "ja": "データ３"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-065",
+      "name": {
+        "zh": "資料4",
+        "en": "Data 4",
+        "ja": "データ４"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-066",
+      "name": {
+        "zh": "資料5",
+        "en": "Data 5",
+        "ja": "データ５"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "氣力人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-067",
+      "name": {
+        "zh": "廚師鑰匙",
+        "en": "ChefKey",
+        "ja": "シェフのカギ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "山川味太廚師事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-068",
+      "name": {
+        "zh": "房間鑰匙",
+        "en": "RoomKey",
+        "ja": "ルームキー"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "蘿露事件取得",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-069",
+      "name": {
+        "zh": "詛咒人偶",
+        "en": "HexDoll",
+        "ja": "のろいのニンギョウ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "閃電人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-070",
+      "name": {
+        "zh": "勇氣證明",
+        "en": "BravPrf",
+        "ja": "ゆうきのあかし"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "閃電人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-071",
+      "name": {
+        "zh": "力量的證明",
+        "en": "PowrPrf",
+        "ja": "ちからのあかし"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "閃電人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-072",
+      "name": {
+        "zh": "勇慧的證明",
+        "en": "WisdPrf",
+        "ja": "ちえのあかし"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "閃電人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-073",
+      "name": {
+        "zh": "善良的證明",
+        "en": "KindPrf",
+        "ja": "やさしさのあかし"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "閃電人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-074",
+      "name": {
+        "zh": "鏟子",
+        "en": "Shovel",
+        "ja": "シャベル"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "寒冷人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-075",
+      "name": {
+        "zh": "火焰ID",
+        "en": "FlameID",
+        "ja": "フレイムＩＤ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "火焰人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-076",
+      "name": {
+        "zh": "電動陀螺",
+        "en": "ElecTop",
+        "ja": "でんどうコマ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-077",
+      "name": {
+        "zh": "會員點卡",
+        "en": "PntCard",
+        "ja": "ポイントカード"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-078",
+      "name": {
+        "zh": "秘傳資料1",
+        "en": "ScrtDat1",
+        "ja": "ひでんデータ１"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-079",
+      "name": {
+        "zh": "秘傳資料2",
+        "en": "ScrtDat2",
+        "ja": "ひでんデータ２"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-080",
+      "name": {
+        "zh": "秘傳資料3",
+        "en": "ScrtDat3",
+        "ja": "ひでんデータ３"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-081",
+      "name": {
+        "zh": "秘傳資料4",
+        "en": "ScrtDat4",
+        "ja": "ひでんデータ４"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "陀螺人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-082",
+      "name": {
+        "zh": "解除影像1",
+        "en": "CnclImg1",
+        "ja": "かいじょえいぞう１"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "影像人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-083",
+      "name": {
+        "zh": "解除影像2",
+        "en": "CnclImg2",
+        "ja": "かいじょえいぞう２"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "影像人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-084",
+      "name": {
+        "zh": "解除影像3",
+        "en": "CnclImg3",
+        "ja": "かいじょえいぞう３"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "影像人事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-085",
+      "name": {
+        "zh": "草原的笛子",
+        "en": "FildFlut",
+        "ja": "そうげんのふえ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "風人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    },
+    {
+      "id": "exe4-item-086",
+      "name": {
+        "zh": "復活之露",
+        "en": "RcvryDew",
+        "ja": "ふっかつのつゆ"
+      },
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      },
+      "obtain": "非洲小孩事件",
+      "image": null,
+      "versions": [
+        "exe4"
+      ]
+    },
+    {
+      "id": "exe4-item-087",
+      "name": {
+        "zh": "複製鑰匙",
+        "en": "DupeKey",
+        "ja": "アイカギ"
+      },
+      "description": {
+        "zh": "似乎是用來開啟惡人基地入口的門的鑰匙",
+        "en": "A key that seems to open the entrance door to the Bad Guys' Base",
+        "ja": "悪者基地 入り口の 扉を 開けるための 鍵のようだ"
+      },
+      "obtain": "偵察人事件",
+      "image": null,
+      "versions": [
+        "exe4-red-sun"
+      ]
+    }  
   ]
 }
