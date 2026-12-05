@@ -14,16 +14,16 @@
         "ja": "赤"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 亞美羅帕區域 (星雲通行碼)",
+        "en": "First Run - Netopia Area (Nebula Code)",
+        "ja": "1周目 - アメロッパエリア (ネビュラコード)"
       },
       "effect": {
         "zh": "即使受到攻擊，也不會硬直！",
         "en": "Prevents flinching when taking damage!",
         "ja": "ダメージを受けてもひるまなくなる！"
       },
-      "programImage": "/images/exe4/programs/super_armor.png",
+      "programImage": "/images/exe4/programs/super_armor_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -40,16 +40,16 @@
         "ja": "青"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 裏網路4",
+        "en": "First run - Undernet 4",
+        "ja": "1周目 - ウラインターネット 4"
       },
       "effect": {
         "zh": "改裝視窗從一開始可選擇的晶片數量+1",
         "en": "+1 starting chip selectable in Custom Screen",
         "ja": "カスタム画面で最初に選べるチップ枚数+1"
       },
-      "programImage": "/images/exe4/programs/custom1.png",
+      "programImage": "/images/exe4/programs/custom1_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -57,8 +57,8 @@
       "id": 3,
       "name": {
         "zh": "改裝2",
-        "en": "Custom 2",
-        "ja": "カスタム 2"
+        "en": "Custom2",
+        "ja": "カスタム2"
       },
       "color": {
         "zh": "黃",
@@ -66,16 +66,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「75420107」",
+        "en": "Number Trader「75420107」",
+        "ja": "ロットナンバー「75420107」"
       },
       "effect": {
         "zh": "改裝視窗從一開始可選擇的晶片數量+2",
         "en": "+2 starting chips selectable in Custom Screen",
         "ja": "カスタム画面で最初に選べるチップ枚数+2"
       },
-      "programImage": "/images/exe4/programs/custom2.png",
+      "programImage": "/images/exe4/programs/custom2_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -92,16 +92,16 @@
         "ja": "緑"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 樂園區域3",
+        "en": "First run - Park Area 3",
+        "ja": "1周目 - パークエリア 3"
       },
       "effect": {
         "zh": "能放入資料夾中的MEGA晶片的數量+1",
         "en": "+1 Mega chip capacity in folder",
         "ja": "フォルダに入れられるメガチップ枚数+1"
       },
-      "programImage": "/images/exe4/programs/mega_folder1.png",
+      "programImage": "/images/exe4/programs/mega_folder1_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -118,16 +118,16 @@
         "ja": "緑"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「02109544」",
+        "en": "Number Trader「02109544」",
+        "ja": "ロットナンバー「02109544」"
       },
       "effect": {
         "zh": "能放入資料夾中的MEGA晶片的數量+2",
         "en": "+2 Mega chip capacity in folder",
         "ja": "フォルダに入れられるメガチップ枚数+2"
       },
-      "programImage": "/images/exe4/programs/mega_folder2.png",
+      "programImage": "/images/exe4/programs/mega_folder2_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -153,7 +153,7 @@
         "en": "+1 Giga chip capacity in folder",
         "ja": "フォルダに入れられるギガチップ枚数+1"
       },
-      "programImage": "/images/exe4/programs/giga_folder1.png",
+      "programImage": "/images/exe4/programs/giga_folder1_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -179,7 +179,7 @@
         "en": "Starts battle equipped with a Barrier!",
         "ja": "バトル開始時にバリアを装備する！"
       },
-      "programImage": "/images/exe4/programs/first_barrier.png",
+      "programImage": "/images/exe4/programs/first_barrier_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -205,7 +205,7 @@
         "en": "B + D-pad to use, blocks most attacks with a Shield!",
         "ja": "B+十字キーで使用、大部分の攻撃を防ぐシールド！"
       },
-      "programImage": "/images/exe4/programs/shield.png",
+      "programImage": "/images/exe4/programs/shield_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -231,7 +231,7 @@
         "en": "B + D-pad to use, reflects attacks with Reflect!",
         "ja": "B+十字キーで使用、攻撃を跳ね返すリフレクト！"
       },
-      "programImage": "/images/exe4/programs/reflect.png",
+      "programImage": "/images/exe4/programs/reflect_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -239,7 +239,7 @@
       "id": 10,
       "name": {
         "zh": "替身魔術",
-        "en": "Kawarimi Magic",
+        "en": "Anti Damage",
         "ja": "カワリミマジック"
       },
       "color": {
@@ -257,7 +257,7 @@
         "en": "Use B + D-pad to feint when attacked and throw a shuriken!",
         "ja": "B+十字キーで攻撃を受けたときにフェイントし、手裏剣を投げる！"
       },
-      "programImage": "/images/exe4/programs/kawarimi_magic.png",
+      "programImage": "/images/exe4/programs/anti_damage_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -283,7 +283,7 @@
         "en": "Float slightly above the ground, so panels won't affect you.",
         "ja": "地面から少し浮くので、パネルの影響を受けなくなる。"
       },
-      "programImage": "/images/exe4/programs/float_shoes.png",
+      "programImage": "/images/exe4/programs/float_shoes_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -309,7 +309,7 @@
         "en": "Can move onto panels with no ground!",
         "ja": "地面のないパネルにも移動できる！"
       },
-      "programImage": "/images/exe4/programs/air_shoes.png",
+      "programImage": "/images/exe4/programs/air_shoes_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -326,16 +326,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "取得領航員個人化裝置同時獲得",
+        "en": "Obtained at the same time as the Navi Customizer",
+        "ja": "ナビカスと同時に入手"
       },
       "effect": {
         "zh": "受到致命傷害時，也會以HP1的狀態活下來！",
         "en": "Survive a fatal hit with 1 HP!",
         "ja": "致命的なダメージを受けても、HP1で生き残る！"
       },
-      "programImage": "/images/exe4/programs/under_shirt.png",
+      "programImage": "/images/exe4/programs/undershirt_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -361,7 +361,7 @@
         "en": "Won't encounter enemies weaker than you!",
         "ja": "自分より弱い敵とエンカウントしなくなる！"
       },
-      "programImage": "/images/exe4/programs/shinobi_dash.png",
+      "programImage": "/images/exe4/programs/shinobi_dash_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -387,7 +387,7 @@
         "en": "Coated in oil Fire viruses love, so they target you more easily!",
         "ja": "火属性のウイルスが好む油を塗り、狙われやすくなる！"
       },
-      "programImage": "/images/exe4/programs/oil_body.png",
+      "programImage": "/images/exe4/programs/oil_body_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -404,16 +404,16 @@
         "ja": "青"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 自來水的電腦",
+        "en": "First run - CyberTop Comp",
+        "ja": "1周目 - すいどうの電脳"
       },
       "effect": {
         "zh": "徹底偽裝成一隻魚，變得更容易被水屬性的病毒發現。",
         "en": "Disguise yourself completely as a fish, making Aqua viruses find you more easily.",
         "ja": "魚に徹底的に化け、水属性のウイルスに見つかりやすくなる。"
       },
-      "programImage": "/images/exe4/programs/im_fish.png",
+      "programImage": "/images/exe4/programs/im_fish_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -430,16 +430,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 天線的電腦4",
+        "en": "First run - Antenna Comp 4",
+        "ja": "1周目 - アンテナの電脳4"
       },
       "effect": {
         "zh": "切換為電池模式，電屬性的病毒變得更容易主動接近。",
         "en": "Switch to Battery Mode, making Elec viruses approach you more easily.",
         "ja": "バッテリーモードに切り替わり、電気属性のウイルスが近づきやすくなる。"
       },
-      "programImage": "/images/exe4/programs/battery_mode.png",
+      "programImage": "/images/exe4/programs/battery_mode_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -456,16 +456,16 @@
         "ja": "緑"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 亞弗利克區域",
+        "en": "First run - NetFrica Area",
+        "ja": "1周目 - アッフリクエリア"
       },
       "effect": {
         "zh": "放出森林的氣息，變得更容易吸引木屬性的病毒。",
         "en": "Release a forest scent, making Wood viruses easier to attract.",
         "ja": "森の香りを放ち、木属性のウイルスを引き寄せやすくなる。"
       },
-      "programImage": "/images/exe4/programs/jungle_land.png",
+      "programImage": "/images/exe4/programs/jungle_land_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -491,7 +491,7 @@
         "en": "Sharpen your eyes, making it easier to find chips in enemy remains.",
         "ja": "目を鍛え、敵の残骸からチップを見つけやすくなる。"
       },
-      "programImage": "/images/exe4/programs/collectors_eye.png",
+      "programImage": "/images/exe4/programs/collectors_eye_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -508,16 +508,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 都市區域3下層",
+        "en": "First run - Town Area 3",
+        "ja": "1周目 - タウンエリア3"
       },
       "effect": {
         "zh": "把它安裝到太認真的領航員裡，按下L搭話看看吧。",
         "en": "Install it in a too-serious Navi, then press L to chat with them.",
         "ja": "真面目すぎるナビに取り付け、Lで話しかけてみよう。"
       },
-      "programImage": "/images/exe4/programs/humor_sense.png",
+      "programImage": "/images/exe4/programs/humor_sense_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -534,16 +534,16 @@
         "ja": "赤"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「05178924」",
+        "en": "Number Trader「05178924」",
+        "ja": "ロットナンバー「05178924」"
       },
       "effect": {
         "zh": "讓子彈的攻擊、連射、集氣各+3！",
         "en": "Buster Attack, Rapid, and Charge each +3!",
         "ja": "バスターの攻撃、連射、チャージが各+3！"
       },
-      "programImage": "/images/exe4/programs/buster_pack.png",
+      "programImage": "/images/exe4/programs/buster_pack_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -560,16 +560,16 @@
         "ja": "青"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「43494372」",
+        "en": "Number Trader「43494372」",
+        "ja": "ロットナンバー「43494372」"
       },
       "effect": {
         "zh": "超級裝甲、緊身衣、漂浮鞋、飛行鞋的4件組！",
         "en": "Set of 4: Super Armor, Under Shirt, Float Shoes, and Air Shoes!",
         "ja": "スーパーアーマー、アンダーシャツ、フロートシューズ、エアシューズの4点セット！"
       },
-      "programImage": "/images/exe4/programs/body_pack.png",
+      "programImage": "/images/exe4/programs/body_pack_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -577,7 +577,7 @@
       "id": 23,
       "name": {
         "zh": "彩斗修正檔",
-        "en": "Saito Batch",
+        "en": "Hub Batch",
         "ja": "サイトウバッチ"
       },
       "color": {
@@ -595,7 +595,7 @@
         "en": "A dangerous program that unleashes your potential to 100%.",
         "ja": "潜在能力を100%まで発揮させる危険なプログラム。"
       },
-      "programImage": "/images/exe4/programs/saito_batch.png",
+      "programImage": "/images/exe4/programs/hub_batch_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -612,16 +612,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 秋原區域1 (星雲通行碼)",
+        "en": "First run - ACDC Area 1 (Nebula Code)",
+        "ja": "1周目 - 秋原エリア 1 (ネビュラコード)"
       },
       "effect": {
         "zh": "能抑止BUG發生的特殊程式。",
         "en": "A special program that prevents bugs from occurring.",
         "ja": "バグの発生を抑える特殊プログラム。"
       },
-      "programImage": "/images/exe4/programs/bug_stopper.png",
+      "programImage": "/images/exe4/programs/bug_stopper_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -647,7 +647,7 @@
         "en": "A training program that washes away your sins.",
         "ja": "自身の罪を洗い流す修行プログラム。"
       },
-      "programImage": "/images/exe4/programs/soul_cleaner.png",
+      "programImage": "/images/exe4/programs/soul_cleaner_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -664,16 +664,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「73298100」",
+        "en": "Number Trader「73298100」",
+        "ja": "ロットナンバー「73298100」"
       },
       "effect": {
         "zh": "對戰專用！能嗅到消失敵人的氣味並撲向他。",
         "en": "For NetBattle only! Can sniff out a vanished enemy and pounce on them.",
         "ja": "対戦専用！消えた敵の匂いを嗅ぎ分け、飛びかかる。"
       },
-      "programImage": "/images/exe4/programs/rush_support.png",
+      "programImage": "/images/exe4/programs/rush_support_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -690,16 +690,16 @@
         "ja": "青"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「25435428」",
+        "en": "Number Trader「25435428」",
+        "ja": "ロットナンバー「25435428」"
       },
       "effect": {
         "zh": "對戰專用！能奪走MEGA以上的晶片。",
         "en": "For NetBattle only! Can steal Mega and above chips.",
         "ja": "対戦専用！MEGA以上のチップを奪う。"
       },
-      "programImage": "/images/exe4/programs/beat_support.png",
+      "programImage": "/images/exe4/programs/beat_support_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -716,16 +716,16 @@
         "ja": "緑"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「10170506」",
+        "en": "Number Trader「10170506」",
+        "ja": "ロットナンバー「10170506」"
       },
       "effect": {
         "zh": "對戰專用！陷入瀕死狀態時，會為你進行治療！",
         "en": "For NetBattle only! Heals you when you enter near-death status!",
         "ja": "対戦専用！瀕死状態になると治療してくれる！"
       },
-      "programImage": "/images/exe4/programs/tango_support.png",
+      "programImage": "/images/exe4/programs/tango_support_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -742,16 +742,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 小行星的電腦4",
+        "en": "First run- Meteor Comp 4",
+        "ja": "1周目 - しょうわくせいの電脳4"
       },
       "effect": {
         "zh": "洛克砲的攻擊力提升1！",
         "en": "Rock Buster's attack power +1!",
         "ja": "ロックバスターの攻撃力+1！"
       },
-      "programImage": "/images/exe4/programs/attack_plus1_white.png",
+      "programImage": "/images/exe4/programs/attack_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -768,16 +768,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 玩偶機械人的電腦3",
+        "en": "Second run - Toy Robo Comp 3",
+        "ja": "2周目 - ぬいぐるみロボの電脳3"
       },
       "effect": {
         "zh": "洛克砲的攻擊力提升1！",
         "en": "Rock Buster's attack power +1!",
         "ja": "ロックバスターの攻撃力+1！"
       },
-      "programImage": "/images/exe4/programs/attack_plus1_white.png",
+      "programImage": "/images/exe4/programs/attack_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -794,16 +794,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "取得領航員個人化裝置同時獲得",
+        "en": "Obtained at the same time as the Navi Customizer",
+        "ja": "ナビカスと同時に入手"
       },
       "effect": {
         "zh": "洛克砲的攻擊力提升1！",
         "en": "Rock Buster's attack power +1!",
         "ja": "ロックバスターの攻撃力+1！"
       },
-      "programImage": "/images/exe4/programs/attack_plus1_pink.png",
+      "programImage": "/images/exe4/programs/attack_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -820,16 +820,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 裏網路6",
+        "en": "First run- Undernet 6",
+        "ja": "1周目 - ウラインターネット6"
       },
       "effect": {
         "zh": "洛克砲的攻擊力提升1！",
         "en": "Rock Buster's attack power +1!",
         "ja": "ロックバスターの攻撃力+1！"
       },
-      "programImage": "/images/exe4/programs/attack_plus1_yellow.png",
+      "programImage": "/images/exe4/programs/attack_plus1_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -855,7 +855,7 @@
         "en": "Rock Buster's rapid power +1!",
         "ja": "ロックバスターの連射力+1！"
       },
-      "programImage": "/images/exe4/programs/rapid_plus1_white.png",
+      "programImage": "/images/exe4/programs/rapid_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -872,16 +872,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "取得領航員個人化裝置同時獲得",
+        "en": "Obtained at the same time as the Navi Customizer",
+        "ja": "ナビカスと同時に入手"
       },
       "effect": {
         "zh": "洛克砲的連射力提升1！",
         "en": "Rock Buster's rapid power +1!",
         "ja": "ロックバスターの連射力+1！"
       },
-      "programImage": "/images/exe4/programs/rapid_plus1_white.png",
+      "programImage": "/images/exe4/programs/rapid_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -898,16 +898,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 計算機的電腦",
+        "en": "First run - Sharo Space Center Comp",
+        "ja": "1周目 - コンピュータの電脳"
       },
       "effect": {
         "zh": "洛克砲的連射力提升1！",
         "en": "Rock Buster's rapid power +1!",
         "ja": "ロックバスターの連射力+1！"
       },
-      "programImage": "/images/exe4/programs/rapid_plus1_pink.png",
+      "programImage": "/images/exe4/programs/rapid_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -924,16 +924,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 夏羅區域",
+        "en": "Second run - Sharo Area",
+        "ja": "2周目 - シャーロエリア"
       },
       "effect": {
         "zh": "洛克砲的連射力提升1！",
         "en": "Rock Buster's rapid power +1!",
         "ja": "ロックバスターの連射力+1！"
       },
-      "programImage": "/images/exe4/programs/rapid_plus1_yellow.png",
+      "programImage": "/images/exe4/programs/rapid_plus1_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -950,16 +950,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 樂園區域3",
+        "en": "Second run - Park Area 3",
+        "ja": "2周目 - パークエリア3"
       },
       "effect": {
         "zh": "洛克砲的集氣力提升1！",
         "en": "Rock Buster's charge power +1!",
         "ja": "ロックバスターのチャージ力+1！"
       },
-      "programImage": "/images/exe4/programs/charge_plus1_white.png",
+      "programImage": "/images/exe4/programs/charge_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -985,7 +985,7 @@
         "en": "Rock Buster's charge power +1!",
         "ja": "ロックバスターのチャージ力+1！"
       },
-      "programImage": "/images/exe4/programs/charge_plus1_pink.png",
+      "programImage": "/images/exe4/programs/charge_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1002,16 +1002,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 電波塔的電腦1",
+        "en": "Third run - Elec Tower Comp 1",
+        "ja": "3周目 - でんぱとうの電脳1"
       },
       "effect": {
         "zh": "洛克砲的集氣力提升1！",
         "en": "Rock Buster's charge power +1!",
         "ja": "ロックバスターのチャージ力+1！"
       },
-      "programImage": "/images/exe4/programs/charge_plus1_pink.png",
+      "programImage": "/images/exe4/programs/charge_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1028,16 +1028,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 玩偶機械人的電腦3",
+        "en": "First run - Toy Robo Comp 3",
+        "ja": "1周目 - ぬいぐるみロボの電脳3"
       },
       "effect": {
         "zh": "洛克砲的集氣力提升1！",
         "en": "Rock Buster's charge power +1!",
         "ja": "ロックバスターのチャージ力+1！"
       },
-      "programImage": "/images/exe4/programs/charge_plus1_yellow.png",
+      "programImage": "/images/exe4/programs/charge_plus1_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1063,7 +1063,7 @@
         "en": "Rock Buster's attack power to MAX!",
         "ja": "ロックバスターの攻撃力をMAXに！"
       },
-      "programImage": "/images/exe4/programs/attack_max_white.png",
+      "programImage": "/images/exe4/programs/attack_max_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1080,16 +1080,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 裏網路2",
+        "en": "First run - Undernet 2",
+        "ja": "1周目 - ウラインターネット 2"
       },
       "effect": {
         "zh": "洛克砲的連射力提升至MAX！",
         "en": "Rock Buster's rapid power to MAX!",
         "ja": "ロックバスターの連射力をMAXに！"
       },
-      "programImage": "/images/exe4/programs/rapid_max_white.png",
+      "programImage": "/images/exe4/programs/rapid_max_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1115,7 +1115,7 @@
         "en": "Rock Buster's charge power to MAX!",
         "ja": "ロックバスターのチャージ力をMAXに！"
       },
-      "programImage": "/images/exe4/programs/charge_max_pink.png",
+      "programImage": "/images/exe4/programs/charge_max_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1132,16 +1132,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 狗屋的電腦",
+        "en": "Second run - Dog House Comp",
+        "ja": "2周目 - イヌ小屋の電脳"
       },
       "effect": {
         "zh": "HP最大值增加50！",
         "en": "Increases Max HP by 50!",
         "ja": "最大HPが50アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_50_white.png",
+      "programImage": "/images/exe4/programs/hp_plus_50_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1158,16 +1158,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 玩偶機械人的電腦1",
+        "en": "First run- Toy Robo Comp 1",
+        "ja": "1周目 - ぬいぐるみロボの電脳1"
       },
       "effect": {
         "zh": "HP最大值增加50！",
         "en": "Increases Max HP by 50!",
         "ja": "最大HPが50アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_50_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_50_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1184,16 +1184,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 秋原區域1",
+        "en": "Third run - ACDC Area1",
+        "ja": "3周目 - 秋原エリア1"
       },
       "effect": {
         "zh": "HP最大值增加50！",
         "en": "Increases Max HP by 50!",
         "ja": "最大HPが50アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_50_yellow.png",
+      "programImage": "/images/exe4/programs/hp_plus_50_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1210,16 +1210,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 小行星的電腦3",
+        "en": "First run - Meteor Comp 3",
+        "ja": "1周目 - しょうわくせいの電脳3"
       },
       "effect": {
         "zh": "HP最大值增加100！",
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_100_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_100_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1245,7 +1245,7 @@
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_100_yellow.png",
+      "programImage": "/images/exe4/programs/hp_plus_100_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1262,16 +1262,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "1周目 - 夏羅區域 (星雲通行碼)",
+        "en": "First run - Sharo Area (Nebula Code)",
+        "ja": "1周目 - シャーロエリア (ネビュラコード)"
       },
       "effect": {
         "zh": "HP最大值增加200！",
         "en": "Increases Max HP by 200!",
         "ja": "最大HPが200アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_200_white.png",
+      "programImage": "/images/exe4/programs/hp_plus_200_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1288,16 +1288,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 小行星的電腦4",
+        "en": "Second run - Meteor Comp 4",
+        "ja": "2周目 - しょうわくせいの電脳4"
       },
       "effect": {
         "zh": "HP最大值增加200！",
         "en": "Increases Max HP by 200!",
         "ja": "最大HPが200アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_200_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_200_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1314,16 +1314,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 樂園區域2",
+        "en": "Third run - Park Area 2",
+        "ja": "3周目 - パークエリア2"
       },
       "effect": {
         "zh": "HP最大值增加200！",
         "en": "Increases Max HP by 200!",
         "ja": "最大HPが200アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_200_yellow.png",
+      "programImage": "/images/exe4/programs/hp_plus_200_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1340,16 +1340,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 裏網路2",
+        "en": "Third run - Undernet 2",
+        "ja": "3周目 - ウラインターネット2"
       },
       "effect": {
         "zh": "HP最大值增加300！",
         "en": "Increases Max HP by 300!",
         "ja": "最大HPが300アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_300_white.png",
+      "programImage": "/images/exe4/programs/hp_plus_300_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1375,7 +1375,7 @@
         "en": "Increases Max HP by 300!",
         "ja": "最大HPが300アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_300_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_300_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1392,16 +1392,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 玩偶機械人的電腦3",
+        "en": "Third run - Toy Robo Comp 3",
+        "ja": "3周目 - ぬいぐるみロボの電脳3"
       },
       "effect": {
         "zh": "HP最大值增加300！",
         "en": "Increases Max HP by 300!",
         "ja": "最大HPが300アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_300_yellow.png",
+      "programImage": "/images/exe4/programs/hp_plus_300_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1418,16 +1418,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "3周目 - 裏網路1",
+        "en": "Third run - Undernet 1",
+        "ja": "3周目 - ウラインターネット1"
       },
       "effect": {
         "zh": "HP最大值增加400！",
         "en": "Increases Max HP by 400!",
         "ja": "最大HPが400アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_400_white.png",
+      "programImage": "/images/exe4/programs/hp_plus_400_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1453,7 +1453,7 @@
         "en": "Increases Max HP by 400!",
         "ja": "最大HPが400アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_400_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_400_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1470,16 +1470,16 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "2周目 - 都市區域３下層",
+        "en": "Second run - Town Area 3",
+        "ja": "2周目 - タウンエリア3"
       },
       "effect": {
         "zh": "HP最大值增加400！",
         "en": "Increases Max HP by 400!",
         "ja": "最大HPが400アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_400_yellow.png",
+      "programImage": "/images/exe4/programs/hp_plus_400_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1496,16 +1496,16 @@
         "ja": "白"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「05178924」",
+        "en": "Number Trader「05178924」",
+        "ja": "ロットナンバー「05178924」"
       },
       "effect": {
         "zh": "HP最大值增加500！",
         "en": "Increases Max HP by 500!",
         "ja": "最大HPが500アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_500_white.png",
+      "programImage": "/images/exe4/programs/hp_plus_500_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1522,16 +1522,16 @@
         "ja": "ピンク"
       },
       "method": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "數字交易機「97618739」",
+        "en": "Number Trader「97618739」",
+        "ja": "ロットナンバー「97618739」"
       },
       "effect": {
         "zh": "HP最大值增加500！",
         "en": "Increases Max HP by 500!",
         "ja": "最大HPが500アップ！"
       },
-      "programImage": "/images/exe4/programs/hp_plus_500_pink.png",
+      "programImage": "/images/exe4/programs/hp_plus_500_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     }
