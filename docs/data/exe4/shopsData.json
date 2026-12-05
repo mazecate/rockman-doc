@@ -55,7 +55,7 @@
     "type": "網絡商人",
     "items": [
       { "name": "HP+100", "nameEn": "", "nameJp": "", "price": 3400, "quantity": 1 },
-      { "name": "集氣 MAX", "nameEn": "", "nameJp": "", "price": 4800, "quantity": 1 },
+      { "name": "集氣MAX", "nameEn": "", "nameJp": "", "price": 4800, "quantity": 1 },
       { "name": "盾", "nameEn": "", "nameJp": "", "price": 5500, "quantity": 1 },
       { "name": "初始防護罩", "nameEn": "", "nameJp": "", "price": 6800, "quantity": 1 },
       { "name": "MEGA資料1", "nameEn": "", "nameJp": "", "price": 8000, "quantity": 1 },
@@ -120,7 +120,7 @@
     "items": [
       { "name": "HP+300", "nameEn": "", "nameJp": "", "price": 9600, "quantity": 1 },
       { "name": "油性體質", "nameEn": "", "nameJp": "", "price": 6200, "quantity": 1 },
-      { "name": "Mega資料1", "nameEn": "", "nameJp": "", "price": 8000, "quantity": 1 },
+      { "name": "MEGA資料1", "nameEn": "", "nameJp": "", "price": 8000, "quantity": 1 },
       { "name": "改裝1", "nameEn": "", "nameJp": "", "price": 9600, "quantity": 1 },
       { "name": "飄浮鞋", "nameEn": "", "nameJp": "", "price": 8400, "quantity": 1 },
       { "name": "反射", "nameEn": "", "nameJp": "", "price": 13000, "quantity": 1 }
