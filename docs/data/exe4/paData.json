@@ -250,7 +250,10 @@
     "nameZh": "黑暗救世主NEO",
     "nameEn": "",
     "damage": 250,
-    "combination": ["M18 黑暗線 *", "M07 BUG鏈 ＊", "G03 佛魯迪另 X"],
+    "combination": [
+      ["M18 黑暗線 *", "M07 BUG鏈 ＊", "G03 佛魯迪另 X"],
+      ["M18 黑暗線 *", "M07 BUG鏈 ＊", "G03 佛魯迪 X"]
+    ],
     "description": "墜入黑暗 強者們的合體技 !"
   }
 ]
