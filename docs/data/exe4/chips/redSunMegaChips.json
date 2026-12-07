@@ -349,7 +349,7 @@
     "element": "回復",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "60 MB",
     "description": { "zh": "攻擊1個敵人後以回復愛心回復HP", "en": "", "ja": "" },
     "codes": ["R"]
   },
@@ -379,7 +379,7 @@
     "element": "地形破壞",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "68 MB",
     "description": { "zh": "氣力鎚！對敵方區域進行碎裂及瓦礫攻擊！", "en": "", "ja": "" },
     "codes": ["G"]
   },
@@ -409,7 +409,7 @@
     "element": "風",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "64 MB",
     "description": { "zh": "從前方1格處釋放會圍繞正方形旋轉的龍捲風！", "en": "", "ja": "" },
     "codes": ["W"]
   },
@@ -439,7 +439,7 @@
     "element": "隱身",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "70 MB",
     "description": { "zh": "按住A停住準星，並使用狙擊槍進行5連射！", "en": "", "ja": "" },
     "codes": ["S"]
   },
@@ -469,7 +469,7 @@
     "element": "火",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "72 MB",
     "description": { "zh": "向前方的橫向1列放出貫穿火焰！火焰臂攻擊！", "en": "", "ja": "" },
     "codes": ["F"]
   },
@@ -499,7 +499,7 @@
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "memory": "xx MB",
+    "memory": "68 MB",
     "description": { "zh": "向前方3格處的縱向1列降下落雷！完全摧毀地面！", "en": "", "ja": "" },
     "codes": ["T"]
   },
