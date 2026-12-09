@@ -2,18 +2,18 @@
   {
     "no": "1",
     "name": {
-      "zh": "",
-      "en": "",
-      "ja": ""
+      "zh": "勝者之力",
+      "en": "PrixPowr",
+      "ja": "グランプリパワー"
     },
-    "element": "",
-    "damage": 0,
-    "codes": ["XXXXXX"],
-    "memory": "xx MB",
+    "element": "無",
+    "damage": 200,
+    "codes": ["G"],
+    "memory": "99 MB",
     "drops": [],
     "rarity": 5,
     "description": {
-      "zh": "",
+      "zh": "3位獲得冠軍的領航間的夢幻合作！",
       "en": "",
       "ja": ""
     }
@@ -21,18 +21,18 @@
   {
     "no": "2",
     "name": {
-      "zh": "",
-      "en": "",
-      "ja": ""
+      "zh": "迪歐",
+      "en": "Duo",
+      "ja": "デューオ"
     },
-    "element": "",
-    "damage": 0,
-    "codes": ["XXXXXX"],
-    "memory": "xx MB",
+    "element": "無",
+    "damage": 200,
+    "codes": ["D"],
+    "memory": "99 MB",
     "drops": [],
     "rarity": 5,
     "description": {
-      "zh": "",
+      "zh": "降下無數的正義鐵拳流星指節！",
       "en": "",
       "ja": ""
     }

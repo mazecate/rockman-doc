@@ -333,7 +333,7 @@
     "element": "劍",
     "damage": "100",
     "rarity": 4,
-    "memory": "28 MB",
+    "memory": "54 MB",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -351,7 +351,7 @@
     "element": "劍",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "79 MB",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -369,7 +369,7 @@
     "element": "劍",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "79 MB",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -405,7 +405,7 @@
     "element": "附加",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "66 MB",
     "description": {
       "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
       "en": "Bomb 3 ahead! Hits 9sq",
@@ -423,7 +423,7 @@
     "element": "附加",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "66 MB",
     "description": {
       "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
       "en": "Bomb 3 ahead! Hits 9sq",
@@ -441,7 +441,7 @@
     "element": "破壞",
     "damage": "160",
     "rarity": 4,
-    "memory": "",
+    "memory": "52 MB",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -459,7 +459,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "74 MB",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -477,7 +477,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "74 MB",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -513,7 +513,7 @@
     "element": "置物",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "80 MB",
     "description": {
       "zh": "讓場上的物體浮起飛向敵人攻擊！",
       "en": "Throw any objects on field",
@@ -531,7 +531,7 @@
     "element": "置物",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "80 MB",
     "description": {
       "zh": "讓場上的物體浮起飛向敵人攻擊！",
       "en": "Throw any objects on field",
@@ -621,7 +621,7 @@
     "element": "木",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "76 MB",
     "description": {
       "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
       "en": "WoodTowr pierce to enmy area",
@@ -639,7 +639,7 @@
     "element": "木",
     "damage": "???",
     "rarity": 5,
-    "memory": "",
+    "memory": "76 MB",
     "description": {
       "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
       "en": "WoodTowr pierce to enmy area",
