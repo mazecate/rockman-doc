@@ -82,6 +82,12 @@
           "run1": { "name": { "zh": "", "en": "", "ja": "" } },
           "run2": { "name": { "zh": "", "en": "", "ja": "" } },
           "run3": { "name": { "zh": "NEO變化 N & 聖殿 S", "en": "Neo Variable & Sanctuary", "ja": "ネオバリアブル & サンクチュアリ" } }
+        },
+        {
+          "area": { "zh": "黑土 2", "en": "Black earth 2", "ja": "ブラックアース2" },
+          "run1": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run2": { "name": { "zh": "", "en": "", "ja": "" } },
+          "run3": { "name": { "zh": "GIGA資料1", "en": "Giga Folder 1", "ja": "ギガフォルダ1" } }
         }
       ]
     },
