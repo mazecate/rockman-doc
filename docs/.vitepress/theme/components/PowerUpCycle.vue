@@ -178,7 +178,7 @@ const totalShopPrice = computed(() => {
                   </td>
                   <td class="col-loc">
                     <ImagePopUp :src="item.locationImage">
-                      <span class="loc-text">📍 {{ item.location }}</span>
+                      <span class="loc-text" :class="{ 'has-image': !!item.locationImage }">📍 {{ item.location }}</span>
                     </ImagePopUp>
                   </td>
                 </tr>
@@ -398,6 +398,19 @@ tr:last-child td {
 
 .loc-text {
   color: var(--vp-c-text-1);
+}
+
+.loc-text.has-image {
+  color: var(--vp-c-brand-1);
+  font-weight: 600;
+  border-bottom: 1px dashed var(--vp-c-brand-1);
+  padding-bottom: 1px;
+  transition: color 0.2s, border-color 0.2s;
+}
+
+.loc-text.has-image:hover {
+  color: var(--vp-c-brand-2);
+  border-bottom-color: var(--vp-c-brand-2);
 }
 
 .no-data-box {
