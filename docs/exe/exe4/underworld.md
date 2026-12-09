@@ -12,14 +12,14 @@ outline: [2]
 **路線**：**裏網絡4** -> **裏網絡5**
 ::: tip 條件
 1. 集齊 6 種靈魂共鳴
-<br><img src="/images/exe4/story/undernet_4_soul_door.webp" alt="6種靈魂" class="wt-img" />
+<br><img src="/images/exe4/story/undernet_4_soul_door.webp" alt="6種靈魂" class="w400-img" />
 :::
 
 ### 開啟佛魯迪之門
 **路線**：**裏網絡5**
 ::: tip 條件
 1. 收集全 150 種標準晶片
-<br><img src="/images/exe4/story/undernet_5_standard_chip_door.webp" alt="收集150種標準晶片" class="wt-img" />
+<br><img src="/images/exe4/story/undernet_5_standard_chip_door.webp" alt="收集150種標準晶片" class="w400-img" />
 :::
 
 ## 裏網絡6 - 黑土2

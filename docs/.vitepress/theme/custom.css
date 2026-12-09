@@ -21,6 +21,11 @@
     display: inline-block;
     margin-right: 10px;
 }
+.w300-img {
+    width: 300px;
+    display: inline-block;
+    margin-right: 10px;
+}
 
 .p-mtmb-0 { margin-top: 0 !important; margin-bottom: 5px !important; }
 .mb-5 { margin-bottom: 15px !important; }
