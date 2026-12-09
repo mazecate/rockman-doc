@@ -50,6 +50,7 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
     giga = false,
     dark = false,
     secret = false,
+    activity = false,
     versions
   } = config;
 
@@ -58,6 +59,9 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
   if (standard) subItems.push({ text: '標準晶片', link: `${folderPath}/chips/standard` });
   if (mega)     subItems.push({ text: 'MEGA 晶片', link: `${folderPath}/chips/mega` });
   if (giga)     subItems.push({ text: 'GIGA 晶片', link: `${folderPath}/chips/giga` });
+  if (dark)     subItems.push({ text: '黑暗晶片', link: `${folderPath}/chips/dark` });
+  if (secret)   subItems.push({ text: '秘密晶片', link: `${folderPath}/chips/secret` });
+  if (activity)   subItems.push({ text: '通訊晶片', link: `${folderPath}/chips/activity` });
 
   // 2. 不分版本（EXE 1、2），共用的 Mega / Giga
   // if (!versions || Object.keys(versions).length === 0) {}
@@ -71,6 +75,7 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
       // if (verConfig.standard) verItems.push({ text: '標準晶片', link: `${folderPath}/chips/${verKey}/standard` });
       if (verConfig.mega)     verItems.push({ text: 'MEGA 晶片', link: `${folderPath}/chips/${verKey}/mega` });
       if (verConfig.giga)     verItems.push({ text: 'GIGA 晶片', link: `${folderPath}/chips/${verKey}/giga` });
+      if (verConfig.secret)     verItems.push({ text: '秘密晶片', link: `${folderPath}/chips/${verKey}/secret` });
 
       if (verItems.length > 0) {
         subItems.push({
@@ -81,9 +86,6 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
       }
     }
   }
-
-  if (dark)     subItems.push({ text: '黑暗晶片', link: `${folderPath}/chips/dark` });
-  if (secret)   subItems.push({ text: '秘密晶片', link: `${folderPath}/chips/secret` });
 
   return subItems;
 }
@@ -261,11 +263,10 @@ export const sidebar: DefaultTheme.Sidebar = {
         roundguide: true,
         chips: {
           standard: true,
-          secret: true,
           dark: true,
           versions: {
-            redSun: { mega: true, giga: true },
-            blueMoon: { mega: true, giga: true }
+            redSun: { mega: true, giga: true, secret: true, },
+            blueMoon: { mega: true, giga: true, secret: true, }
           }
         }
       })

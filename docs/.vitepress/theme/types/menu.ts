@@ -16,10 +16,13 @@ export interface ChipsSubmenuConfig {
   mega?: boolean; // MEGA 晶片
   giga?: boolean; // GIGA 晶片
   dark?: boolean; // 暗黑晶片
-  secret?: boolean; // 隱藏/祕密晶片
+  secret?: boolean; // 隱藏/秘密晶片
+  activity?: boolean; // 活動/通訊晶片
   versions?: Record<string, {
     mega?: boolean;
     giga?: boolean;
+    secret?: boolean; // 隱藏/秘密晶片
+    activity?: boolean; // 活動/通訊晶片
   }>;
 }
 

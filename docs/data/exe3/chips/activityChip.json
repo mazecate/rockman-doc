@@ -1,0 +1,40 @@
+[
+  {
+    "no": "1",
+    "name": {
+      "zh": "",
+      "en": "Punk",
+      "ja": "パンク"
+    },
+    "element": "",
+    "damage": 0,
+    "codes": ["P"],
+    "memory": "92 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "2",
+    "name": {
+      "zh": "",
+      "en": "Forte GS",
+      "ja": "フォルテGS"
+    },
+    "element": "",
+    "damage": 700,
+    "codes": ["X"],
+    "memory": "99 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
+  }
+]

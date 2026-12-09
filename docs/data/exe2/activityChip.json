@@ -1,0 +1,77 @@
+[
+  {
+    "no": "261",
+    "name": { "zh": "閘門人SP", "en": "GateManSP", "ja": "ゲートマンSP" },
+    "element": "無",
+    "damage": "300",
+    "codes": ["G", "*"],
+    "memory": "50 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "對前方一名敵人使用異次元兵器閘門加農砲！",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "262",
+    "name": { "zh": "火戈斯巴魯", "en": "FireGspl", "ja": "ファイアゴスペル" },
+    "element": "火",
+    "damage": "600",
+    "codes": ["X", "*"],
+    "memory": "96 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "戈斯巴魯吐息！用火焰吐息燒盡敵人！",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "263",
+    "name": { "zh": "水戈斯巴魯", "en": "AquaGspl", "ja": "アクアゴスペル" },
+    "element": "水",
+    "damage": "600",
+    "codes": ["X", "*"],
+    "memory": "96 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "戈斯巴魯吐息！用水吐息凍結敵人！",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "264",
+    "name": { "zh": "電戈斯巴魯", "en": "ElecGspl", "ja": "エレキゴスペル" },
+    "element": "電",
+    "damage": "600",
+    "codes": ["X", "*"],
+    "memory": "96 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "戈斯巴魯吐息！用電氣吐息電擊敵人！",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "265",
+    "name": { "zh": "木戈斯巴魯", "en": "WoodGspl", "ja": "ウッドゴスペル" },
+    "element": "木",
+    "damage": "600",
+    "codes": ["X", "*"],
+    "memory": "96 MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "戈斯巴魯吐息！用木葉吐息切碎敵人！",
+      "en": "",
+      "ja": ""
+    }
+  }
+]

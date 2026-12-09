@@ -9,7 +9,7 @@
     "element": "無",
     "damage": "10",
     "rarity": 4,
-    "capacity": "75 MB",
+    "memory": "75 MB",
     "description": {
       "zh": "充滿威脅的12連發火神砲！",
       "en": "12-shot vulcan cannon",
@@ -27,7 +27,7 @@
     "element": "劍",
     "damage": "240",
     "rarity": 5,
-    "capacity": "74 MB",
+    "memory": "74 MB",
     "description": {
       "zh": "能自由變化的戰術劍進階版",
       "en": "A magical shifting sword",
@@ -45,7 +45,7 @@
     "element": "火",
     "damage": "40",
     "rarity": 5,
-    "capacity": "73 MB",
+    "memory": "73 MB",
     "description": {
       "zh": "在敵人區域降下無數流星！",
       "en": "Drop many meteor on enmy area",
@@ -63,7 +63,7 @@
     "element": "置物",
     "damage": "250",
     "rarity": 4,
-    "capacity": "68 MB",
+    "memory": "68 MB",
     "description": {
       "zh": "在正前方的格子放置不論敵我都會攻擊的石像",
       "en": "Places a stone statue",
@@ -81,7 +81,7 @@
     "element": "置物",
     "damage": "200",
     "rarity": 4,
-    "capacity": "64 MB",
+    "memory": "64 MB",
     "description": {
       "zh": "在正前方的格子放置不能破壞的地藏像",
       "en": "Statue retaliate when hit",
@@ -99,7 +99,7 @@
     "element": "無",
     "damage": "80",
     "rarity": 4,
-    "capacity": "35 MB",
+    "memory": "35 MB",
     "description": {
       "zh": "對持有晶片的敵人依晶片枚數給予傷害",
       "en": "More chip mean more damage",
@@ -117,7 +117,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 4,
-    "capacity": "59 MB",
+    "memory": "59 MB",
     "description": {
       "zh": "將目前發生在身上的BUG狀態傳染給對方！",
       "en": "Fires bugs into enmy area",
@@ -135,7 +135,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 4,
-    "capacity": "62 MB",
+    "memory": "62 MB",
     "description": {
       "zh": "修正並移除領航員的BUG狀態",
       "en": "Repairs & removes bugs",
@@ -153,7 +153,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 4,
-    "capacity": "45 MB",
+    "memory": "45 MB",
     "description": {
       "zh": "瞬間集滿改裝計量表！",
       "en": "CustGauge instantly refills",
@@ -171,7 +171,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 5,
-    "capacity": "70 MB",
+    "memory": "70 MB",
     "description": {
       "zh": "施展靈光將低於200的攻擊無效化",
       "en": "Repels all attck under 200",
@@ -189,7 +189,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 4,
-    "capacity": "62 MB",
+    "memory": "62 MB",
     "description": {
       "zh": "將自身區域的所有格子轉化為神聖地面！",
       "en": "Chng all own panel to holy",
@@ -207,7 +207,7 @@
     "element": "附加",
     "damage": "-",
     "rarity": 4,
-    "capacity": "66 MB",
+    "memory": "66 MB",
     "description": {
       "zh": "選在攻擊晶片之後攻擊力＋30",
       "en": "+30 for selected atk chip",
@@ -225,7 +225,7 @@
     "element": "附加",
     "damage": "-",
     "rarity": 4,
-    "capacity": "50 MB",
+    "memory": "50 MB",
     "description": {
       "zh": "犧牲自身區域將下一個晶片的攻擊力＋20",
       "en": "+20 for next chip attack",
@@ -243,7 +243,7 @@
     "element": "劍",
     "damage": "???",
     "rarity": 5,
-    "capacity": "81 MB",
+    "memory": "81 MB",
     "description": {
       "zh": "暗黑晶片！將減少的HP轉化為攻擊力",
       "en": "EvilChip! Power = HP lost",
@@ -261,7 +261,7 @@
     "element": "置物",
     "damage": "-",
     "rarity": 5,
-    "capacity": "86 MB",
+    "memory": "86 MB",
     "description": {
       "zh": "暗黑晶片！放置阿努比斯像產生毒氣",
       "en": "EvilChip! Anubis poisons",
@@ -279,7 +279,7 @@
     "element": "無",
     "damage": "220",
     "rarity": 4,
-    "capacity": "38 MB",
+    "memory": "38 MB",
     "description": {
       "zh": "暗黑晶片！在毒沼上威力提升！",
       "en": "EvilChip! Powerful over swamp",
@@ -297,7 +297,7 @@
     "element": "無",
     "damage": "20",
     "rarity": 4,
-    "capacity": "58 MB",
+    "memory": "58 MB",
     "description": {
       "zh": "暗黑晶片！從敵方區域的上方發動黑色羽翼攻擊！",
       "en": "EvilChip! Wings descend",
@@ -315,7 +315,7 @@
     "element": "無",
     "damage": "-",
     "rarity": 4,
-    "capacity": "59 MB",
+    "memory": "59 MB",
     "description": {
       "zh": "讓自身所處的那一列都轉換成黑暗洞！",
       "en": "Turns all rows into Holes",
@@ -333,7 +333,7 @@
     "element": "劍",
     "damage": "100",
     "rarity": 4,
-    "capacity": "28 MB",
+    "memory": "28 MB",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -351,7 +351,7 @@
     "element": "劍",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -369,7 +369,7 @@
     "element": "劍",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "到敵人面前逐一斬擊也有無法移動到面前的狀況",
       "en": "Rush up to enemy and slice",
@@ -387,7 +387,7 @@
     "element": "附加",
     "damage": "30",
     "rarity": 4,
-    "capacity": "33 MB",
+    "memory": "33 MB",
     "description": {
       "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
       "en": "Bomb 3 ahead! Hits 9sq",
@@ -405,7 +405,7 @@
     "element": "附加",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
       "en": "Bomb 3 ahead! Hits 9sq",
@@ -423,7 +423,7 @@
     "element": "附加",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "向前方3格丟出骰子依點數決定攻擊力在9格區域產生爆炸",
       "en": "Bomb 3 ahead! Hits 9sq",
@@ -441,7 +441,7 @@
     "element": "破壞",
     "damage": "160",
     "rarity": 4,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -459,7 +459,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -477,7 +477,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "對面前的1格揮出鋼鐵之拳！",
       "en": "Iron fist crushes 1sq ahead",
@@ -495,7 +495,7 @@
     "element": "置物",
     "damage": "100",
     "rarity": 4,
-    "capacity": "80 MB",
+    "memory": "80 MB",
     "description": {
       "zh": "讓場上的物體浮起飛向敵人攻擊！",
       "en": "Throw any objects on field",
@@ -513,7 +513,7 @@
     "element": "置物",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "讓場上的物體浮起飛向敵人攻擊！",
       "en": "Throw any objects on field",
@@ -531,7 +531,7 @@
     "element": "置物",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "讓場上的物體浮起飛向敵人攻擊！",
       "en": "Throw any objects on field",
@@ -549,7 +549,7 @@
     "element": "水",
     "damage": "70",
     "rarity": 4,
-    "capacity": "41 MB",
+    "memory": "41 MB",
     "description": {
       "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
       "en": "Water Gun sprays 2sq ahead",
@@ -567,7 +567,7 @@
     "element": "水",
     "damage": "???",
     "rarity": 5,
-    "capacity": "63 MB",
+    "memory": "63 MB",
     "description": {
       "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
       "en": "Water Gun sprays 2sq ahead",
@@ -585,7 +585,7 @@
     "element": "水",
     "damage": "???",
     "rarity": 5,
-    "capacity": "63 MB",
+    "memory": "63 MB",
     "description": {
       "zh": "設置水管對前方2格的敵人進行噴水攻擊！",
       "en": "Water Gun sprays 2sq ahead",
@@ -603,7 +603,7 @@
     "element": "木",
     "damage": "130",
     "rarity": 4,
-    "capacity": "50 MB",
+    "memory": "50 MB",
     "description": {
       "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
       "en": "WoodTowr pierce to enmy area",
@@ -621,7 +621,7 @@
     "element": "木",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
       "en": "WoodTowr pierce to enmy area",
@@ -639,7 +639,7 @@
     "element": "木",
     "damage": "???",
     "rarity": 5,
-    "capacity": "",
+    "memory": "",
     "description": {
       "zh": "在敵方區域施放隨機突出的木樁塔攻擊！",
       "en": "WoodTowr pierce to enmy area",
@@ -657,7 +657,7 @@
     "element": "破壞",
     "damage": "20",
     "rarity": 4,
-    "capacity": "54 MB",
+    "memory": "54 MB",
     "description": {
       "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
       "en": "Attck hit 3 panels ahead",
@@ -675,7 +675,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "capacity": "71 MB",
+    "memory": "71 MB",
     "description": {
       "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
       "en": "Attck hit 3 panels ahead",
@@ -693,7 +693,7 @@
     "element": "破壞",
     "damage": "???",
     "rarity": 5,
-    "capacity": "71 MB",
+    "memory": "71 MB",
     "description": {
       "zh": "在前方3格處以斜角四方向的陀螺進行旋轉攻擊",
       "en": "Attck hit 3 panels ahead",
@@ -711,7 +711,7 @@
     "element": "火",
     "damage": "60",
     "rarity": 4,
-    "capacity": "46 MB",
+    "memory": "46 MB",
     "description": {
       "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
       "en": "3-direct burnr fry 2 ahead!",
@@ -729,7 +729,7 @@
     "element": "火",
     "damage": "???",
     "rarity": 5,
-    "capacity": "69 MB",
+    "memory": "69 MB",
     "description": {
       "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
       "en": "3-direct burnr fry 2 ahead!",
@@ -747,7 +747,7 @@
     "element": "火",
     "damage": "???",
     "rarity": 5,
-    "capacity": "69 MB",
+    "memory": "69 MB",
     "description": {
       "zh": "瞄準前方2格處從三個方向以火槍進行集中攻擊",
       "en": "3-direct burnr fry 2 ahead!",
@@ -765,7 +765,7 @@
     "element": "水",
     "damage": "100",
     "rarity": 4,
-    "capacity": "53 MB",
+    "memory": "53 MB",
     "description": {
       "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
       "en": "Ices over all and slides!",
@@ -783,7 +783,7 @@
     "element": "水",
     "damage": "???",
     "rarity": 5,
-    "capacity": "72 MB",
+    "memory": "72 MB",
     "description": {
       "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
       "en": "Ices over all and slides!",
@@ -801,7 +801,7 @@
     "element": "水",
     "damage": "???",
     "rarity": 5,
-    "capacity": "72 MB",
+    "memory": "72 MB",
     "description": {
       "zh": "收集區域空氣製成冰往前推動滑出攻擊！",
       "en": "Ices over all and slides!",
@@ -819,7 +819,7 @@
     "element": "電",
     "damage": "70",
     "rarity": 4,
-    "capacity": "55 MB",
+    "memory": "55 MB",
     "description": {
       "zh": "向前方釋放火花波浪！將對手盲目",
       "en": "SparkWave blinds enemy!",
@@ -837,7 +837,7 @@
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "capacity": "77 MB",
+    "memory": "77 MB",
     "description": {
       "zh": "向前方釋放火花波浪！將對手盲目",
       "en": "SparkWave blinds enemy!",
@@ -855,7 +855,7 @@
     "element": "電",
     "damage": "???",
     "rarity": 5,
-    "capacity": "77 MB",
+    "memory": "77 MB",
     "description": {
       "zh": "向前方釋放火花波浪！將對手盲目",
       "en": "SparkWave blinds enemy!",
@@ -873,7 +873,7 @@
     "element": "無",
     "damage": "120",
     "rarity": 4,
-    "capacity": "73 MB",
+    "memory": "73 MB",
     "description": {
       "zh": "使出放射狀超音波攻擊破壞音波！",
       "en": "CrshNoise attck all direction",
@@ -891,7 +891,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "88 MB",
+    "memory": "88 MB",
     "description": {
       "zh": "使出放射狀超音波攻擊破壞音波！",
       "en": "CrshNoise attck all direction",
@@ -909,7 +909,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "88 MB",
+    "memory": "88 MB",
     "description": {
       "zh": "使出放射狀超音波攻擊破壞音波！",
       "en": "CrshNoise attck all direction",
@@ -927,7 +927,7 @@
     "element": "無",
     "damage": "100",
     "rarity": 4,
-    "capacity": "60 MB",
+    "memory": "60 MB",
     "description": {
       "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
       "en": "A laser pierces 1 thru!",
@@ -945,7 +945,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "80 MB",
+    "memory": "80 MB",
     "description": {
       "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
       "en": "A laser pierces 1 thru!",
@@ -963,7 +963,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "80 MB",
+    "memory": "80 MB",
     "description": {
       "zh": "發動雷射！可貫穿橫向1列並使敵方威力下降",
       "en": "A laser pierces 1 thru!",
@@ -981,7 +981,7 @@
     "element": "無",
     "damage": "70",
     "rarity": 4,
-    "capacity": "45 MB",
+    "memory": "45 MB",
     "description": {
       "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
       "en": "Attck hit an enemy in front",
@@ -999,7 +999,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "80 MB",
+    "memory": "80 MB",
     "description": {
       "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
       "en": "Attck hit an enemy in front",
@@ -1017,7 +1017,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "80 MB",
+    "memory": "80 MB",
     "description": {
       "zh": "向前方突擊從敵人的前後進行劍道3段攻擊",
       "en": "Attck hit an enemy in front",
@@ -1035,7 +1035,7 @@
     "element": "無",
     "damage": "25",
     "rarity": 4,
-    "capacity": "44 MB",
+    "memory": "44 MB",
     "description": {
       "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
       "en": "Attack tape slam 2.5 in",
@@ -1053,7 +1053,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "67 MB",
+    "memory": "67 MB",
     "description": {
       "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
       "en": "Attack tape slam 2.5 in",
@@ -1071,7 +1071,7 @@
     "element": "無",
     "damage": "???",
     "rarity": 5,
-    "capacity": "67 MB",
+    "memory": "67 MB",
     "description": {
       "zh": "在前方2格半處放置影像膠捲！施展膠捲攻擊",
       "en": "Attack tape slam 2.5 in",

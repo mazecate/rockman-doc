@@ -1,0 +1,16 @@
+[
+  {
+    "no": 176,
+    "name": { "zh": "佛魯迪", "en": "Bass", "ja": "フォルテ" },
+    "damage": 200,
+    "element": "無",
+    "rarity": "5",
+    "codes": ["F"],
+    "drops": [],
+    "description": {
+      "zh": "對前方所有區域的敵人進行爆破攻擊",
+      "en": "",
+      "ja": ""
+    }
+  }
+]

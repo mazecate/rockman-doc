@@ -1,0 +1,40 @@
+[
+  {
+    "no": "1",
+    "name": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    },
+    "element": "",
+    "damage": 0,
+    "codes": ["XXXXXX"],
+    "memory": "xx MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
+  },
+  {
+    "no": "2",
+    "name": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    },
+    "element": "",
+    "damage": 0,
+    "codes": ["XXXXXX"],
+    "memory": "xx MB",
+    "drops": [],
+    "rarity": 5,
+    "description": {
+      "zh": "",
+      "en": "",
+      "ja": ""
+    }
+  }
+]
