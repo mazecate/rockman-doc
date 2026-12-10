@@ -2,18 +2,18 @@
   {
     "no": "1",
     "name": {
-      "zh": "",
+      "zh": "龐克",
       "en": "Punk",
       "ja": "パンク"
     },
-    "element": "",
-    "damage": 0,
+    "element": "無",
+    "damage": 180,
     "codes": ["P"],
     "memory": "92 MB",
     "drops": [],
     "rarity": 5,
     "description": {
-      "zh": "",
+      "zh": "旋轉身體衝向敵人的瘋狂滾輪攻擊",
       "en": "",
       "ja": ""
     }
@@ -21,18 +21,18 @@
   {
     "no": "2",
     "name": {
-      "zh": "",
+      "zh": "佛魯迪GS",
       "en": "Forte GS",
       "ja": "フォルテGS"
     },
-    "element": "",
+    "element": "無",
     "damage": 700,
     "codes": ["X"],
     "memory": "99 MB",
     "drops": [],
     "rarity": 5,
     "description": {
-      "zh": "",
+      "zh": "吸收戈斯巴魯力量，佛魯迪的致命武器",
       "en": "",
       "ja": ""
     }
