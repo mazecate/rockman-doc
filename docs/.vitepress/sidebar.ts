@@ -130,7 +130,8 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     virusbreeding = false,
     ta = false,
     bugfrags = false,
-    roundguide = false
+    roundGuide = false,
+    freeTournament = false
   } = config;
 
   const items: SidebarItem[] = [];
@@ -199,7 +200,8 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
   if (virusbreeding) items.push({ text: '飼養病毒', link: `${folderPath}/virus-breeding` });
   if (ta) items.push({ text: 'TA挑戰', link: `${folderPath}/ta` });
   if (bugfrags) items.push({ text: 'BUG碎片', link: `${folderPath}/bugfrags` });
-  if (roundguide) items.push({ text: '多周目注意事項', link: `${folderPath}/roundguide` });
+  if (roundGuide) items.push({ text: '多周目注意事項', link: `${folderPath}/roundguide` });
+  if (freeTournament) items.push({ text: '日暮屋自由淘汰賽', link: `${folderPath}/free-tournament` });
 
   return items;
 }
@@ -260,7 +262,8 @@ export const sidebar: DefaultTheme.Sidebar = {
         },
         styleChange: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/1/3',
         chiptrade: false,
-        roundguide: true,
+        roundGuide: true,
+        freeTournament: true,
         chips: {
           standard: true,
           dark: true,
