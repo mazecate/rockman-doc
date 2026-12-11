@@ -11,10 +11,10 @@ const VERSION_NAME_MAP: Record<string, string> = {
   black: '⚫ 黑版',
   redSun: '☀️ 紅太陽',
   blueMoon: '🌙 藍月亮',
-  teamBlues: '🔵 Team of Blues 版',
-  teamColonel: '🟠 Team of Colonel 版',
-  gregar: '🔥 Gregar 版',
-  falzar: '⚡ Falzar 版',
+  teamBlues: '🔵 布魯士版',
+  teamColonel: '🟠 卡尼路版',
+  gregar: '🔥 庫雷卡版',
+  falzar: '⚡ 法爾沙版',
 };
 
 function getVersionDisplayName(key: string): string {
@@ -283,7 +283,14 @@ export const sidebar: DefaultTheme.Sidebar = {
           programs: true
         },
         styleChange: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/3',
-        chips: true
+        chips: {
+          standard: true,
+          dark: true,
+          versions: {
+            teamBlues: { mega: true, giga: true },
+            teamColonel: { mega: true, giga: true }
+          }
+        }
       })
     },
     {
@@ -294,7 +301,14 @@ export const sidebar: DefaultTheme.Sidebar = {
           intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/3/5',
           programs: true
         },        
-        chips: true
+        chips: {
+          standard: true,
+          dark: true,
+          versions: {
+            gregar: { mega: true, giga: true },
+            falzar: { mega: true, giga: true }
+          }
+        }
       })
     }
   ],
