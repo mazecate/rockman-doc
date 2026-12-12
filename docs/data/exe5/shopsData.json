@@ -1,1 +1,55 @@
-[]
+[
+  {
+    "shopName": "秋原區域2",
+    "shopNameEn": "ACDC Area 2",
+    "shopNameJp": "秋原エリア2",
+    "currency": "Zenny",
+    "type": "網絡商人",
+    "items": [
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 1000, "quantity": 1 },
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 3200, "quantity": 1 },
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 5000, "quantity": 1 },
+      { "name": "火神砲1 C", "nameEn": "", "nameJp": "", "price": 500, "quantity": 1 },
+      { "name": "散射槍 *", "nameEn": "", "nameJp": "", "price": 3200, "quantity": 1 },
+      { "name": "高超加農砲 E", "nameEn": "", "nameJp": "", "price": 5000, "quantity": 1 },
+      { "name": "長劍 C", "nameEn": "", "nameJp": "", "price": 6000, "quantity": 1 },
+      { "name": "改裝劍 E", "nameEn": "", "nameJp": "", "price": 6800, "quantity": 1 }
+    ]
+  },
+  {
+    "shopName": "秋原區域1 (副晶片)",
+    "shopNameEn": "ACDC Area 1 (Sub Chip)",
+    "shopNameJp": "秋原エリア1 (サブチップ)",
+    "currency": "Zenny",
+    "type": "副晶片",
+    "items": [
+      { "name": "迷你能源", "nameEn": "Mini Energy", "nameJp": "ミニエネルギー", "price": 100, "quantity": 1 },
+      { "name": "忍術衝刺", "nameEn": "Sneak Run", "nameJp": "シノビダッシュ", "price": 300, "quantity": 1 },
+      { "name": "開鎖", "nameEn": "Unlocker", "nameJp": "オープンロック", "price": 4000, "quantity": 1 }
+    ]
+  },
+  {
+    "shopName": "秋原町 (副晶片)",
+    "shopNameEn": "ACDC Town (Sub Chip)",
+    "shopNameJp": "秋原町 (サブチップ)",
+    "currency": "Zenny",
+    "type": "副晶片",
+    "items": [
+      { "name": "迷你能源", "nameEn": "Mini Energy", "nameJp": "ミニエネルギー", "price": 100, "quantity": 1 },
+      { "name": "解除陷阱", "nameEn": "Untrap", "nameJp": "アントラップ", "price": 500, "quantity": 1 },
+      { "name": "敵方搜索", "nameEn": "Lock Enemy", "nameJp": "エネミーサーチ", "price": 6000, "quantity": 1 }
+    ]
+  },
+  {
+    "shopName": "科學省前 (副晶片)",
+    "shopNameEn": "Science Laboratory (Sub Chip)",
+    "shopNameJp": "科学省前 (サブチップ)",
+    "currency": "Zenny",
+    "type": "副晶片",
+    "items": [
+      { "name": "全滿能源", "nameEn": "Full Energy", "nameJp": "フルエネルギー", "price": 1000, "quantity": 1 },
+      { "name": "開鎖", "nameEn": "Unlocker", "nameJp": "オープンロック", "price": 4000, "quantity": 1 },
+      { "name": "敵方搜索", "nameEn": "Lock Enemy", "nameJp": "エネミーサーチ", "price": 6000, "quantity": 1 }
+    ]
+  }
+]

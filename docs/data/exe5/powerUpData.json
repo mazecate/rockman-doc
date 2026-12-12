@@ -1,0 +1,11 @@
+[	
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "秋原區域2", "price": "1000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "秋原區域2", "price": "3200Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "秋原區域2", "price": "5000Z", "locationImage": "" },
+
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "locationImage": "/images/exe5/powerup/hp_01.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "題材的電腦", "locationImage": "/images/exe5/powerup/hp_02.webp" },
+	
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" }
+]
