@@ -1,14 +1,14 @@
 ---
-title: EXE5 卡尼爾隊GIGA晶片圖鑑
+title: EXE5 卡尼爾小隊GIGA晶片圖鑑
 aside: false
 ---
 
-# EXE5 卡尼爾隊GIGA晶片圖鑑
+# EXE5 卡尼爾小隊GIGA晶片圖鑑
 
 <script setup>
-  // import chipsData from '@/data/exe4/chips/redSunGigaChips.json'
+  import chipsData from '@/data/exe5/chips/teamColonelGigaChips.json'
 </script>
 
 <ClientOnly>
-  <!-- <ChipTable :chips="chipsData" /> -->
+  <ChipTable :chips="chipsData.data" />
 </ClientOnly>

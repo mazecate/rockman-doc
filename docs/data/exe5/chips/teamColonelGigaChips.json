@@ -1,0 +1,131 @@
+{
+  "series": "exe5-colonel",
+  "data": [
+    {
+      "no": "1",
+      "name": {
+        "zh": "十字分割",
+        "en": "Cross Divide",
+        "ja": "クロスディバイド"
+      },
+      "element": "無",
+      "damage": "220",
+      "codes": [
+        "C"
+      ],
+      "memory": "90 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "對前方敵人施展十字斬擊！",
+        "en": "Cross-slice!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "流星指節",
+        "en": "Meteor Knuckle",
+        "ja": "メテオナックル"
+      },
+      "element": "破壞",
+      "damage": "100",
+      "codes": [
+        "M"
+      ],
+      "memory": "90 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "從宇宙落下無數的正義之拳攻擊！",
+        "en": "Meteors bombard from sky",
+        "ja": ""
+      }
+    },
+    {
+      "no": "3",
+      "name": {
+        "zh": "佛魯迪另",
+        "en": "Bass Anomaly",
+        "ja": "フォルテアナザー"
+      },
+      "element": "無",
+      "damage": "160",
+      "codes": [
+        "F"
+      ],
+      "memory": "95 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "發出4發只轉彎一次的圓環！",
+        "en": "A ring the hits 4 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "4",
+      "name": {
+        "zh": "奧米加火箭",
+        "en": "Omega Rocket",
+        "ja": "オメガロケット"
+      },
+      "element": "無",
+      "damage": "270",
+      "codes": [
+        "R"
+      ],
+      "memory": "89 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "向正中間一列發射直線前進的巨大火箭！",
+        "en": "A rocket moves straight",
+        "ja": ""
+      }
+    },
+    {
+      "no": "5",
+      "name": {
+        "zh": "BUG集氣",
+        "en": "Bug Charge",
+        "ja": "バグチャージ"
+      },
+      "element": "無",
+      "damage": "200",
+      "codes": [
+        "B"
+      ],
+      "memory": "77 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "將發生於自己身上的BUG，全數發射進行攻擊！",
+        "en": "All your bugs will attack!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "6",
+      "name": {
+        "zh": "鳳凰",
+        "en": "Phoenix",
+        "ja": "フェニックス"
+      },
+      "element": "火",
+      "damage": "150",
+      "codes": [
+        "P"
+      ],
+      "memory": "95 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "在區域正中央傾瀉出火焰！而且能回復HP",
+        "en": "Fire Attack! Recover HP, too!",
+        "ja": ""
+      }
+    }
+  ]
+}
