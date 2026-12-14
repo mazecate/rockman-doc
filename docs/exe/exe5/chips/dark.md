@@ -10,5 +10,5 @@ aside: false
 </script>
 
 <ClientOnly>
-  <ChipTable :chips="chipsData" />
+  <ChipTable :chips="chipsData.data" />
 </ClientOnly>
