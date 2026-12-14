@@ -1,0 +1,233 @@
+{
+  "series": "exe5-dark",
+  "data": [
+    {
+      "no": "1",
+      "name": {
+        "zh": "黑暗劍",
+        "en": "Dark Sword",
+        "ja": "ダークソード"
+      },
+      "element": "劍",
+      "damage": 400,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "用巨大的劍斬擊前方的所有對手吧！",
+        "en": "Use large sword and slice",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "黑暗龍捲風",
+        "en": "Dark Tornado",
+        "ja": "ダークトルネード"
+      },
+      "element": "風",
+      "damage": 50,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "受傷越重，範圍越廣的憎恨風暴",
+        "en": "Tornado expands when hit",
+        "ja": ""
+      }
+    },
+    {
+      "no": "3",
+      "name": {
+        "zh": "黑暗環繞",
+        "en": "Dark Circle",
+        "ja": "ダークサークル"
+      },
+      "element": "游標",
+      "damage": 300,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "停止在周圍轉動的游標並進行攻擊吧",
+        "en": "Stop cursr and attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "4",
+      "name": {
+        "zh": "黑暗流星",
+        "en": "Dark Meteor",
+        "ja": "ダークメテオ"
+      },
+      "element": "火",
+      "damage": 100,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "流星雨會瞄準敵方落下吧",
+        "en": "Meteor shower on enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "5",
+      "name": {
+        "zh": "黑暗雷電",
+        "en": "Dark Thunder",
+        "ja": "ダークサンダー"
+      },
+      "element": "電",
+      "damage": 200,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "使用具有麻痺效果的雷電球，緩緩地追擊對手吧",
+        "en": "Corner enemy by thunder",
+        "ja": ""
+      }
+    },
+    {
+      "no": "6",
+      "name": {
+        "zh": "黑暗回復",
+        "en": "Dark Recovery",
+        "ja": "ダークリカバリー"
+      },
+      "element": "回復",
+      "damage": null,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "有著驚人的回復效果・・・",
+        "en": "Become almost invisible",
+        "ja": ""
+      }
+    },
+    {
+      "no": "7",
+      "name": {
+        "zh": "黑暗聲響",
+        "en": "Dark Sonic",
+        "ja": "ダークサウンド"
+      },
+      "element": "置物",
+      "damage": null,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "聽到這個聲音的人，行動將會被封印",
+        "en": "Paralyze the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "8",
+      "name": {
+        "zh": "黑暗隱身",
+        "en": "Dark Invisible",
+        "ja": "ダークインビジ"
+      },
+      "element": "隱身",
+      "damage": null,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "解放心中的黑暗並委身其中吧！",
+        "en": "Release your darkness",
+        "ja": ""
+      }
+    },
+    {
+      "no": "9",
+      "name": {
+        "zh": "黑暗增幅",
+        "en": "Dark Plus",
+        "ja": "ダークプラス"
+      },
+      "element": "附加",
+      "damage": null,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "讓下一枚晶片的攻擊力+50吧！",
+        "en": "Next chip attack +50",
+        "ja": ""
+      }
+    },
+    {
+      "no": "10",
+      "name": {
+        "zh": "黑暗槍",
+        "en": "Dark Lance",
+        "ja": "ダークランス"
+      },
+      "element": "木",
+      "damage": 400,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "從背後襲擊鬆懈下來的敵人吧",
+        "en": "Attack enemy from behind",
+        "ja": ""
+      }
+    },
+    {
+      "no": "11",
+      "name": {
+        "zh": "黑暗鑽頭",
+        "en": "Dark Drill",
+        "ja": "ダークドリル"
+      },
+      "element": "破壞",
+      "damage": 100,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "滿足自身的破壞衝動，化身為闇之鑽頭！",
+        "en": "Lethal drill of darkness",
+        "ja": ""
+      }
+    },
+    {
+      "no": "12",
+      "name": {
+        "zh": "黑暗廣域射擊",
+        "en": "Dark Wide",
+        "ja": "ダークワイド"
+      },
+      "element": "水",
+      "damage": 300,
+      "codes": [],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "縱向3格的廣域射擊會貫穿對手前進",
+        "en": "Wide shot pierces the enemy",
+        "ja": ""
+      }
+    }
+  ]
+}

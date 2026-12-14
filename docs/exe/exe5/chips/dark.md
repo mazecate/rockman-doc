@@ -6,9 +6,9 @@ aside: false
 # EXE 5 黑暗晶片圖鑑
 
 <script setup>
-  // import chipsData from '@/data/exe5/chips/darkChips.json'
+  import chipsData from '@/data/exe5/chips/darkChips.json'
 </script>
 
 <ClientOnly>
-  <!-- <ChipTable :chips="chipsData" /> -->
+  <ChipTable :chips="chipsData" />
 </ClientOnly>
