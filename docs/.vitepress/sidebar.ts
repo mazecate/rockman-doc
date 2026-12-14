@@ -287,8 +287,8 @@ export const sidebar: DefaultTheme.Sidebar = {
           standard: true,
           dark: true,
           versions: {
-            teamBlues: { mega: true, giga: true },
-            teamColonel: { mega: true, giga: true }
+            teamBlues: { mega: true, giga: true, secret: true, },
+            teamColonel: { mega: true, giga: true, secret: true, }
           }
         }
       })
