@@ -17,6 +17,23 @@
     ]
   },
   {
+    "shopName": "歐蘭島區域1",
+    "shopNameEn": "Oran Island Area 1",
+    "shopNameJp": "オラン島エリア1",
+    "currency": "Zenny",
+    "type": "網絡商人",
+    "items": [
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 2500, "quantity": 1 },
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 6000, "quantity": 1 },
+      { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 10000, "quantity": 1 },
+      { "name": "空氣輪1 E", "nameEn": "", "nameJp": "", "price": 3400, "quantity": 1 },
+      { "name": "回復80 *", "nameEn": "", "nameJp": "", "price": 7800, "quantity": 1 },
+      { "name": "旋轉槍 C", "nameEn": "", "nameJp": "", "price": 8200, "quantity": 1 },
+      { "name": "隱形地雷 P", "nameEn": "", "nameJp": "", "price": 9900, "quantity": 1 },
+      { "name": "地藏像 O", "nameEn": "", "nameJp": "", "price": 10500, "quantity": 1 }
+    ]
+  },
+  {
     "shopName": "秋原區域1 (副晶片)",
     "shopNameEn": "ACDC Area 1 (Sub Chip)",
     "shopNameJp": "秋原エリア1 (サブチップ)",

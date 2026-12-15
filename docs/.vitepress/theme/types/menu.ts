@@ -32,10 +32,11 @@ export interface ModCardsSubmenuConfig {
   part3?: boolean | string;     // 改造卡: Part 3
   part4?: boolean | string;     // 改造卡: Part 4
   soulUnison?: boolean | string;// 改造卡: 靈魂共鳴
-  character?: boolean | string; // 角色卡
+  characterCard?: boolean | string; // 角色卡
   commChip?: boolean | string;  // 通訊晶片
-  special?: boolean | string;   // 特別卡
-  event?: boolean | string;     // 事件卡
+  specialCard?: boolean | string;   // 特別卡
+  eventCard?: boolean | string;     // 事件卡
+  itemCard?: boolean;   // 道具卡
 }
 
 export interface MenuConfig {

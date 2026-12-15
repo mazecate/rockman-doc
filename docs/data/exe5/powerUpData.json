@@ -6,6 +6,20 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "locationImage": "/images/exe5/powerup/hp_01.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "題材的電腦", "locationImage": "/images/exe5/powerup/hp_02.webp" },
 	
+	// today
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "樹木的電腦", "locationImage": "/images/exe5/powerup/hp_03.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "主系統的電腦1", "locationImage": "/images/exe5/powerup/hp_04.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "暖爐的電腦", "locationImage": "/images/exe5/powerup/hp_05.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "廢礦坑內部2的木箱", "locationImage": "/images/exe5/powerup/hp_06.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "鑽岩機的電腦1", "locationImage": "/images/exe5/powerup/hp_07.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "鑽岩機的電腦4", "locationImage": "/images/exe5/powerup/hp_08.webp" },
+	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
-	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" }
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },
+
+	// today
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "爸爸的桌機的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_03.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "暖爐的電腦", "value": 1, "locationImage": "/images/exe5/powerup/reg_04.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "廢礦坑翻倒的手推車", "value": 1, "locationImage": "/images/exe5/powerup/reg_05.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "電梯的電腦", "value": 1, "locationImage": "/images/exe5/powerup/reg_06.webp" }
 ]

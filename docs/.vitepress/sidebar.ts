@@ -120,10 +120,11 @@ function getModCardsMenuItems(folderPath: string, config: boolean | ModCardsSubm
         part3: true,
         part4: true,
         soulUnison: true,
-        character: true,
+        characterCard: true,
         commChip: true,
-        special: true,
-        event: true,
+        specialCard: true,
+        eventCard: true,
+        itemCard: true,
       };
 
   const subItems: SidebarItem[] = [];
@@ -133,10 +134,11 @@ function getModCardsMenuItems(folderPath: string, config: boolean | ModCardsSubm
   if (subConfig.part3)      subItems.push({ text: '改造卡: Part 3', link: `${folderPath}/mod-cards/part3` });
   if (subConfig.part4)      subItems.push({ text: '改造卡: Part 4', link: `${folderPath}/mod-cards/part4` });
   if (subConfig.soulUnison) subItems.push({ text: '改造卡: 靈魂共鳴', link: `${folderPath}/mod-cards/soul-unison` });
-  if (subConfig.character)  subItems.push({ text: '角色卡', link: `${folderPath}/mod-cards/character` });
+  if (subConfig.characterCard)  subItems.push({ text: '角色卡', link: `${folderPath}/mod-cards/character-card` });
   if (subConfig.commChip)   subItems.push({ text: '通訊晶片', link: `${folderPath}/mod-cards/comm-chip` });
-  if (subConfig.special)    subItems.push({ text: '特別卡', link: `${folderPath}/mod-cards/special` });
-  if (subConfig.event)      subItems.push({ text: '事件卡', link: `${folderPath}/mod-cards/event` });
+  if (subConfig.specialCard)    subItems.push({ text: '特別卡', link: `${folderPath}/mod-cards/special-card` });
+  if (subConfig.eventCard)      subItems.push({ text: '事件卡', link: `${folderPath}/mod-cards/event-card` });
+  if (subConfig.itemCard)   subItems.push({ text: '道具卡', link: `${folderPath}/mod-cards/item-card` });
 
   return subItems;
 }
@@ -329,7 +331,8 @@ export const sidebar: DefaultTheme.Sidebar = {
           part3: true,
           part4: true,
           soulUnison: true,
-          commChip: true
+          commChip: true,
+          specialCard: true
         }
       })
     },
@@ -353,7 +356,9 @@ export const sidebar: DefaultTheme.Sidebar = {
         modcards: {
           part1: true,
           part2: true,
-          commChip: true
+          itemCard: true,
+          commChip: true,
+          specialCard: true
         }
       })
     },
