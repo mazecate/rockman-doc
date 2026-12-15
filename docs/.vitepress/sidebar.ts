@@ -1,5 +1,5 @@
 import type { DefaultTheme } from 'vitepress';
-import type { MenuConfig, ChipsSubmenuConfig, NaviCustSubmenuConfig, StyleChangeSubmenuConfig } from '@/theme/types';
+import type { MenuConfig, ChipsSubmenuConfig, NaviCustSubmenuConfig, StyleChangeSubmenuConfig, ModCardsSubmenuConfig } from '@/theme/types';
 
 // Ref: https://vitepress.dev/reference/default-theme-config#sidebar
 
@@ -91,7 +91,7 @@ function getChipsMenuItems(folderPath: string, config: ChipsSubmenuConfig): Side
 }
 
 function getNaviCustMenuItems(folderPath: string, config: boolean | NaviCustSubmenuConfig): SidebarItem[] {
-  const subConfig = typeof config === 'object' ? config : { intro: true, programs: true };
+  const subConfig = typeof config === 'object' ? config : { intro: true, programs: true, rotate: false, custcode: false, errorcode: false };
   const { intro = true, programs = true, rotate = false, custcode = false, errorcode = false } = subConfig;
 
   const subItems: SidebarItem[] = [];
@@ -111,6 +111,36 @@ function getNaviCustMenuItems(folderPath: string, config: boolean | NaviCustSubm
   return subItems;
 }
 
+function getModCardsMenuItems(folderPath: string, config: boolean | ModCardsSubmenuConfig): SidebarItem[] {
+  const subConfig: ModCardsSubmenuConfig = typeof config === 'object'
+    ? config
+    : {
+        part1: true,
+        part2: true,
+        part3: true,
+        part4: true,
+        soulUnison: true,
+        character: true,
+        commChip: true,
+        special: true,
+        event: true,
+      };
+
+  const subItems: SidebarItem[] = [];
+
+  if (subConfig.part1)      subItems.push({ text: '改造卡: Part 1', link: `${folderPath}/mod-cards/part1` });
+  if (subConfig.part2)      subItems.push({ text: '改造卡: Part 2', link: `${folderPath}/mod-cards/part2` });
+  if (subConfig.part3)      subItems.push({ text: '改造卡: Part 3', link: `${folderPath}/mod-cards/part3` });
+  if (subConfig.part4)      subItems.push({ text: '改造卡: Part 4', link: `${folderPath}/mod-cards/part4` });
+  if (subConfig.soulUnison) subItems.push({ text: '改造卡: 靈魂共鳴', link: `${folderPath}/mod-cards/soul-unison` });
+  if (subConfig.character)  subItems.push({ text: '角色卡', link: `${folderPath}/mod-cards/character` });
+  if (subConfig.commChip)   subItems.push({ text: '通訊晶片', link: `${folderPath}/mod-cards/comm-chip` });
+  if (subConfig.special)    subItems.push({ text: '特別卡', link: `${folderPath}/mod-cards/special` });
+  if (subConfig.event)      subItems.push({ text: '事件卡', link: `${folderPath}/mod-cards/event` });
+
+  return subItems;
+}
+
 function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarItem[] {
   const {
     walkthrough = true,
@@ -118,6 +148,7 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     trader = true,
     naviloc = true,
     navicust = false,
+    modcards = false,
     styleChange = false,
     pa = true,
     chips = true,
@@ -185,6 +216,26 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
       }
     } else {
       items.push({ text: menuTitle, link: `${folderPath}/style-change` });
+    }
+  }
+
+  // modCards
+  if (modcards) {
+    if (typeof modcards === 'object') {
+      const subItems = getModCardsMenuItems(folderPath, modcards);
+      if (subItems.length > 0) {
+        items.push({
+          text: '改造卡',
+          collapsed: true,
+          items: subItems,
+        });
+      }
+    } else {
+      items.push({
+        text: '改造卡',
+        collapsed: true,
+        items: getModCardsMenuItems(folderPath, true),
+      });
     }
   }
 
@@ -271,6 +322,14 @@ export const sidebar: DefaultTheme.Sidebar = {
             redSun: { mega: true, giga: true, secret: true, },
             blueMoon: { mega: true, giga: true, secret: true, }
           }
+        },
+        modcards: {
+          part1: true,
+          part2: true,
+          part3: true,
+          part4: true,
+          soulUnison: true,
+          commChip: true
         }
       })
     },
@@ -290,6 +349,11 @@ export const sidebar: DefaultTheme.Sidebar = {
             teamBlues: { mega: true, giga: true, secret: true, },
             teamColonel: { mega: true, giga: true, secret: true, }
           }
+        },
+        modcards: {
+          part1: true,
+          part2: true,
+          commChip: true
         }
       })
     },

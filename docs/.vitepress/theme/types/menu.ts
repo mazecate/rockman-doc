@@ -26,6 +26,18 @@ export interface ChipsSubmenuConfig {
   }>;
 }
 
+export interface ModCardsSubmenuConfig {
+  part1?: boolean | string;     // 改造卡: Part 1
+  part2?: boolean | string;     // 改造卡: Part 2
+  part3?: boolean | string;     // 改造卡: Part 3
+  part4?: boolean | string;     // 改造卡: Part 4
+  soulUnison?: boolean | string;// 改造卡: 靈魂共鳴
+  character?: boolean | string; // 角色卡
+  commChip?: boolean | string;  // 通訊晶片
+  special?: boolean | string;   // 特別卡
+  event?: boolean | string;     // 事件卡
+}
+
 export interface MenuConfig {
 	walkthrough?: boolean; // 流程攻略(表關)
 	underworld?: boolean; // 裏關
@@ -33,6 +45,7 @@ export interface MenuConfig {
   naviloc?: boolean; // 機兵位置
   pa?: boolean; // 程式進化
   navicust?: boolean | NaviCustSubmenuConfig;
+  modcards?: boolean | ModCardsSubmenuConfig; // 改造卡
   styleChange?: boolean | string | StyleChangeSubmenuConfig; // 型態轉換 (EXE 1-3) / 靈魂共鳴 (EXE 4-5)
   chips?: boolean | ChipsSubmenuConfig;
   powerups?: boolean; // 強化部件
