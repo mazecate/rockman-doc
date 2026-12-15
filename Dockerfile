@@ -12,7 +12,8 @@ FROM base AS development
 RUN npm install
 COPY . .
 EXPOSE 5173
-CMD ["npm", "run", "docs:dev", "--", "--host", "0.0.0.0"]
+# 開發用，run 要用 -p 127.0.0.1:5173:5173，不可單獨用 -p 5173:5173，參考readme
+# CMD ["npm", "run", "docs:dev", "--", "--host", "0.0.0.0"]
 
 # === 階段 3：生產打包 (Builder) ===
 FROM base AS builder
