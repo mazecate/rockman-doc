@@ -1,0 +1,1062 @@
+[
+  {
+    "name": "布魯斯",
+    "nameEn": "ProtoMan",
+    "nameJp": "ブルース",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話入隊後，主線或解放任務劇情中對戰"
+      },
+      {
+        "versionType": "V2",
+        "location": "裏網路 2",
+        "locationImage": "",
+        "locationEn": "Undernet 2",
+        "locationJp": "ウラインターネット2",
+        "isRandom": false,
+        "note": "解放任務入口前戰鬥資料（第6話後）"
+      },
+      {
+        "versionType": "V3",
+        "location": "裏網路 3",
+        "locationImage": "",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "裏網路 3",
+        "locationImage": "",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "裏網路 2",
+        "locationImage": "",
+        "locationEn": "Undernet 2",
+        "locationJp": "ウラインターネット2",
+        "isRandom": false,
+        "note": "第6話主線頭目（黑暗布魯斯）；晶片則由V3掉落"
+      }
+    ]
+  },
+  {
+    "name": "卡尼爾",
+    "nameEn": "Colonel",
+    "nameJp": "カーネル",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話入隊後，主線或解放任務劇情中對戰"
+      },
+      {
+        "versionType": "V2",
+        "location": "裏網路 2",
+        "locationImage": "",
+        "locationEn": "Undernet 2",
+        "locationJp": "ウラインターネット2",
+        "isRandom": false,
+        "note": "解放任務入口前戰鬥資料（第6話後）"
+      },
+      {
+        "versionType": "V3",
+        "location": "裏網路 3",
+        "locationImage": "",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "裏網路 3",
+        "locationImage": "",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "裏網路 2",
+        "locationImage": "",
+        "locationEn": "Undernet 2",
+        "locationJp": "ウラインターネット2",
+        "isRandom": false,
+        "note": "第6話主線頭目（黑暗卡尼爾）；晶片則由V3掉落"
+      }
+    ]
+  },
+  {
+    "name": "磁力人",
+    "nameEn": "MagnetMan",
+    "nameJp": "マグネットマン",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": false,
+        "note": "通過解放任務2後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "秋原區域 1",
+        "locationImage": "",
+        "locationEn": "ACDC Area 1",
+        "locationJp": "秋原エリア1",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "秋原區域 1",
+        "locationImage": "",
+        "locationEn": "ACDC Area 1",
+        "locationJp": "秋原エリア1",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "騎士人",
+    "nameEn": "KnightMan",
+    "nameJp": "ナイトマン",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": false,
+        "note": "通過解放任務2後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "秋原區域 1",
+        "locationImage": "",
+        "locationEn": "ACDC Area 1",
+        "locationJp": "秋原エリア1",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "秋原區域 1",
+        "locationImage": "",
+        "locationEn": "ACDC Area 1",
+        "locationJp": "秋原エリア1",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "直升機人",
+    "nameEn": "GyroMan",
+    "nameJp": "ジャイロマン",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "科學省區域 2",
+        "locationImage": "",
+        "locationEn": "SciLab Area 2",
+        "locationJp": "科学省エリア2",
+        "isRandom": false,
+        "note": "通過解放任務3後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "陰影人",
+    "nameEn": "ShadowMan",
+    "nameJp": "シャドーマン",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "科學省區域 2",
+        "locationImage": "",
+        "locationEn": "SciLab Area 2",
+        "locationJp": "科学省エリア2",
+        "isRandom": false,
+        "note": "通過解放任務3後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "奧蘭島區域 1",
+        "locationImage": "",
+        "locationEn": "Oran Area 1",
+        "locationJp": "オラン島エリア1",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "汽油人",
+    "nameEn": "NapalmMan",
+    "nameJp": "ナパームマン",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 1",
+        "locationImage": "",
+        "locationEn": "End Area 1",
+        "locationJp": "エンドエリア1",
+        "isRandom": false,
+        "note": "通過解放任務4後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "科學省區域 4",
+        "locationImage": "",
+        "locationEn": "SciLab Area 4",
+        "locationJp": "科学省エリア4",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "科學省區域 4",
+        "locationImage": "",
+        "locationEn": "SciLab Area 4",
+        "locationJp": "科学省エリア4",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "鉞人",
+    "nameEn": "TomahawkMan",
+    "nameJp": "トマホークマン",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 1",
+        "locationImage": "",
+        "locationEn": "End Area 1",
+        "locationJp": "エンドエリア1",
+        "isRandom": false,
+        "note": "通過解放任務4後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "科學省區域 4",
+        "locationImage": "",
+        "locationEn": "SciLab Area 4",
+        "locationJp": "科学省エリア4",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "科學省區域 4",
+        "locationImage": "",
+        "locationEn": "SciLab Area 4",
+        "locationJp": "科学省エリア4",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "搜索人",
+    "nameEn": "SearchMan",
+    "nameJp": "サーチマン",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 2",
+        "locationImage": "",
+        "locationEn": "End Area 2",
+        "locationJp": "エンドエリア2",
+        "isRandom": false,
+        "note": "通過解放任務5後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "終末區域 3",
+        "locationImage": "",
+        "locationEn": "End Area 3",
+        "locationJp": "エンドエリア3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "終末區域 3",
+        "locationImage": "",
+        "locationEn": "End Area 3",
+        "locationJp": "エンドエリア3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "數字人",
+    "nameEn": "NumberMan",
+    "nameJp": "ナンバーマン",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 2",
+        "locationImage": "",
+        "locationEn": "End Area 2",
+        "locationJp": "エンドエリア2",
+        "isRandom": false,
+        "note": "通過解放任務5後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "終末區域 3",
+        "locationImage": "",
+        "locationEn": "End Area 3",
+        "locationJp": "エンドエリア3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "終末區域 3",
+        "locationImage": "",
+        "locationEn": "End Area 3",
+        "locationJp": "エンドエリア3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "梅蒂",
+    "nameEn": "Meddy",
+    "nameJp": "メディ",
+    "gameVersion": "布魯斯隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 5",
+        "locationImage": "",
+        "locationEn": "End Area 5",
+        "locationJp": "エンドエリア5",
+        "isRandom": false,
+        "note": "通過解放任務6後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "終末區域 4",
+        "locationImage": "",
+        "locationEn": "End Area 4",
+        "locationJp": "エンドエリア4",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "終末區域 4",
+        "locationImage": "",
+        "locationEn": "End Area 4",
+        "locationJp": "エンドエリア4",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "蟾蜍人",
+    "nameEn": "ToadMan",
+    "nameJp": "トードマン",
+    "gameVersion": "卡尼爾隊",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話入隊事件對話戰鬥"
+      },
+      {
+        "versionType": "V2",
+        "location": "終末區域 5",
+        "locationImage": "",
+        "locationEn": "End Area 5",
+        "locationJp": "エンドエリア5",
+        "isRandom": false,
+        "note": "通過解放任務6後，於解放入口前出現戰鬥資料"
+      },
+      {
+        "versionType": "V3",
+        "location": "終末區域 4",
+        "locationImage": "",
+        "locationEn": "End Area 4",
+        "locationJp": "エンドエリア4",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "終末區域 4",
+        "locationImage": "",
+        "locationEn": "End Area 4",
+        "locationJp": "エンドエリア4",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "暴風雪人",
+    "nameEn": "BlizzardMan",
+    "nameJp": "ブリザードマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第1話頭目（秋原區域3／鑽孔機電腦4）"
+      },
+      {
+        "versionType": "V2",
+        "location": "工廠電腦 1",
+        "locationImage": "",
+        "locationEn": "Factory Comp 1",
+        "locationJp": "工場の電脳1",
+        "isRandom": false,
+        "note": "第7話最終迷宮內定點出現"
+      },
+      {
+        "versionType": "V3",
+        "location": "秋原區域 3",
+        "locationImage": "",
+        "locationEn": "ACDC Area 3",
+        "locationJp": "秋原エリア3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "秋原區域 3",
+        "locationImage": "",
+        "locationEn": "ACDC Area 3",
+        "locationJp": "秋原エリア3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "陰暗人",
+    "nameEn": "ShadeMan",
+    "nameJp": "シェードマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話頭目（奧蘭島區域3）"
+      },
+      {
+        "versionType": "V2",
+        "location": "工廠電腦 2",
+        "locationImage": "",
+        "locationEn": "Factory Comp 2",
+        "locationJp": "工場の電脳2",
+        "isRandom": false,
+        "note": "第7話最終迷宮內定點出現"
+      },
+      {
+        "versionType": "V3",
+        "location": "奧蘭島區域 3",
+        "locationImage": "",
+        "locationEn": "Oran Area 3",
+        "locationJp": "オラン島エリア3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "奧蘭島區域 3",
+        "locationImage": "",
+        "locationEn": "Oran Area 3",
+        "locationJp": "オラン島エリア3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "雲人",
+    "nameEn": "CloudMan",
+    "nameJp": "クラウドマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話頭目（科學省區域3）"
+      },
+      {
+        "versionType": "V2",
+        "location": "工廠電腦 3",
+        "locationImage": "",
+        "locationEn": "Factory Comp 3",
+        "locationJp": "工場の電脳3",
+        "isRandom": false,
+        "note": "第7話最終迷宮內定點出現"
+      },
+      {
+        "versionType": "V3",
+        "location": "科學省區域 3",
+        "locationImage": "",
+        "locationEn": "SciLab Area 3",
+        "locationJp": "科学省エリア3",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "科學省區域 3",
+        "locationImage": "",
+        "locationEn": "SciLab Area 3",
+        "locationJp": "科学省エリア3",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "宇宙人",
+    "nameEn": "CosmoMan",
+    "nameJp": "コスモマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話頭目（終末區域5／鯱魚城電腦4）"
+      },
+      {
+        "versionType": "V2",
+        "location": "工廠電腦 4",
+        "locationImage": "",
+        "locationEn": "Factory Comp 4",
+        "locationJp": "工場の電脳4",
+        "isRandom": false,
+        "note": "第7話最終迷宮內定點出現"
+      },
+      {
+        "versionType": "V3",
+        "location": "裏網路 4",
+        "locationImage": "",
+        "locationEn": "Undernet 4",
+        "locationJp": "ウラインターネット4",
+        "isRandom": false,
+        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+      },
+      {
+        "versionType": "SP",
+        "location": "裏網路 4",
+        "locationImage": "",
+        "locationEn": "Undernet 4",
+        "locationJp": "ウラインターネット4",
+        "isRandom": true,
+        "note": "擊敗V3後於該區域隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "欖球人",
+    "nameEn": "GridMan",
+    "nameJp": "フットマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "奧蘭島礦山（真人操作員對話）",
+        "locationImage": "",
+        "locationEn": "Oran Island Mine",
+        "locationJp": "オラン島 鉱山",
+        "isRandom": false,
+        "note": "現實世界與名人對話挑戰V1（第2話起）"
+      },
+      {
+        "versionType": "V2",
+        "location": "奧蘭島礦山（真人操作員對話）",
+        "locationImage": "",
+        "locationEn": "Oran Island Mine",
+        "locationJp": "オラン島 鉱山",
+        "isRandom": false,
+        "note": "擊敗V1且劇情推進至第4話後，再次對話挑戰V2"
+      },
+      {
+        "versionType": "V3",
+        "location": "奧蘭島礦山（真人操作員對話）",
+        "locationImage": "",
+        "locationEn": "Oran Island Mine",
+        "locationJp": "オラン島 鉱山",
+        "isRandom": false,
+        "note": "擊敗V2且劇情推進至第7話後，再次對話挑戰V3"
+      },
+      {
+        "versionType": "SP",
+        "location": "奧蘭島區域 2",
+        "locationImage": "",
+        "locationEn": "Oran Area 2",
+        "locationJp": "オラン島エリア2",
+        "isRandom": true,
+        "note": "擊敗V3後於奧蘭島區域2隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "燕子人",
+    "nameEn": "LarkMan",
+    "nameJp": "スワローマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "裏網路 1（由終末區域1進入）",
+        "locationImage": "",
+        "locationEn": "Undernet 1",
+        "locationJp": "ウラインターネット1",
+        "isRandom": false,
+        "note": "第5話起於裏網路1高台對話挑戰V1"
+      },
+      {
+        "versionType": "V2",
+        "location": "裏網路 1（由終末區域1進入）",
+        "locationImage": "",
+        "locationEn": "Undernet 1",
+        "locationJp": "ウラインターネット1",
+        "isRandom": false,
+        "note": "擊敗V1且劇情推進至第6話後，再次對話挑戰V2"
+      },
+      {
+        "versionType": "V3",
+        "location": "裏網路 1（由終末區域1進入）",
+        "locationImage": "",
+        "locationEn": "Undernet 1",
+        "locationJp": "ウラインターネット1",
+        "isRandom": false,
+        "note": "擊敗V2且劇情推進至第7話後，再次對話挑戰V3"
+      },
+      {
+        "versionType": "SP",
+        "location": "裏網路 2",
+        "locationImage": "",
+        "locationEn": "Undernet 2",
+        "locationJp": "ウラインターネット2",
+        "isRandom": true,
+        "note": "擊敗V3後於裏網路2隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無獨立頭目",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+      }
+    ]
+  },
+  {
+    "name": "黑暗洛克人",
+    "nameEn": "DarkMegaMan",
+    "nameJp": "ダークロックマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話主線頭目（終末區域2）"
+      },
+      {
+        "versionType": "V2",
+        "location": "星雲黑洞區域 6",
+        "locationImage": "",
+        "locationEn": "Nebula Area 6",
+        "locationJp": "ネビュラホールエリア6",
+        "isRandom": false,
+        "note": "混沌之主（Chaos Lord）任務中登場（Alpha形態）"
+      },
+      {
+        "versionType": "V3",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "無V3幽靈形態"
+      },
+      {
+        "versionType": "SP",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "無SP隨機遇敵"
+      },
+      {
+        "versionType": "DS",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "無獨立領航員晶片（依善惡度變身）"
+      }
+    ]
+  },
+  {
+    "name": "佛魯迪",
+    "nameEn": "Bass",
+    "nameJp": "フォルテ",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "本編主線不登場，破關後於隱藏區域登場"
+      },
+      {
+        "versionType": "V2",
+        "location": "星雲黑洞區域 4",
+        "locationImage": "",
+        "locationEn": "Nebula Area 4",
+        "locationJp": "ネビュラホールエリア4",
+        "isRandom": false,
+        "note": "收齊全部標準晶片並取得S標誌後於定點觸發"
+      },
+      {
+        "versionType": "V3",
+        "location": "星雲黑洞區域 6",
+        "locationImage": "",
+        "locationEn": "Nebula Area 6",
+        "locationJp": "ネビュラホールエリア6",
+        "isRandom": false,
+        "note": "取得全標誌並擊敗V2後，於混沌之主事件登場（Beta形態）"
+      },
+      {
+        "versionType": "SP",
+        "location": "星雲黑洞區域 6",
+        "locationImage": "",
+        "locationEn": "Nebula Area 6",
+        "locationJp": "ネビュラホールエリア6",
+        "isRandom": true,
+        "note": "擊敗星雲黑洞區域6的V3形態並登出後隨機遇敵（使用改造卡時會變為BassXX）"
+      },
+      {
+        "versionType": "DS",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "佛魯迪晶片為GIGA級，無DS形態"
+      }
+    ]
+  }
+]

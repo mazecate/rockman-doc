@@ -1,0 +1,838 @@
+[
+  {
+    "name": "爆破人",
+    "nameEn": "BlastMan",
+    "nameJp": "ブラストマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第1話頭目（機器人控制電腦2）"
+      },
+      {
+        "versionType": "EX",
+        "location": "中央區域 2",
+        "locationImage": "",
+        "locationEn": "Central Area 2",
+        "locationJp": "セントラルエリア2",
+        "isRandom": false,
+        "note": "水色道路盡頭定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "中央區域 2",
+        "locationImage": "",
+        "locationEn": "Central Area 2",
+        "locationJp": "セントラルエリア2",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "潛水人",
+    "nameEn": "DiveMan",
+    "nameJp": "ダイブマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話頭目（水族館電腦3）"
+      },
+      {
+        "versionType": "EX",
+        "location": "海濱區域 1",
+        "locationImage": "",
+        "locationEn": "Seaside Area 1",
+        "locationJp": "シーサイドエリア1",
+        "isRandom": false,
+        "note": "告示牌下方偏左上藍色地板處定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "海濱區域 1",
+        "locationImage": "",
+        "locationEn": "Seaside Area 1",
+        "locationJp": "シーサイドエリア1",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "馬戲團人",
+    "nameEn": "CircusMan",
+    "nameJp": "サーカスマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話頭目（海濱區域3）"
+      },
+      {
+        "versionType": "EX",
+        "location": "中央區域 3",
+        "locationImage": "",
+        "locationEn": "Central Area 3",
+        "locationJp": "セントラルエリア3",
+        "isRandom": false,
+        "note": "大塊綠色地板中央偏左定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "中央區域 3",
+        "locationImage": "",
+        "locationEn": "Central Area 3",
+        "locationJp": "セントラルエリア3",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "裁判人",
+    "nameEn": "JudgeMan",
+    "nameJp": "ジャッジマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話頭目（裁判之樹電腦3）"
+      },
+      {
+        "versionType": "EX",
+        "location": "綠鎮區域 2",
+        "locationImage": "",
+        "locationEn": "Green Area 2",
+        "locationJp": "グリーンエリア2",
+        "isRandom": false,
+        "note": "中央大樹廣場往右下盡頭定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "綠鎮區域 2",
+        "locationImage": "",
+        "locationEn": "Green Area 2",
+        "locationJp": "グリーンエリア2",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "元素人",
+    "nameEn": "ElementMan",
+    "nameJp": "エレメントマン",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話頭目（氣象電腦3）"
+      },
+      {
+        "versionType": "EX",
+        "location": "天空區域 1",
+        "locationImage": "",
+        "locationEn": "Sky Area 1",
+        "locationJp": "スカイエリア1",
+        "isRandom": false,
+        "note": "網路咖啡廳招牌左上盡頭定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "天空區域 1",
+        "locationImage": "",
+        "locationEn": "Sky Area 1",
+        "locationJp": "スカイエリア1",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "卡尼爾",
+    "nameEn": "Colonel",
+    "nameJp": "カーネル",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第7話主線頭目（地下世界2）"
+      },
+      {
+        "versionType": "EX",
+        "location": "地下世界 2",
+        "locationImage": "",
+        "locationEn": "Underground 2",
+        "locationJp": "アンダーグラウンド2",
+        "isRandom": false,
+        "note": "與獸化洛克人對戰處的左側深處定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "地下世界 2",
+        "locationImage": "",
+        "locationEn": "Underground 2",
+        "locationJp": "アンダーグラウンド2",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於該區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "擊敗佛魯迪SP後，於墳場2與對應墓碑對話觸發定點戰鬥"
+      }
+    ]
+  },
+  {
+    "name": "布魯斯",
+    "nameEn": "ProtoMan",
+    "nameJp": "ブルース",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "秋原町（與炎山對話）",
+        "locationImage": "",
+        "locationEn": "ACDC Town",
+        "locationJp": "秋原町",
+        "isRandom": false,
+        "note": "破關後於秋原町公園前與伊集院炎山對話挑戰"
+      },
+      {
+        "versionType": "EX",
+        "location": "才葉學園 6年1班教室（與炎山對話）",
+        "locationImage": "",
+        "locationEn": "Cyber Academy Class 6-1",
+        "locationJp": "才葉学園 6年1組",
+        "isRandom": false,
+        "note": "擊敗V1後於6-1教室與炎山對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "秋原町 熱斗舊家門口（與炎山對話）",
+        "locationImage": "",
+        "locationEn": "ACDC Town (Lan's Old House)",
+        "locationJp": "秋原町 旧光家前",
+        "isRandom": false,
+        "note": "擊敗EX並完成一般全委託（不含改造卡委託）後於熱斗舊家門口與炎山對話挑戰；完成全35個委託後於6-1教室升級為布魯斯FZ"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "無RV形態（最強形態為布魯斯FZ）"
+      }
+    ]
+  },
+  {
+    "name": "伯爵",
+    "nameEn": "The Count",
+    "nameJp": "ハクシャク",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "不朽區域",
+        "locationImage": "",
+        "locationEn": "Immortal Area",
+        "locationJp": "イモータルエリア",
+        "isRandom": false,
+        "note": "破關後取得「蝙蝠鑰匙」開啟裏網路2門進入不朽區域定點對戰"
+      },
+      {
+        "versionType": "EX",
+        "location": "不朽區域",
+        "locationImage": "",
+        "locationEn": "Immortal Area",
+        "locationJp": "イモータルエリア",
+        "isRandom": false,
+        "note": "擊敗V1並登出後於原定點出現"
+      },
+      {
+        "versionType": "SP",
+        "location": "不朽區域",
+        "locationImage": "",
+        "locationEn": "Immortal Area",
+        "locationJp": "イモータルエリア",
+        "isRandom": true,
+        "note": "擊敗EX並登出後於不朽區域低機率隨機遇敵"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "佛魯迪",
+    "nameEn": "Bass",
+    "nameJp": "フォルテ",
+    "gameVersion": "雙版本共通",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "裏網路 0（裏網路 3 門內）",
+        "locationImage": "",
+        "locationEn": "Undernet 0",
+        "locationJp": "ウラインターネット0",
+        "isRandom": false,
+        "note": "破關後收集100種以上標準晶片開啟裏網路3大門，於深處定點對戰"
+      },
+      {
+        "versionType": "EX",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "佛魯迪無EX形態，集齊全部標準晶片後直接解鎖SP"
+      },
+      {
+        "versionType": "SP",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": false,
+        "note": "集齊全部200種標準晶片開啟墳場2大門後於深處定點對戰（擊敗6位RV領航員並登出後可於同處重複挑戰）"
+      },
+      {
+        "versionType": "RV",
+        "location": "墳場 2",
+        "locationImage": "",
+        "locationEn": "Graveyard 2",
+        "locationJp": "グレイブヤード2",
+        "isRandom": true,
+        "note": "無RV形態；最強形態為佛魯迪BX（首次擊敗SP後至地下世界2觸發連戰，之後於墳場2隨機遇敵）"
+      }
+    ]
+  },
+  {
+    "name": "火焰人",
+    "nameEn": "HeatMan",
+    "nameJp": "ヒートマン",
+    "gameVersion": "古雷加版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話連結領航員試煉（水族館前與火野健一對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "水族館前（與火野健一對話）",
+        "locationImage": "",
+        "locationEn": "Seaside Town (Match)",
+        "locationJp": "シーサイドタウン",
+        "isRandom": false,
+        "note": "第6話起與火野健一對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "水族館前（與火野健一對話）",
+        "locationImage": "",
+        "locationEn": "Seaside Town (Match)",
+        "locationJp": "シーサイドタウン",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與火野健一對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "斬擊人",
+    "nameEn": "SlashMan",
+    "nameJp": "スラッシュマン",
+    "gameVersion": "古雷加版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話連結領航員試煉（綠鎮法院前與六尺玉燃次對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "綠鎮法院前（與六尺玉燃次對話）",
+        "locationImage": "",
+        "locationEn": "Green Town (Pat)",
+        "locationJp": "グリーンタウン",
+        "isRandom": false,
+        "note": "第6話起與六尺玉燃次對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "綠鎮法院前（與六尺玉燃次對話）",
+        "locationImage": "",
+        "locationEn": "Green Town (Pat)",
+        "locationJp": "グリーンタウン",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與六尺玉燃次對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "電氣人",
+    "nameEn": "ElecMan",
+    "nameJp": "エレキマン",
+    "gameVersion": "古雷加版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話連結領航員試煉（天空鎮觀景台與安娜・塔拉對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "天空鎮觀景台（與安娜對話）",
+        "locationImage": "",
+        "locationEn": "Sky Town (Ann Zap)",
+        "locationJp": "スカイタウン",
+        "isRandom": false,
+        "note": "第6話起與安娜對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "天空鎮觀景台（與安娜對話）",
+        "locationImage": "",
+        "locationEn": "Sky Town (Ann Zap)",
+        "locationJp": "スカイタウン",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與安娜對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "殺手人",
+    "nameEn": "EraseMan",
+    "nameJp": "キラーマン",
+    "gameVersion": "古雷加版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話連結領航員試煉（才葉學園教師辦公室與黑髭對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "才葉學園教師辦公室（與黑髭對話）",
+        "locationImage": "",
+        "locationEn": "Teachers' Room (Dark Scythe)",
+        "locationJp": "才葉学園 職員室",
+        "isRandom": false,
+        "note": "第6話起與黑髭對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "才葉學園教師辦公室（與黑髭對話）",
+        "locationImage": "",
+        "locationEn": "Teachers' Room (Dark Scythe)",
+        "locationJp": "才葉学園 職員室",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與黑髭對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "衝鋒人",
+    "nameEn": "ChargeMan",
+    "nameJp": "チャージマン",
+    "gameVersion": "古雷加版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第6話連結領航員試煉（中央鎮車站前與阿爾・費利對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "中央鎮車站前（與阿爾・費利對話）",
+        "locationImage": "",
+        "locationEn": "Central Town (Al Ferry)",
+        "locationJp": "セントラルタウン",
+        "isRandom": false,
+        "note": "第7話起與阿爾・費利對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "中央鎮車站前（與阿爾・費利對話）",
+        "locationImage": "",
+        "locationEn": "Central Town (Al Ferry)",
+        "locationJp": "セントラルタウン",
+        "isRandom": false,
+        "note": "擊敗EX且第7話主線完成後，再次與阿爾・費利對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "水人",
+    "nameEn": "AquaMan",
+    "nameJp": "アクアマン",
+    "gameVersion": "法爾ザー版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第2話連結領航員試煉（水族館館長室與波多對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "水族館館長室（與波多對話）",
+        "locationImage": "",
+        "locationEn": "Director's Room (Shuko)",
+        "locationJp": "水族館 館長室",
+        "isRandom": false,
+        "note": "第6話起與波多對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "水族館館長室（與波多對話）",
+        "locationImage": "",
+        "locationEn": "Director's Room (Shuko)",
+        "locationJp": "水族館 館長室",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與波多對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "天狗人",
+    "nameEn": "TenguMan",
+    "nameJp": "テングマン",
+    "gameVersion": "法爾ザー版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第3話連結領航員試煉（綠鎮法院前與風天老師對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "綠鎮法院前（與風天老師對話）",
+        "locationImage": "",
+        "locationEn": "Green Town (Master Feng-Tian)",
+        "locationJp": "グリーンタウン",
+        "isRandom": false,
+        "note": "第6話起與風天老師對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "綠鎮法院前（與風天老師對話）",
+        "locationImage": "",
+        "locationEn": "Green Town (Master Feng-Tian)",
+        "locationJp": "グリーンタウン",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與風天老師對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "鉞人",
+    "nameEn": "TomahawkMan",
+    "nameJp": "トマホークマン",
+    "gameVersion": "法爾ザー版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第4話連結領航員試煉（天空鎮觀景台與丁戈對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "天空鎮觀景台（與丁戈對話）",
+        "locationImage": "",
+        "locationEn": "Sky Town (Dingo)",
+        "locationJp": "スカイタウン",
+        "isRandom": false,
+        "note": "第6話起與丁戈對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "天空鎮觀景台（與丁戈對話）",
+        "locationImage": "",
+        "locationEn": "Sky Town (Dingo)",
+        "locationJp": "スカイタウン",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與丁戈對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "大地人",
+    "nameEn": "GroundMan",
+    "nameJp": "グランドマン",
+    "gameVersion": "法爾ザー版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第5話連結領航員試煉（才葉學園教師辦公室與陸奧對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "才葉學園教師辦公室（與陸奧對話）",
+        "locationImage": "",
+        "locationEn": "Teachers' Room (Moliarty)",
+        "locationJp": "才葉学園 職員室",
+        "isRandom": false,
+        "note": "第6話起與陸奧對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "才葉學園教師辦公室（與陸奧對話）",
+        "locationImage": "",
+        "locationEn": "Teachers' Room (Moliarty)",
+        "locationJp": "才葉学園 職員室",
+        "isRandom": false,
+        "note": "擊敗EX且劇情推進至第7話後，再次與陸奧對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  },
+  {
+    "name": "塵埃人",
+    "nameEn": "DustMan",
+    "nameJp": "ダストマン",
+    "gameVersion": "法爾ザー版",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "主線劇情",
+        "locationImage": "",
+        "locationEn": "Main Story",
+        "locationJp": "メインストーリー",
+        "isRandom": false,
+        "note": "第6話連結領航員試煉（中央鎮廢棄場與普雷斯對話）"
+      },
+      {
+        "versionType": "EX",
+        "location": "中央鎮廢棄場（與普雷斯對話）",
+        "locationImage": "",
+        "locationEn": "Central Town (Mr. Press)",
+        "locationJp": "セントラルタウン",
+        "isRandom": false,
+        "note": "第7話起與普雷斯對話挑戰"
+      },
+      {
+        "versionType": "SP",
+        "location": "中央鎮廢棄場（與普雷斯對話）",
+        "locationImage": "",
+        "locationEn": "Central Town (Mr. Press)",
+        "locationJp": "セントラルタウン",
+        "isRandom": false,
+        "note": "擊敗EX且第7話主線完成後，再次與普雷斯對話挑戰"
+      },
+      {
+        "versionType": "RV",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "連結領航員無RV形態"
+      }
+    ]
+  }
+]
