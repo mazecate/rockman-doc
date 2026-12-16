@@ -1,3 +1,5 @@
+import type { LocalizedText } from './common'
+
 export type NaviVersionType = 'V1' | 'V2' | 'V3' | 'EX' | 'SP' | 'FZ' | 'DS' | 'XX' | 'GS';
 
 export interface NaviLocationDetail {
