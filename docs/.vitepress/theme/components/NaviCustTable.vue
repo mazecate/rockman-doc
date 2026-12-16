@@ -130,7 +130,7 @@ const filteredParts = computed(() => {
               </td>
             </tr>
             <tr v-if="filteredParts.length === 0">
-              <td :colspan="totalColumns" class="no-result">沒有找到符合的程式部件</td>
+              <td :colspan="totalColumns" class="no-result">沒有找到符合的程式零件</td>
             </tr>
           </tbody>
         </table>
