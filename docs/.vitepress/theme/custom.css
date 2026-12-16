@@ -44,4 +44,9 @@ body.overflow-hidden {
         margin-right: 0px;
         margin-bottom: 5px;
     }
+    .w300-img, .w400-img, .w500-img {
+        width: 100%;
+        display: block;
+        margin-right: 0px;
+    }
 }

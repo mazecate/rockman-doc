@@ -33,6 +33,20 @@
       { "name": "地藏像 O", "nameEn": "", "nameJp": "", "price": 10500, "quantity": 1 }
     ]
   },
+	{
+    "shopName": "歐蘭島區域3",
+    "shopNameEn": "Oran Island Area 3",
+    "shopNameJp": "オラン島エリア3",
+		"currency": "Zenny",
+		"items": [
+			{ "name": "HP+50 (白色)", "nameEn": "HP+50 (White)", "nameJp": "HP+50 (白)", "price": 1300, "quantity": 1, "version": "" },
+			{ "name": "靈魂時間+1 (粉紅色)", "nameEn": "(White)", "nameJp": "(白)", "price": 3800, "quantity": 1, "version": "" },
+			{ "name": "MEGA資料1 (綠色)", "nameEn": "(Green)", "nameJp": "(綠)", "price": 4700, "quantity": 1, "version": "" },
+			{ "name": "自我回復 (粉紅色)", "nameEn": "(Pink)", "nameJp": "(ピンク)", "price": 5500, "quantity": 1, "version": "" },
+			{ "name": "HP+200 (白色)", "nameEn": "HP+200 (White)", "nameJp": "HP+200 (白)", "price": 6000, "quantity": 1, "version": "" },
+			{ "name": "超級裝甲 (紅色)", "nameEn": "(Red)", "nameJp": "()", "price": 7800, "quantity": 1, "version": "" }
+		]
+	},
   {
     "shopName": "秋原區域1 (副晶片)",
     "shopNameEn": "ACDC Area 1 (Sub Chip)",

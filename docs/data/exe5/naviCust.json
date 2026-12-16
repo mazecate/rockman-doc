@@ -4,53 +4,209 @@
     {
       "id": 1,
       "name": {
-        "zh": "集氣+1",
-        "en": "Charge +1",
-        "ja": "チャージ＋1"
+        "zh": "緊身衣",
+        "en": "Undershirt",
+        "ja": "アンダーシャツ"
       },
       "color": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "即使受到致死量的攻擊會硬是以 HP 1 撐住！",
+        "en": "Survives fatal damage with 1 HP!",
+        "ja": "致死量のダメージを受けてもHP1で踏ん張る！"
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 2,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 3,
+      "name": {
+        "zh": "連射+1",
+        "en": "Charge+1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "ナビカス入手と同時"
+      },
+      "effect": {
+        "zh": "洛克砲連射力上升1！",
+        "en": "Increases Buster Rapid by 1!",
+        "ja": "ロックバスターの連射力が1アップ！"
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 4,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge+1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
       },
       "method": {
         "zh": "鑽岩機的電腦2",
-        "en": "",
-        "ja": "ガ"
+        "en": "Drill Computer 2",
+        "ja": "さくがんきの電脳2"
       },
       "effect": {
         "zh": "洛克砲集氣力上升1！",
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": "/images/exe3/programs/charge1_xxxxx.png",
-      "obtainImage": "",
+      "programImage": "/images/exe5/programs/charge1_yellow.png",
+      "obtainImage": "/images/exe5/parts/parts_01.webp",
       "compressionCommand": ""
     },
     {
-      "id": 2,
+      "id": 5,
+      "name": {
+        "zh": "集氣+1",
+        "en": "Charge+1",
+        "ja": "チャージ+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "松鼠的電腦5",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "洛克砲集氣力上升1！",
+        "en": "Increases Buster Charge by 1!",
+        "ja": "ロックバスターのチャージ力が1アップ！"
+      },
+      "programImage": "/images/exe5/programs/charge1_white.png",
+      "obtainImage": "/images/exe5/parts/parts_03.webp",
+      "compressionCommand": ""
+    },
+    {
+      "id": 6,
       "name": {
         "zh": "HP+100",
         "en": "HP+100",
         "ja": "HP+100"
       },
       "color": {
-        "zh": "",
-        "en": "",
-        "ja": ""
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
       },
       "method": {
         "zh": "鑽岩機的電腦3",
-        "en": "",
-        "ja": ""
+        "en": "Drill Computer 3",
+        "ja": "さくがんきの電脳3"
       },
       "effect": {
         "zh": "最大HP增加100！",
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": "/images/exe3/programs/hp_plus_100_xxxxx.png",
-      "obtainImage": null,
+      "programImage": "/images/exe5/programs/hp_plus_100_white.png",
+      "obtainImage": "/images/exe5/parts/parts_02.webp",
+      "compressionCommand": ""
+    },
+    {
+      "id": 7,
+      "name": {
+        "zh": "改裝1",
+        "en": "Custom 1",
+        "ja": "カスタム 1"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "科學省區域1",
+        "en": "SciLab Area 1",
+        "ja": "科学省エリア 1"
+      },
+      "effect": {
+        "zh": "在改裝視窗最初可選的晶片枚數+1",
+        "en": "+1 starting chip selectable in Custom Screen",
+        "ja": "カスタム画面で最初に選べるチップ枚数+1"
+      },
+      "programImage": "/images/exe5/programs/custom1_blue.png",
+      "obtainImage": "/images/exe5/parts/parts_04.webp",
+      "compressionCommand": ""
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "盾",
+        "en": "Shield",
+        "ja": "シールド"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "科學省區域2",
+        "en": "SciLab Area 2",
+        "ja": "科学省エリア 2"
+      },
+      "effect": {
+        "zh": "使用B+←的指令將傷害100%防禦的盾！",
+        "en": "Blocks 100% of damage with B+Left input!",
+        "ja": "B+←の入力でダメージを100%防ぐシールド！"
+      },
+      "programImage": "/images/exe5/programs/shield.png",
+      "obtainImage": "/images/exe5/parts/parts_05.webp",
       "compressionCommand": ""
     }
   ]

@@ -87,6 +87,10 @@ const DATABASE: Record<string, { title: string; url: string }> = {
   therockmanexezone: {
     title: 'The Rockman EXE Zone',
     url: 'https://www.therockmanexezone.com/wiki/Style_Change_(MMBN3)'
+  },
+  gamer: {
+    title: 'Gamer',
+    url: 'https://forum.gamer.com.tw/C.php?bsn=240&snA=21271'
   }
 }
 
