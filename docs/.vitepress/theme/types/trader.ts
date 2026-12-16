@@ -1,6 +1,8 @@
+import type { LocalizedText } from './common'
+
 export interface TradeItem {
     number: string
-    nameZh: string
+    name: LocalizedText
     category: string
     other: string
 }

@@ -20,7 +20,7 @@ const categories = computed(() => {
 
 const filteredItems = computed(() => {
   return items.filter(item => {
-    const matchesCode = item.number.includes(searchQuery.value) || item.nameZh.toLowerCase().includes(searchQuery.value.toLowerCase())
+    const matchesCode = item.number.includes(searchQuery.value) || item.name.zh.toLowerCase().includes(searchQuery.value.toLowerCase())
     const matchesCategory = selectedCategory.value === '全部' || item.category === selectedCategory.value
     return matchesCode && matchesCategory
   })
@@ -46,8 +46,8 @@ const filteredItems = computed(() => {
         <div v-for="item in filteredItems" :key="item.number" class="trade-card">
           <!-- 上方：物品名稱與分類標籤 -->
           <div class="card-header">
-            <div v-if="item.category !== '程式零件'" class="card-name">{{ item.nameZh }} {{ item.other }}</div>
-            <div v-else class="card-name">{{ item.nameZh }} ({{ item.other }})</div>
+            <div v-if="item.category !== '程式零件'" class="card-name">{{ item.name.zh }} {{ item.other }}</div>
+            <div v-else class="card-name">{{ item.name.zh }} ({{ item.other }})</div>
             <span class="tag">{{ item.category }}</span>
           </div>
 

@@ -2,257 +2,321 @@
   {
     "category": "戰鬥晶片",
     "number": "21247895",
-    "nameZh": "高超加農砲",
-    "nameEn": "Hi-Cannon",
-    "nameJp": "ハイキャノン",
+    "name": {
+      "zh": "高超加農砲",
+      "en": "Hi-Cannon",
+      "ja": "ハイキャノン"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "15789208",
-    "nameZh": "空氣彈3",
-    "nameEn": "AirShot3",
-    "nameJp": "エアシュート3",
+    "name": {
+      "zh": "空氣彈3",
+      "en": "AirShot3",
+      "ja": "エアシュート3"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "31549798",
-    "nameZh": "散射槍",
-    "nameEn": "Spreader",
-    "nameJp": "スプレッドガン",
+    "name": {
+      "zh": "散射槍",
+      "en": "Spreader",
+      "ja": "スプレッドガン"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "63997824",
-    "nameZh": "變化劍",
-    "nameEn": "VarSword",
-    "nameJp": "バリアブルソード",
+    "name": {
+      "zh": "變化劍",
+      "en": "VarSword",
+      "ja": "バリアブルソード"
+    },
     "other": "F"
   },
   {
     "category": "戰鬥晶片",
     "number": "76889120",
-    "nameZh": "接近十字斬",
-    "nameEn": "StepCros",
-    "nameJp": "フミコミクロス",
+    "name": {
+      "zh": "接近十字斬",
+      "en": "StepCros",
+      "ja": "フミコミクロス"
+    },
     "other": "S"
   },
   {
     "category": "戰鬥晶片",
     "number": "95913876",
-    "nameZh": "氣力直拳",
-    "nameEn": "GutStrgt",
-    "nameJp": "ガッツストレート",
+    "name": {
+      "zh": "氣力直拳",
+      "en": "GutStrgt",
+      "ja": "ガッツストレート"
+    },
     "other": "S"
   },
   {
     "category": "戰鬥晶片",
     "number": "01697824",
-    "nameZh": "複製損傷",
-    "nameEn": "CopyDmg",
-    "nameJp": "コピーダメージ",
+    "name": {
+      "zh": "複製損傷",
+      "en": "CopyDmg",
+      "ja": "コピーダメージ"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "50098263",
-    "nameZh": "妖刀村正",
-    "nameEn": "Muramasa",
-    "nameJp": "ムラマサブレード",
+    "name": {
+      "zh": "妖刀村正",
+      "en": "Muramasa",
+      "ja": "ムラマサブレード"
+    },
     "other": "M"
   },
   {
     "category": "戰鬥晶片",
     "number": "03284579",
-    "nameZh": "英雄劍",
-    "nameEn": "HeroSwrd",
-    "nameJp": "パラディンソード",
+    "name": {
+      "zh": "英雄劍",
+      "en": "HeroSwrd",
+      "ja": "パラディンソード"
+    },
     "other": "P"
   },
   {
     "category": "戰鬥晶片",
     "number": "65497812",
-    "nameZh": "火蜥蜴",
-    "nameEn": "Salamndr",
-    "nameJp": "サラマンダー",
+    "name": {
+      "zh": "火蜥蜴",
+      "en": "Salamndr",
+      "ja": "サラマンダー"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "88543997",
-    "nameZh": "大噴水",
-    "nameEn": "Fountain",
-    "nameJp": "ダイフンスイ",
+    "name": {
+      "zh": "大噴水",
+      "en": "Fountain",
+      "ja": "ダイフンスイ"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "54390805",
-    "nameZh": "閃電霹靂",
-    "nameEn": "Bolt",
-    "nameJp": "サンダーボルト",
+    "name": {
+      "zh": "閃電霹靂",
+      "en": "Bolt",
+      "ja": "サンダーボルト"
+    },
     "other": "*"
   },
   {
     "category": "戰鬥晶片",
     "number": "33157825",
-    "nameZh": "蓋亞刃",
-    "nameEn": "GaiaBlad",
-    "nameJp": "ガイアブレード",
+    "name": {
+      "zh": "蓋亞刃",
+      "en": "GaiaBlad",
+      "ja": "ガイアブレード"
+    },
     "other": "*"
   },
   {
     "category": "副晶片",
     "number": "86508964",
-    "nameZh": "迷你能源",
-    "nameEn": "MiniEnrg",
-    "nameJp": "ミニエネルギー",
+    "name": {
+      "zh": "迷你能源",
+      "en": "MiniEnrg",
+      "ja": "ミニエネルギー"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "57789423",
-    "nameZh": "迷你能源",
-    "nameEn": "MiniEnrg",
-    "nameJp": "ミニエネルギー",
+    "name": {
+      "zh": "迷你能源",
+      "en": "MiniEnrg",
+      "ja": "ミニエネルギー"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "56892168",
-    "nameZh": "全滿能源",
-    "nameEn": "FullEnrg",
-    "nameJp": "フルエネルギー",
+    "name": {
+      "zh": "全滿能源",
+      "en": "FullEnrg",
+      "ja": "フルエネルギー"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "99826471",
-    "nameZh": "全滿能源",
-    "nameEn": "FullEnrg",
-    "nameJp": "フルエネルギー",
+    "name": {
+      "zh": "全滿能源",
+      "en": "FullEnrg",
+      "ja": "フルエネルギー"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "24586483",
-    "nameZh": "忍術衝刺",
-    "nameEn": "SneakRun",
-    "nameJp": "シノビダッシュ",
+    "name": {
+      "zh": "忍術衝刺",
+      "en": "SneakRun",
+      "ja": "シノビダッシュ"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "05088930",
-    "nameZh": "解除陷阱",
-    "nameEn": "Untrap",
-    "nameJp": "アントラップ",
+    "name": {
+      "zh": "解除陷阱",
+      "en": "Untrap",
+      "ja": "アントラップ"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "46823480",
-    "nameZh": "解除陷阱",
-    "nameEn": "Untrap",
-    "nameJp": "アントラップ",
+    "name": {
+      "zh": "解除陷阱",
+      "en": "Untrap",
+      "ja": "アントラップ"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "87824510",
-    "nameZh": "敵方搜索",
-    "nameEn": "SubData",
-    "nameJp": "エネミーサーチ",
+    "name": {
+      "zh": "敵方搜索",
+      "en": "SubData",
+      "ja": "エネミーサーチ"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "09234782",
-    "nameZh": "敵方搜索",
-    "nameEn": "SubData",
-    "nameJp": "エネミーサーチ",
+    "name": {
+      "zh": "敵方搜索",
+      "en": "SubData",
+      "ja": "エネミーサーチ"
+    },
     "other": ""
   },
   {
     "category": "副晶片",
     "number": "35331089",
-    "nameZh": "開鎖",
-    "nameEn": "Unlocker",
-    "nameJp": "オープンロック",
+    "name": {
+      "zh": "開鎖",
+      "en": "Unlocker",
+      "ja": "オープンロック"
+    },
     "other": ""
   },
   {
     "category": "程式零件",
     "number": "19878934",
-    "nameZh": "設置沙",
-    "nameEn": "SetSand (Green)",
-    "nameJp": "セットサンド",
+    "name": {
+      "zh": "設置沙",
+      "en": "SetSand (Green)",
+      "ja": "セットサンド"
+    },
     "other": "綠色"
   },
   {
     "category": "程式零件",
     "number": "23415891",
-    "nameZh": "飛行鞋",
-    "nameEn": "AirShoes (White)",
-    "nameJp": "エアシューズ",
+    "name": {
+      "zh": "飛行鞋",
+      "en": "AirShoes (White)",
+      "ja": "エアシューズ"
+    },
     "other": "白色"
   },
   {
     "category": "程式零件",
     "number": "67918452",
-    "nameZh": "快速量表",
-    "nameEn": "FastGauge (Pink)",
-    "nameJp": "クイックゲージ",
+    "name": {
+      "zh": "快速量表",
+      "en": "FastGauge (Pink)",
+      "ja": "クイックゲージ"
+    },
     "other": "粉紅色"
   },
   {
     "category": "程式零件",
     "number": "41465278",
-    "nameZh": "武器等級+1",
-    "nameEn": "WeapLV+1 (White)",
-    "nameJp": "ウエポンLV+1",
+    "name": {
+      "zh": "武器等級+1",
+      "en": "WeapLV+1 (White)",
+      "ja": "ウエポンLV+1"
+    },
     "other": "白色"
   },
   {
     "category": "道具",
     "number": "90690648",
-    "nameZh": "名人護腕",
-    "nameEn": "Famous Wristband",
-    "nameJp": "名人リストバンド",
+    "name": {
+      "zh": "名人護腕",
+      "en": "Famous Wristband",
+      "ja": "名人リストバンド"
+    },
     "other": ""
   },
   {
     "category": "道具",
     "number": "77955025",
-    "nameZh": "白色旋轉",
-    "nameEn": "SpinWhite",
-    "nameJp": "スピンホワイト",
+    "name": {
+      "zh": "白色旋轉",
+      "en": "SpinWhite",
+      "ja": "スピンホワイト"
+    },
     "other": ""
   },
   {
     "category": "道具",
     "number": "72563938",
-    "nameZh": "紅色旋轉",
-    "nameEn": "SpinRed",
-    "nameJp": "スピンレッド",
+    "name": {
+      "zh": "紅色旋轉",
+      "en": "SpinRed",
+      "ja": "スピンレッド"
+    },
     "other": ""
   },
   {
     "category": "道具",
     "number": "11002540",
-    "nameZh": "藍色旋轉",
-    "nameEn": "SpinBlue",
-    "nameJp": "スピンブルー",
+    "name": {
+      "zh": "藍色旋轉",
+      "en": "SpinBlue",
+      "ja": "スピンブルー"
+    },
     "other": ""
   },
   {
     "category": "道具",
     "number": "28274283",
-    "nameZh": "綠色旋轉",
-    "nameEn": "SpinGreen",
-    "nameJp": "スピングリーン",
+    "name": {
+      "zh": "綠色旋轉",
+      "en": "SpinGreen",
+      "ja": "スピングリーン"
+    },
     "other": ""
   }
 ]
