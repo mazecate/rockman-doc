@@ -1,0 +1,25 @@
+{
+  "series": "exe4",
+  "data": [
+    {
+      "id": "001",
+      "title": { "en": "", "zh": "武器變更", "ja": "ウエポンチェンジ" },
+      "description": { "en": "", "zh": "將 B 使用的武器變更為迷你炸彈！", "ja": "" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "",
+      "version": ""
+    },
+    {
+      "id": "002",
+      "title": { "en": "", "zh": "Z光劍", "ja": "" },
+      "description": { "en": "", "zh": "獲得「Z光劍 Z」！\n※每個版本只能載入1次", "ja": "" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "",
+      "image": "",
+      "version": ""
+    }
+  ]
+}

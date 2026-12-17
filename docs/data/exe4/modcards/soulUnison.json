@@ -8,7 +8,7 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/proto_soul.webp",
       "version": "blueMoon"
     },
     {
@@ -18,7 +18,7 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/number_soul.webp",
       "version": "blueMoon"
     },
     {
@@ -28,7 +28,7 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/metal_soul.webp",
       "version": "blueMoon"
     },
     {
@@ -38,7 +38,7 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/junk_soul.webp",
       "version": "blueMoon"
     },
     {
@@ -48,7 +48,7 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/aqua_soul.webp",
       "version": "blueMoon"
     },
     {
@@ -58,8 +58,68 @@
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0E",
-      "image": "",
+      "image": "/images/exe4/ecard/soul-unison/wood_soul.webp",
       "version": "blueMoon"
+    },
+    {
+      "id": "007",
+      "title": { "en": "", "zh": "蘿露之魂", "ja": "ロールソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/roll_soul.webp",
+      "version": "redSun"
+    },
+    {
+      "id": "008",
+      "title": { "en": "", "zh": "氣力之魂", "ja": "ガッツソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/guts_soul.webp",
+      "version": "redSun"
+    },
+    {
+      "id": "009",
+      "title": { "en": "", "zh": "風之魂", "ja": "ウインドソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/wind_soul.webp",
+      "version": "redSun"
+    },
+    {
+      "id": "010",
+      "title": { "en": "", "zh": "搜索之魂", "ja": "サーチソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現搜索之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現搜索之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/search_soul.webp",
+      "version": "redSun"
+    },
+    {
+      "id": "011",
+      "title": { "en": "", "zh": "火之魂", "ja": "ファイアソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現火之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現火之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/fire_soul.webp",
+      "version": "redSun"
+    },
+    {
+      "id": "012",
+      "title": { "en": "", "zh": "雷之魂", "ja": "サンダーソウル" },
+      "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現雷之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現雷之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/thunder_soul.webp",
+      "version": "redSun"
     }
   ]
 }

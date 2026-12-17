@@ -249,83 +249,85 @@ const filteredCards = computed(() => {
     </div>
 
     <!-- 改造卡資料表格 -->
-    <div class="table-wrapper" v-if="filteredCards.length > 0">
-      <table class="modcard-table">
-        <thead>
-          <tr>
-            <th>ID</th>
-            <th>名稱</th>
-            <th>說明</th>
-            <!-- 暫時註解效果欄位（與說明內容相同），日後需要可取消註解：
-            <th>效果</th>
-            -->
-            <th>副作用</th>
-            <th v-if="showMemory">容量</th>
-            <th v-if="showAddress">改造位址</th>
-            <th>版本限定</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr v-for="(card, idx) in filteredCards" :key="card.id ?? idx">
-            <td class="mono-cell">{{ formatText(card.id) }}</td>
-            <td class="title-cell">
-              <ImagePopUp
-                v-if="resolveImageSrc(card.image)"
-                :src="resolveImageSrc(card.image)"
-                :alt="formatText(card.title?.zh || card.title?.ja || card.title?.en || card.id)"
-              >
-                <span class="zh-title">{{ formatText(card.title?.zh) }}</span>
-                <span class="img-hint" title="點擊檢視圖片">🖼️</span>
-              </ImagePopUp>
-              <span v-else class="zh-title">{{ formatText(card.title?.zh) }}</span>
-
-              <!-- <div class="sub-titles" v-if="!isEmpty(card.title?.ja) || !isEmpty(card.title?.en)">
-                <span v-if="!isEmpty(card.title?.ja)">{{ card.title?.ja }}</span>
-                <span v-if="!isEmpty(card.title?.ja) && !isEmpty(card.title?.en)"> / </span>
-                <span v-if="!isEmpty(card.title?.en)">{{ card.title?.en }}</span>
-              </div> -->
-            </td>
-            <td class="text-cell desc-cell">
-              {{ formatText(card.description?.zh || card.description?.ja || card.description?.en) }}
-            </td>
-            <!-- 暫時註解效果欄位資料：
-            <td class="text-cell">
-              {{
-                formatText(
-                  typeof card.effect === 'string'
-                    ? card.effect
-                    : (card.effect?.zh || card.effect?.ja || card.effect?.en)
-                )
-              }}
-            </td>
-            -->
-            <td class="text-cell">
-              {{
-                formatText(
-                  typeof card.side_effect === 'string'
-                    ? card.side_effect
-                    : (card.side_effect?.zh || card.side_effect?.ja || card.side_effect?.en)
-                )
-              }}
-            </td>
-            <td v-if="showMemory" class="mono-cell">{{ formatMemory(card.memory) }}</td>
-            <td v-if="showAddress" class="mono-cell">{{ formatText(card.address) }}</td>
-            <td>
-              <template v-if="!isEmpty(card.version)">
-                <span
-                  v-for="(meta, mIdx) in [getVersionMeta(card.version)]"
-                  :key="mIdx"
-                  :class="['version-badge', `version-${meta.key}`]"
+    <div class="table-scroll-wrapper" v-if="filteredCards.length > 0">
+      <div class="table-wrapper">
+        <table class="modcard-table">
+          <thead>
+            <tr>
+              <th>ID</th>
+              <th>名稱</th>
+              <th>說明</th>
+              <!-- 暫時註解效果欄位（與說明內容相同），日後需要可取消註解：
+              <th>效果</th>
+              -->
+              <th>副作用</th>
+              <th v-if="showMemory">容量</th>
+              <th v-if="showAddress">改造位址</th>
+              <th>版本限定</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr v-for="(card, idx) in filteredCards" :key="card.id ?? idx">
+              <td class="mono-cell">{{ formatText(card.id) }}</td>
+              <td class="title-cell">
+                <ImagePopUp
+                  v-if="resolveImageSrc(card.image)"
+                  :src="resolveImageSrc(card.image)"
+                  :alt="formatText(card.title?.zh || card.title?.ja || card.title?.en || card.id)"
                 >
-                  <span class="version-icon">{{ meta.icon }}</span>
-                  {{ meta.label }}
-                </span>
-              </template>
-              <span v-else>-</span>
-            </td>
-          </tr>
-        </tbody>
-      </table>
+                  <span class="img-hint" title="點擊檢視圖片">🖼️</span>&nbsp;
+                  <span class="zh-title">{{ formatText(card.title?.zh) }}</span>
+                </ImagePopUp>
+                <span v-else class="zh-title">{{ formatText(card.title?.zh) }}</span>
+
+                <!-- <div class="sub-titles" v-if="!isEmpty(card.title?.ja) || !isEmpty(card.title?.en)">
+                  <span v-if="!isEmpty(card.title?.ja)">{{ card.title?.ja }}</span>
+                  <span v-if="!isEmpty(card.title?.ja) && !isEmpty(card.title?.en)"> / </span>
+                  <span v-if="!isEmpty(card.title?.en)">{{ card.title?.en }}</span>
+                </div> -->
+              </td>
+              <td class="text-cell desc-cell">
+                {{ formatText(card.description?.zh || card.description?.ja || card.description?.en) }}
+              </td>
+              <!-- 暫時註解效果欄位資料：
+              <td class="text-cell">
+                {{
+                  formatText(
+                    typeof card.effect === 'string'
+                      ? card.effect
+                      : (card.effect?.zh || card.effect?.ja || card.effect?.en)
+                  )
+                }}
+              </td>
+              -->
+              <td class="text-cell">
+                {{
+                  formatText(
+                    typeof card.side_effect === 'string'
+                      ? card.side_effect
+                      : (card.side_effect?.zh || card.side_effect?.ja || card.side_effect?.en)
+                  )
+                }}
+              </td>
+              <td v-if="showMemory" class="mono-cell">{{ formatMemory(card.memory) }}</td>
+              <td v-if="showAddress" class="mono-cell">{{ formatText(card.address) }}</td>
+              <td>
+                <template v-if="!isEmpty(card.version)">
+                  <span
+                    v-for="(meta, mIdx) in [getVersionMeta(card.version)]"
+                    :key="mIdx"
+                    :class="['version-badge', `version-${meta.key}`]"
+                  >
+                    <span class="version-icon">{{ meta.icon }}</span>
+                    {{ meta.label }}
+                  </span>
+                </template>
+                <span v-else>-</span>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
     </div>
 
     <div v-else class="no-result">
@@ -420,6 +422,26 @@ const filteredCards = computed(() => {
   color: var(--vp-c-text-2);
   margin-bottom: 12px;
   padding-left: 4px;
+}
+
+.table-scroll-wrapper {
+  position: relative;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+@media (max-width: 767px) {
+  .table-scroll-wrapper::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: 20px;
+    height: 100%;
+    pointer-events: none;
+    z-index: 2;
+    box-shadow: inset -15px 0 15px -10px rgba(176, 161, 161, 0.15);
+  }
 }
 
 .table-wrapper {
