@@ -54,6 +54,32 @@
       "compressionCommand": ""
     },
     {
+      "id": 2,
+      "name": {
+        "zh": "攻擊+1",
+        "en": "Attack +1",
+        "ja": "アタック+1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "豪華客船的電腦 4",
+        "en": "Ship Computer 4",
+        "ja": "ごうかきゃくせんの電脳 4"
+      },
+      "effect": {
+        "zh": "洛克砲攻擊力上升1！",
+        "en": "Increases Buster Attack by 1!",
+        "ja": "ロックバスターの攻撃力が1アップ！"
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": "/images/exe5/programs/parts_06.png",
+      "compressionCommand": ""
+    },
+    {
       "id": 3,
       "name": {
         "zh": "連射+1",
@@ -134,6 +160,32 @@
     {
       "id": 6,
       "name": {
+        "zh": "HP+50",
+        "en": "HP+50",
+        "ja": "HP+50"
+      },
+      "color": {
+        "zh": "粉紅色",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "網路對戰機器的電腦",
+        "en": "NetBattle Machine Comp",
+        "ja": "ネットバトルマシンの電脳"
+      },
+      "effect": {
+        "zh": "最大HP增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
+      "programImage": "/images/exe5/programs/hp_plus_pink.png",
+      "obtainImage": "/images/exe5/parts/parts_07.webp",
+      "compressionCommand": ""
+    },
+    {
+      "id": 6,
+      "name": {
         "zh": "HP+100",
         "en": "HP+100",
         "ja": "HP+100"
@@ -170,7 +222,7 @@
         "ja": "青"
       },
       "method": {
-        "zh": "科學省區域1",
+        "zh": "科學省區域 1",
         "en": "SciLab Area 1",
         "ja": "科学省エリア 1"
       },
@@ -208,6 +260,58 @@
       "programImage": "/images/exe5/programs/shield.png",
       "obtainImage": "/images/exe5/parts/parts_05.webp",
       "compressionCommand": ""
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "電池模式",
+        "en": "Battery Mode",
+        "ja": "バッテリーモード"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "空調裝置的電腦",
+        "en": "Air Conditioner Comp",
+        "ja": "くうちょうそうちの電脳"
+      },
+      "effect": {
+        "zh": "以電池狀態讓電屬性病毒自動靠近",
+        "en": "Acts like a battery to attract Elec viruses",
+        "ja": "電池状態になり電属性ウイルスを近づけさせる"
+      },
+      "programImage": "/images/exe5/programs/battery.png",
+      "obtainImage": "/images/exe5/parts/parts_08.webp",
+      "compressionCommand": "AABRABRLLR"
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "MEGA資料1",
+        "en": "Mega Folder 1",
+        "ja": "メガフォルダ 1"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "科學省區域 4",
+        "en": "SciLab Area 4",
+        "ja": "科学省エリア 4"
+      },
+      "effect": {
+        "zh": "資料夾可放入的MEGA晶片枚數+1",
+        "en": "+1 Mega chip capacity in folder",
+        "ja": "フォルダに入れられるメガチップ枚数+1"
+      },
+      "programImage": "/images/exe5/programs/mega_folder.png",
+      "obtainImage": "/images/exe5/parts/parts_09.webp",
+      "compressionCommand": "BBABBRRLAR"
     }
   ]
 }

@@ -26,5 +26,9 @@
 
 	{ "type": "reg", "name": "常規強化", "method": "與自動販售機旁邊的垃圾箱對話", "location": "科學省大廳", "value": 1, "locationImage": "/images/exe5/powerup/reg_07.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "松鼠的電腦13", "value": 1, "locationImage": "/images/exe5/powerup/reg_08.webp" },
-	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "起重機的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_09.webp" }
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "起重機的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_09.webp" },
+
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "安多區域1", "value": 2, "locationImage": "/images/exe5/powerup/reg_10.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "螺旋槳的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_11.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "豪華客船電腦2", "value": 3, "locationImage": "/images/exe5/powerup/reg_12.webp" }
 ]

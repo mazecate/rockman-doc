@@ -67,9 +67,9 @@
       },
       "element": "火",
       "damage": 100,
-      "codes": [],
+      "codes": ["F"],
       "memory": "99 MB",
-      "drops": [],
+      "drops": ["在豪華客船乘船處使用3000 Zenny向大姐姐購買"],
       "rarity": 5,
       "description": {
         "zh": "流星雨會瞄準敵方落下吧",
@@ -181,9 +181,9 @@
       },
       "element": "木",
       "damage": 400,
-      "codes": [],
+      "codes": ["W"],
       "memory": "99 MB",
-      "drops": [],
+      "drops": ["豪華客船乘船處的猜謎大師"],
       "rarity": 5,
       "description": {
         "zh": "從背後襲擊鬆懈下來的敵人吧",

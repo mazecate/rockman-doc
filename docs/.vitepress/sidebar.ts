@@ -12,7 +12,7 @@ const VERSION_NAME_MAP: Record<string, string> = {
   redSun: '☀️ 紅太陽',
   blueMoon: '🌙 藍月亮',
   teamBlues: '🔵 布魯士版',
-  teamColonel: '🟠 卡尼路版',
+  teamColonel: '🟠 卡尼爾版',
   gregar: '🔥 庫雷卡版',
   falzar: '⚡ 法爾沙版',
 };
@@ -164,7 +164,8 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     ta = false,
     bugfrags = false,
     roundGuide = false,
-    freeTournament = false
+    freeTournament = false,
+    liberationMission = false
   } = config;
 
   const items: SidebarItem[] = [];
@@ -219,6 +220,11 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     } else {
       items.push({ text: menuTitle, link: `${folderPath}/style-change` });
     }
+  }
+  
+  // exe5 解放任務
+  if (typeof liberationMission === 'string') { 
+    items.push({ text: '解放任務', link: liberationMission });
   }
 
   // modCards
@@ -344,6 +350,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           intro: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/5',
           programs: true
         },
+        liberationMission: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/4',
         styleChange: 'https://game.capcom.com/manual/REXEAC/vol2/zh-hant/switch/page/2/3',
         chips: {
           standard: true,

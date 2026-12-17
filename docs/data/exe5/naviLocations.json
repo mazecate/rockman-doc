@@ -7,12 +7,12 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "秋原區域 3",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "ACDC Area 3",
+        "locationJp": "秋原エリア3",
         "isRandom": false,
-        "note": "第2話入隊後，主線或解放任務劇情中對戰"
+        "note": "第1章頭目"
       },
       {
         "versionType": "V2",
@@ -60,12 +60,12 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "秋原區域 3",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "ACDC Area 3",
+        "locationJp": "秋原エリア3",
         "isRandom": false,
-        "note": "第2話入隊後，主線或解放任務劇情中對戰"
+        "note": "第1章頭目"
       },
       {
         "versionType": "V2",
@@ -113,21 +113,21 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "鑽岩機的電腦4",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "Drill Computer 4",
+        "locationJp": "さくがんきの電脳4",
         "isRandom": false,
-        "note": "第2話入隊事件對話戰鬥"
+        "note": "第2章頭目"
       },
       {
         "versionType": "V2",
-        "location": "奧蘭島區域 1",
+        "location": "歐蘭島區域 1",
         "locationImage": "",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "通過解放任務2後，於解放入口前出現戰鬥資料"
+        "note": "解放任務2之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
@@ -166,21 +166,21 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "鑽岩機的電腦4",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "Drill Computer 4",
+        "locationJp": "さくがんきの電脳4",
         "isRandom": false,
-        "note": "第2話入隊事件對話戰鬥"
+        "note": "第2章頭目"
       },
       {
         "versionType": "V2",
-        "location": "奧蘭島區域 1",
+        "location": "歐蘭島區域 1",
         "locationImage": "",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "通過解放任務2後，於解放入口前出現戰鬥資料"
+        "note": "解放任務2之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
@@ -219,12 +219,12 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "科學省區域 2",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "SciLab Area 2",
+        "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "第3話入隊事件對話戰鬥"
+        "note": "第3章頭目"
       },
       {
         "versionType": "V2",
@@ -233,7 +233,7 @@
         "locationEn": "SciLab Area 2",
         "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "通過解放任務3後，於解放入口前出現戰鬥資料"
+        "note": "解放任務3之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
@@ -272,12 +272,12 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "科學省區域 2",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "SciLab Area 2",
+        "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "第3話入隊事件對話戰鬥"
+        "note": "第3章頭目"
       },
       {
         "versionType": "V2",
@@ -286,7 +286,7 @@
         "locationEn": "SciLab Area 2",
         "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "通過解放任務3後，於解放入口前出現戰鬥資料"
+        "note": "解放任務3之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
@@ -318,28 +318,28 @@
     ]
   },
   {
-    "name": "汽油人",
+    "name": "燒夷彈人",
     "nameEn": "NapalmMan",
     "nameJp": "ナパームマン",
     "gameVersion": "布魯斯隊",
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "豪華客輪的電腦4",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "Ship Computer 4",
+        "locationJp": "ごうかきゃくせんの電脳4",
         "isRandom": false,
-        "note": "第4話入隊事件對話戰鬥"
+        "note": "第4章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 1",
+        "location": "安多區域 1",
         "locationImage": "",
         "locationEn": "End Area 1",
         "locationJp": "エンドエリア1",
         "isRandom": false,
-        "note": "通過解放任務4後，於解放入口前出現戰鬥資料"
+        "note": "解放任務4之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
@@ -371,28 +371,28 @@
     ]
   },
   {
-    "name": "鉞人",
+    "name": "戰斧人",
     "nameEn": "TomahawkMan",
     "nameJp": "トマホークマン",
     "gameVersion": "卡尼爾隊",
     "locations": [
       {
         "versionType": "V1",
-        "location": "主線劇情",
+        "location": "豪華客輪的電腦4",
         "locationImage": "",
-        "locationEn": "Main Story",
-        "locationJp": "メインストーリー",
+        "locationEn": "Ship Computer 4",
+        "locationJp": "ごうかきゃくせんの電脳4",
         "isRandom": false,
-        "note": "第4話入隊事件對話戰鬥"
+        "note": "第4章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 1",
+        "location": "安多區域 1",
         "locationImage": "",
         "locationEn": "End Area 1",
         "locationJp": "エンドエリア1",
         "isRandom": false,
-        "note": "通過解放任務4後，於解放入口前出現戰鬥資料"
+        "note": "解放任務4之後，於解放入口前出現"
       },
       {
         "versionType": "V3",

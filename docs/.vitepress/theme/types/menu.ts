@@ -60,4 +60,5 @@ export interface MenuConfig {
   bugfrags?: boolean; // exe2 bugfrags
   roundGuide?: boolean; // exe4 周目回注意事項
   freeTournament?: boolean; // exe4 日暮屋自由淘汰賽
+  liberationMission?: boolean | string; // exe5 解放任務
 }
