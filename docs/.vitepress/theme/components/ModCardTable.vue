@@ -155,8 +155,7 @@ const resolveImageSrc = (src: string | null | undefined): string => {
   if (isEmpty(src)) return ''
   const raw = String(src).trim()
   if (/^https?:\/\//i.test(raw)) return raw
-  const normalized = raw.startsWith('/') ? raw : `/${raw}`
-  return withBase(normalized)
+  return raw.startsWith('/') ? raw : `/${raw}`
 }
 
 const filteredCards = computed(() => {
