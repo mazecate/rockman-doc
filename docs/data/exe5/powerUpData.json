@@ -30,5 +30,9 @@
 
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "安多區域1", "value": 2, "locationImage": "/images/exe5/powerup/reg_10.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "螺旋槳的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_11.webp" },
-	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "豪華客船電腦2", "value": 3, "locationImage": "/images/exe5/powerup/reg_12.webp" }
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "豪華客船電腦2", "value": 3, "locationImage": "/images/exe5/powerup/reg_12.webp" },
+
+	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦3", "locationImage": "/images/exe5/powerup/side_mem_01.webp" },
+	
+	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦4", "locationImage": "/images/exe5/powerup/expand_mem_01.webp"  }
 ]
