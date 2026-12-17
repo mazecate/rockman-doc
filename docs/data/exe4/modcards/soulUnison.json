@@ -2,67 +2,7 @@
   "series": "exe4",
   "data": [
     {
-      "id": "001",
-      "title": { "en": "", "zh": "布魯斯之魂", "ja": "ブルースソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/proto_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "002",
-      "title": { "en": "", "zh": "數字之魂", "ja": "ナンバーソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/number_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "003",
-      "title": { "en": "", "zh": "金屬之魂", "ja": "メタルソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/metal_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "004",
-      "title": { "en": "", "zh": "廢鐵之魂", "ja": "ジャンクソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/junk_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "005",
-      "title": { "en": "", "zh": "水之魂", "ja": "アクアソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/aqua_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "006",
-      "title": { "en": "", "zh": "木之魂", "ja": "ウッドソウル" },
-      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
-      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
-      "address": "0E",
-      "image": "/images/exe4/ecard/soul-unison/wood_soul.webp",
-      "version": "blueMoon"
-    },
-    {
-      "id": "007",
+      "id": "134-G001",
       "title": { "en": "", "zh": "蘿露之魂", "ja": "ロールソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
@@ -72,7 +12,7 @@
       "version": "redSun"
     },
     {
-      "id": "008",
+      "id": "134-G002",
       "title": { "en": "", "zh": "氣力之魂", "ja": "ガッツソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
@@ -82,7 +22,7 @@
       "version": "redSun"
     },
     {
-      "id": "009",
+      "id": "134-G003",
       "title": { "en": "", "zh": "風之魂", "ja": "ウインドソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
@@ -92,7 +32,7 @@
       "version": "redSun"
     },
     {
-      "id": "010",
+      "id": "134-G004",
       "title": { "en": "", "zh": "搜索之魂", "ja": "サーチソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現搜索之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現搜索之魂的狀態！", "ja": "" },
@@ -102,7 +42,7 @@
       "version": "redSun"
     },
     {
-      "id": "011",
+      "id": "134-G005",
       "title": { "en": "", "zh": "火之魂", "ja": "ファイアソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現火之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現火之魂的狀態！", "ja": "" },
@@ -112,7 +52,7 @@
       "version": "redSun"
     },
     {
-      "id": "012",
+      "id": "134-G006",
       "title": { "en": "", "zh": "雷之魂", "ja": "サンダーソウル" },
       "description": { "en": "", "zh": "【REDSUN專用】\n持續呈現雷之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【REDSUN專用】\n持續呈現雷之魂的狀態！", "ja": "" },
@@ -120,6 +60,66 @@
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/thunder_soul.webp",
       "version": "redSun"
+    },
+    {
+      "id": "134-G007",
+      "title": { "en": "", "zh": "布魯斯之魂", "ja": "ブルースソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/proto_soul.webp",
+      "version": "blueMoon"
+    },
+    {
+      "id": "134-G008",
+      "title": { "en": "", "zh": "數字之魂", "ja": "ナンバーソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/number_soul.webp",
+      "version": "blueMoon"
+    },
+    {
+      "id": "134-G009",
+      "title": { "en": "", "zh": "金屬之魂", "ja": "メタルソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/metal_soul.webp",
+      "version": "blueMoon"
+    },
+    {
+      "id": "134-G010",
+      "title": { "en": "", "zh": "廢鐵之魂", "ja": "ジャンクソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/junk_soul.webp",
+      "version": "blueMoon"
+    },
+    {
+      "id": "134-G011",
+      "title": { "en": "", "zh": "水之魂", "ja": "アクアソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/aqua_soul.webp",
+      "version": "blueMoon"
+    },
+    {
+      "id": "134-G012",
+      "title": { "en": "", "zh": "木之魂", "ja": "ウッドソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/soul-unison/wood_soul.webp",
+      "version": "blueMoon"
     }
   ]
 }

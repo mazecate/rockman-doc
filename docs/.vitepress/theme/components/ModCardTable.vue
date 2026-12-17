@@ -156,11 +156,6 @@ const resolveImageSrc = (src: string | null | undefined): string => {
   const raw = String(src).trim()
   if (/^https?:\/\//i.test(raw)) return raw
   const normalized = raw.startsWith('/') ? raw : `/${raw}`
-  const base = withBase('/')
-  const cleanBase = base.endsWith('/') ? base.slice(0, -1) : base
-  if (cleanBase && normalized.startsWith(`${cleanBase}/`)) {
-    return normalized
-  }
   return withBase(normalized)
 }
 
