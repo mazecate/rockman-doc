@@ -24,6 +24,7 @@ import MysteryTable from './components/MysteryTable.vue'
 import NaviCustCodeTable from './components/NaviCustCodeTable.vue'
 import ErrorCodeTable from './components/ErrorCodeTable.vue'
 import Exe3StyleCounter from './components/Exe3StyleCounter.vue'
+import ModCardTable from './components/ModCardTable.vue'
 import './custom.css'
 
 export default {
@@ -53,5 +54,6 @@ export default {
     app.component('NaviCustCodeTable', NaviCustCodeTable)
     app.component('ErrorCodeTable', ErrorCodeTable)
     app.component('Exe3StyleCounter', Exe3StyleCounter)
+    app.component('ModCardTable', ModCardTable)
   }
 } satisfies Theme

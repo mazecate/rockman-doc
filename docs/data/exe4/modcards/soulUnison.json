@@ -1,0 +1,65 @@
+{
+  "series": "exe4",
+  "data": [
+    {
+      "id": "001",
+      "title": { "en": "", "zh": "布魯斯之魂", "ja": "ブルースソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    },
+    {
+      "id": "002",
+      "title": { "en": "", "zh": "數字之魂", "ja": "ナンバーソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    },
+    {
+      "id": "003",
+      "title": { "en": "", "zh": "金屬之魂", "ja": "メタルソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    },
+    {
+      "id": "004",
+      "title": { "en": "", "zh": "廢鐵之魂", "ja": "ジャンクソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    },
+    {
+      "id": "005",
+      "title": { "en": "", "zh": "水之魂", "ja": "アクアソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    },
+    {
+      "id": "006",
+      "title": { "en": "", "zh": "木之魂", "ja": "ウッドソウル" },
+      "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
+      "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "",
+      "version": "blueMoon"
+    }
+  ]
+}
