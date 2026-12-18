@@ -105,9 +105,9 @@
       },
       "element": "回復",
       "damage": null,
-      "codes": [],
+      "codes": ["H"],
       "memory": "99 MB",
-      "drops": [],
+      "drops": ["安多區域2"],
       "rarity": 5,
       "description": {
         "zh": "有著驚人的回復效果・・・",

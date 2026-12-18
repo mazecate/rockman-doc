@@ -15,6 +15,12 @@
 
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "松鼠的電腦8", "locationImage": "/images/exe5/powerup/hp_09.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "科學省區域2", "locationImage": "/images/exe5/powerup/hp_10.webp" },
+
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "伺服器的電腦", "locationImage": "/images/exe5/powerup/hp_11.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "安多區域3", "locationImage": "/images/exe5/powerup/hp_12.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "展示台的電腦", "locationImage": "/images/exe5/powerup/hp_13.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "豪華客船的電腦2", "locationImage": "/images/exe5/powerup/hp_14.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "刀的電腦", "locationImage": "/images/exe5/powerup/hp_15.webp" },
 	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },
@@ -32,7 +38,13 @@
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "螺旋槳的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_11.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "豪華客船電腦2", "value": 3, "locationImage": "/images/exe5/powerup/reg_12.webp" },
 
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "酒櫃的電腦", "value": 3, "locationImage": "/images/exe5/powerup/reg_13.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "頭盔的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_14.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "安多市城堡菊之間左邊的鎧甲", "value": 1, "locationImage": "/images/exe5/powerup/reg_15.webp" },
+
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦3", "locationImage": "/images/exe5/powerup/side_mem_01.webp" },
+	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "引擎的電腦", "locationImage": "/images/exe5/powerup/side_mem_02.webp" },
+	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "安多市城堡入口的接待櫃台", "locationImage": "/images/exe5/powerup/side_mem_03.webp" },
 	
 	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦4", "locationImage": "/images/exe5/powerup/expand_mem_01.webp"  }
 ]
