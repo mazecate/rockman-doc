@@ -121,7 +121,7 @@ function getModCardsMenuItems(folderPath: string, config: boolean | ModCardsSubm
         part4: true,
         soulUnison: true,
         characterCard: true,
-        commChip: true,
+        activityChip: true,
         specialCard: true,
         eventCard: true,
         itemCard: true,
@@ -135,7 +135,7 @@ function getModCardsMenuItems(folderPath: string, config: boolean | ModCardsSubm
   if (subConfig.part4)      subItems.push({ text: '改造卡: Part 4', link: `${folderPath}/mod-cards/part4` });
   if (subConfig.soulUnison) subItems.push({ text: '改造卡: 靈魂共鳴', link: `${folderPath}/mod-cards/soul-unison` });
   if (subConfig.characterCard)  subItems.push({ text: '角色卡', link: `${folderPath}/mod-cards/character-card` });
-  if (subConfig.commChip)   subItems.push({ text: '通訊晶片', link: `${folderPath}/mod-cards/comm-chip` });
+  if (subConfig.activityChip)   subItems.push({ text: '通訊晶片', link: `${folderPath}/mod-cards/activity-chip` });
   if (subConfig.specialCard)    subItems.push({ text: '特別卡', link: `${folderPath}/mod-cards/special-card` });
   if (subConfig.eventCard)      subItems.push({ text: '事件卡', link: `${folderPath}/mod-cards/event-card` });
   if (subConfig.itemCard)   subItems.push({ text: '道具卡', link: `${folderPath}/mod-cards/item-card` });
@@ -150,7 +150,7 @@ function getSubMenuItems(folderPath: string, config: MenuConfig = {}): SidebarIt
     trader = true,
     naviloc = true,
     navicust = false,
-    modcards = false,
+    modcards = true,
     styleChange = false,
     pa = true,
     chips = true,
@@ -272,7 +272,13 @@ export const sidebar: DefaultTheme.Sidebar = {
     {
       text: '洛克人 EXE 1',
       collapsed: true,
-      items: getSubMenuItems('/exe/exe1', { trader: false, chips: true })
+      items: getSubMenuItems('/exe/exe1', {
+        trader: false,
+        chips: true,
+        modcards: {
+          activityChip: true,
+        }
+      })
     },
     {
       text: '洛克人 EXE 2',
@@ -281,7 +287,10 @@ export const sidebar: DefaultTheme.Sidebar = {
         styleChange: 'https://game.capcom.com/manual/REXEAC/vol1/zh-hant/switch/page/2/3',
         trader: false,
         chips: true, 
-        bugfrags: true
+        bugfrags: true,
+        modcards: {
+          activityChip: true,
+        }
       })
     },
     {
@@ -308,6 +317,9 @@ export const sidebar: DefaultTheme.Sidebar = {
             white: { giga: true },
             black: { giga: true }
           }
+        },
+        modcards: {
+          activityChip: true,
         }
       })
     },
@@ -337,7 +349,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           part3: true,
           part4: true,
           soulUnison: true,
-          commChip: true,
+          activityChip: true,
           specialCard: true
         }
       })
@@ -364,7 +376,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           part1: true,
           part2: true,
           itemCard: true,
-          commChip: true,
+          activityChip: true,
           specialCard: true
         }
       })
