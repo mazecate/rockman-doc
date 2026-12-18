@@ -1,0 +1,472 @@
+[
+  {
+    "category": "戰鬥晶片",
+    "number": "05068930",
+    "name": {
+      "zh": "領行員徵用",
+      "en": "Navi Scout",
+      "ja": "ナビスカウト"
+    },
+    "other": "V"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "07765623",
+    "name": {
+      "zh": "改裝電擊3",
+      "en": "Custom Volt 3",
+      "ja": "カスタムボルト3"
+    },
+    "other": "G"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "10133670",
+    "name": {
+      "zh": "迷惑森林",
+      "en": "Anti Wood",
+      "ja": "マヨイノモリ"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "10386794",
+    "name": {
+      "zh": "空手奪白刃",
+      "en": "Anti Sword",
+      "ja": "シラハドリ"
+    },
+    "other": "R"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "18746897",
+    "name": {
+      "zh": "回復300",
+      "en": "Recovery 300",
+      "ja": "リカバリー300"
+    },
+    "other": "Y"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "25465278",
+    "name": {
+      "zh": "大洪水",
+      "en": "Anti Water",
+      "ja": "ダイコウズイ"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "35321321",
+    "name": {
+      "zh": "太陽槍3",
+      "en": "Gun del Sol 3",
+      "ja": "ガンデルソル3"
+    },
+    "other": "O"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "35607360",
+    "name": {
+      "zh": "避雷針",
+      "en": "Anti Elec",
+      "ja": "ヒライシン"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "44213168",
+    "name": {
+      "zh": "劣質藥品",
+      "en": "Bad Medicine",
+      "ja": "バッドメディスン"
+    },
+    "other": "P"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "48958798",
+    "name": {
+      "zh": "噪音風暴",
+      "en": "Noise Storm",
+      "ja": "ノイズストーム"
+    },
+    "other": "S"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "50364410",
+    "name": {
+      "zh": "BUG修正",
+      "en": "Bug Fix",
+      "ja": "バグシュウセイ"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "52052687",
+    "name": {
+      "zh": "死鬥3",
+      "en": "Death Match 3",
+      "ja": "デスマッチ3"
+    },
+    "other": "V"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "68799876",
+    "name": {
+      "zh": "黑暗隱身",
+      "en": "Dark Invis",
+      "ja": "ダークインビジ"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "68942679",
+    "name": {
+      "zh": "偷竊復仇",
+      "en": "Steal Revenge",
+      "ja": "スチールリベンジ"
+    },
+    "other": "P"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "73877466",
+    "name": {
+      "zh": "嚴禁煙火",
+      "en": "Anti Fire",
+      "ja": "カキゲンキン"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "83143652",
+    "name": {
+      "zh": "快速量表",
+      "en": "Quick Gauge",
+      "ja": "クイックゲージ"
+    },
+    "other": "*"
+  },
+  {
+    "category": "戰鬥晶片",
+    "number": "91098051",
+    "name": {
+      "zh": "強戈SP",
+      "en": "Django SP",
+      "ja": "ジャンゴSP"
+    },
+    "other": "D"
+  },
+  {
+    "category": "副晶片",
+    "number": "00798216",
+    "name": {
+      "zh": "解除陷阱",
+      "en": "Untrap",
+      "ja": "アントラップ"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "12118790",
+    "name": {
+      "zh": "全滿能源",
+      "en": "Full Energy",
+      "ja": "フルエネルギー"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "28706568",
+    "name": {
+      "zh": "開鎖",
+      "en": "Unlocker",
+      "ja": "オープンロック"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "29789661",
+    "name": {
+      "zh": "敵方搜索",
+      "en": "Lock Enemy",
+      "ja": "エネミーサーチ"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "64664560",
+    "name": {
+      "zh": "開鎖",
+      "en": "Unlocker",
+      "ja": "オープンロック"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "64892292",
+    "name": {
+      "zh": "忍術衝刺",
+      "en": "Sneak Run",
+      "ja": "シノビダッシュ"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "73978713",
+    "name": {
+      "zh": "開鎖",
+      "en": "Unlocker",
+      "ja": "オープンロック"
+    },
+    "other": ""
+  },
+  {
+    "category": "副晶片",
+    "number": "90914896",
+    "name": {
+      "zh": "全滿能源",
+      "en": "Full Energy",
+      "ja": "フルエネルギー"
+    },
+    "other": ""
+  },
+  {
+    "category": "程式零件",
+    "number": "03419893",
+    "name": {
+      "zh": "HP+400",
+      "en": "HP+400",
+      "ja": "HP+400"
+    },
+    "other": "粉"
+  },
+  {
+    "category": "程式零件",
+    "number": "09609807",
+    "name": {
+      "zh": "萊西支援",
+      "en": "Rush Support",
+      "ja": "ラッシュサポート"
+    },
+    "other": "黃"
+  },
+  {
+    "category": "程式零件",
+    "number": "13926561",
+    "name": {
+      "zh": "HP+300",
+      "en": "HP+300",
+      "ja": "HP+300"
+    },
+    "other": "白"
+  },
+  {
+    "category": "程式零件",
+    "number": "15595587",
+    "name": {
+      "zh": "改裝2",
+      "en": "Custom 2",
+      "ja": "カスタム2"
+    },
+    "other": "藍"
+  },
+  {
+    "category": "程式零件",
+    "number": "28256341",
+    "name": {
+      "zh": "靈魂時間+1",
+      "en": "Soul Time+1",
+      "ja": "ソウルタイム+1"
+    },
+    "other": "黃"
+  },
+  {
+    "category": "程式零件",
+    "number": "30112002",
+    "name": {
+      "zh": "身體套組",
+      "en": "Body Pack",
+      "ja": "ボディパック"
+    },
+    "other": "綠"
+  },
+  {
+    "category": "程式零件",
+    "number": "31084443",
+    "name": {
+      "zh": "HP+50",
+      "en": "HP+50",
+      "ja": "HP+50"
+    },
+    "other": "黃"
+  },
+  {
+    "category": "程式零件",
+    "number": "36695497",
+    "name": {
+      "zh": "連射MAX",
+      "en": "Rapid MAX",
+      "ja": "ラピッドMAX"
+    },
+    "other": "粉"
+  },
+  {
+    "category": "程式零件",
+    "number": "45654128",
+    "name": {
+      "zh": "HP+400",
+      "en": "HP+400",
+      "ja": "HP+400"
+    },
+    "other": "黃"
+  },
+  {
+    "category": "程式零件",
+    "number": "48785625",
+    "name": {
+      "zh": "HP+300",
+      "en": "HP+300",
+      "ja": "HP+300"
+    },
+    "other": "粉"
+  },
+  {
+    "category": "程式零件",
+    "number": "50906652",
+    "name": {
+      "zh": "HP+500",
+      "en": "HP+500",
+      "ja": "HP+500"
+    },
+    "other": "粉"
+  },
+  {
+    "category": "程式零件",
+    "number": "54288793",
+    "name": {
+      "zh": "探戈支援",
+      "en": "Tango Support",
+      "ja": "タンゴサポート"
+    },
+    "other": "綠"
+  },
+  {
+    "category": "程式零件",
+    "number": "63231870",
+    "name": {
+      "zh": "攻擊MAX",
+      "en": "Attack MAX",
+      "ja": "アタックMAX"
+    },
+    "other": "黃"
+  },
+  {
+    "category": "程式零件",
+    "number": "72846472",
+    "name": {
+      "zh": "HP+500",
+      "en": "HP+500",
+      "ja": "HP+500"
+    },
+    "other": "白"
+  },
+  {
+    "category": "程式零件",
+    "number": "79877132",
+    "name": {
+      "zh": "比特支援",
+      "en": "Beat Support",
+      "ja": "ビートサポート"
+    },
+    "other": "藍"
+  },
+  {
+    "category": "程式零件",
+    "number": "80246758",
+    "name": {
+      "zh": "子彈套組",
+      "en": "Buster Pack",
+      "ja": "バスターパック"
+    },
+    "other": "藍"
+  },
+  {
+    "category": "程式零件",
+    "number": "87412146",
+    "name": {
+      "zh": "集氣MAX",
+      "en": "Charge MAX",
+      "ja": "チャージMAX"
+    },
+    "other": "白"
+  },
+  {
+    "category": "程式零件",
+    "number": "90630807",
+    "name": {
+      "zh": "HP+200",
+      "en": "HP+200",
+      "ja": "HP+200"
+    },
+    "other": "粉"
+  },
+  {
+    "category": "程式零件",
+    "number": "97513648",
+    "name": {
+      "zh": "MEGA資料2",
+      "en": "Mega Folder 2",
+      "ja": "メガフォルダ2"
+    },
+    "other": "綠"
+  },
+  {
+    "category": "道具",
+    "number": "12541883",
+    "name": {
+      "zh": "藍色旋轉",
+      "en": "Spin Blue",
+      "ja": "スピンブルー"
+    },
+    "other": ""
+  },
+  {
+    "category": "道具",
+    "number": "30356451",
+    "name": {
+      "zh": "紅色旋轉",
+      "en": "Spin Red",
+      "ja": "スピンレッド"
+    },
+    "other": ""
+  },
+  {
+    "category": "道具",
+    "number": "78987728",
+    "name": {
+      "zh": "綠色旋轉",
+      "en": "Spin Green",
+      "ja": "スピングリーン"
+    },
+    "other": ""
+  }
+]

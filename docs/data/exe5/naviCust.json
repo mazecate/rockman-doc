@@ -19,9 +19,9 @@
         "ja": "ナビカス入手と同時"
       },
       "effect": {
-        "zh": "即使受到致死量的攻擊會硬是以 HP 1 撐住！",
-        "en": "Survives fatal damage with 1 HP!",
-        "ja": "致死量のダメージを受けてもHP1で踏ん張る！"
+        "zh": "受到致命傷害時也會以 HP 1 的狀態活下來！",
+        "en": "",
+        "ja": ""
       },
       "programImage": "/images/exe5/programs/xxxxx.png",
       "obtainImage": null,
@@ -45,7 +45,7 @@
         "ja": "ナビカス入手と同時"
       },
       "effect": {
-        "zh": "洛克砲攻擊力上升1！",
+        "zh": "洛克砲的攻擊力提升1！",
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
@@ -71,7 +71,7 @@
         "ja": "ごうかきゃくせんの電脳 4"
       },
       "effect": {
-        "zh": "洛克砲攻擊力上升1！",
+        "zh": "洛克砲的攻擊力提升1！",
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
@@ -97,7 +97,7 @@
         "ja": "ナビカス入手と同時"
       },
       "effect": {
-        "zh": "洛克砲連射力上升1！",
+        "zh": "洛克砲的連射力提升1！",
         "en": "Increases Buster Rapid by 1!",
         "ja": "ロックバスターの連射力が1アップ！"
       },
@@ -123,7 +123,7 @@
         "ja": "さくがんきの電脳2"
       },
       "effect": {
-        "zh": "洛克砲集氣力上升1！",
+        "zh": "洛克砲的集氣力提升1！",
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
@@ -149,7 +149,7 @@
         "ja": ""
       },
       "effect": {
-        "zh": "洛克砲集氣力上升1！",
+        "zh": "洛克砲的集氣力提升1！",
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
@@ -175,7 +175,7 @@
         "ja": "ネットバトルマシンの電脳"
       },
       "effect": {
-        "zh": "最大HP增加100！",
+        "zh": "HP最大值增加50！",
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
@@ -201,12 +201,38 @@
         "ja": "さくがんきの電脳3"
       },
       "effect": {
-        "zh": "最大HP增加100！",
+        "zh": "HP最大值增加100！",
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
       "programImage": "/images/exe5/programs/hp_plus_100_white.png",
       "obtainImage": "/images/exe5/parts/parts_02.webp",
+      "compressionCommand": ""
+    },
+    {
+      "id": 6,
+      "name": {
+        "zh": "HP+100",
+        "en": "HP+100",
+        "ja": "HP+100"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "鎧甲的電腦",
+        "en": "Armor Comp",
+        "ja": "ヨロイの電脳"
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "Increases Max HP by 100!",
+        "ja": "最大HPが100アップ！"
+      },
+      "programImage": "/images/exe5/programs/hp_plus_100_yellow.png",
+      "obtainImage": "/images/exe5/parts/parts_xxxxx.webp",
       "compressionCommand": ""
     },
     {
@@ -227,9 +253,9 @@
         "ja": "科学省エリア 1"
       },
       "effect": {
-        "zh": "在改裝視窗最初可選的晶片枚數+1",
-        "en": "+1 starting chip selectable in Custom Screen",
-        "ja": "カスタム画面で最初に選べるチップ枚数+1"
+        "zh": "在改裝視窗從一開始可選擇的晶片數量+1",
+        "en": "",
+        "ja": ""
       },
       "programImage": "/images/exe5/programs/custom1_blue.png",
       "obtainImage": "/images/exe5/parts/parts_04.webp",
@@ -253,9 +279,9 @@
         "ja": "科学省エリア 2"
       },
       "effect": {
-        "zh": "使用B+←的指令將傷害100%防禦的盾！",
-        "en": "Blocks 100% of damage with B+Left input!",
-        "ja": "B+←の入力でダメージを100%防ぐシールド！"
+        "zh": "B+←可使用能擋掉大部分攻擊的盾牌！",
+        "en": "",
+        "ja": ""
       },
       "programImage": "/images/exe5/programs/shield.png",
       "obtainImage": "/images/exe5/parts/parts_05.webp",
@@ -279,9 +305,9 @@
         "ja": "くうちょうそうちの電脳"
       },
       "effect": {
-        "zh": "以電池狀態讓電屬性病毒自動靠近",
-        "en": "Acts like a battery to attract Elec viruses",
-        "ja": "電池状態になり電属性ウイルスを近づけさせる"
+        "zh": "切換為電池模式，電屬性的病毒變得更容易主動接近",
+        "en": "",
+        "ja": ""
       },
       "programImage": "/images/exe5/programs/battery.png",
       "obtainImage": "/images/exe5/parts/parts_08.webp",
@@ -305,12 +331,38 @@
         "ja": "科学省エリア 4"
       },
       "effect": {
-        "zh": "資料夾可放入的MEGA晶片枚數+1",
-        "en": "+1 Mega chip capacity in folder",
-        "ja": "フォルダに入れられるメガチップ枚数+1"
+        "zh": "能放入資料夾中的MEGA晶片數量+1",
+        "en": "",
+        "ja": ""
       },
       "programImage": "/images/exe5/programs/mega_folder.png",
       "obtainImage": "/images/exe5/parts/parts_09.webp",
+      "compressionCommand": "BBABBRRLAR"
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "初始防護罩",
+        "en": "",
+        "ja": ""
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "松鼠的電腦15",
+        "en": "",
+        "ja": ""
+      },
+      "effect": {
+        "zh": "戰鬥開始即會裝備上防護罩！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
       "compressionCommand": "BBABBRRLAR"
     }
   ]

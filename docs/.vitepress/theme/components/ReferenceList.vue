@@ -48,6 +48,10 @@ const DATABASE: Record<string, { title: string; url: string }> = {
     title: 'prism',
     url: 'http://prism.s27.xrea.com/exe1/'
   },
+  prisme5: {
+    title: 'prism',
+    url: 'http://prism.s27.xrea.com/exe5/'
+  },
   fandom: {
     title: 'fandom',
     url: 'https://megaman.fandom.com/wiki/List_of_Mega_Man_Battle_Network_2_Battle_Chips'

@@ -143,9 +143,9 @@
       },
       "element": "隱身",
       "damage": null,
-      "codes": [],
+      "codes": ["*"],
       "memory": "99 MB",
-      "drops": [],
+      "drops": ["數字交易機「68799876」"],
       "rarity": 5,
       "description": {
         "zh": "解放心中的黑暗並委身其中吧！",

@@ -126,5 +126,17 @@
       { "name": "忍術衝刺", "nameEn": "Sneak Run", "nameJp": "シノビダッシュ", "price": 300, "quantity": 1 },
       { "name": "解除陷阱", "nameEn": "Untrap", "nameJp": "アントラップ", "price": 500, "quantity": 1 }
     ]
+  },
+  {
+    "shopName": "安多市",
+    "shopNameEn": "End City",
+    "shopNameJp": "エンドシティ",
+    "currency": "Zenny",
+    "type": "副晶片",
+    "items": [
+      { "name": "全滿能源", "nameEn": "Full Energy", "nameJp": "フルエネルギー", "price": 1000, "quantity": 1 },
+      { "name": "開鎖", "nameEn": "Unlocker", "nameJp": "オープンロック", "price": 4000, "quantity": 1 },
+      { "name": "敵方搜索", "nameEn": "Lock Enemy", "nameJp": "エネミーサーチ", "price": 6000, "quantity": 1 }
+    ]
   }
 ]
