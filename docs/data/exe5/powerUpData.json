@@ -24,6 +24,7 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "天守外觀左邊的魚後面", "locationImage": "/images/exe5/powerup/hp_16.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "魚虎的電腦1", "locationImage": "/images/exe5/powerup/hp_17.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "魚虎的電腦3", "locationImage": "/images/exe5/powerup/hp_18.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "日暮屋司令室維修中的個人電腦", "locationImage": "/images/exe5/powerup/hp_19.webp" },
 	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },
@@ -45,6 +46,11 @@
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "頭盔的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_14.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "安多市城堡菊之間左邊的鎧甲", "value": 1, "locationImage": "/images/exe5/powerup/reg_15.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "魚虎的電腦2", "value": 2, "locationImage": "/images/exe5/powerup/reg_16.webp" },
+
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "魚虎的電腦4", "value": 2, "locationImage": "/images/exe5/powerup/reg_17.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "操舵室的救生衣", "value": 2, "locationImage": "/images/exe5/powerup/reg_18.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "舊裝置的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_19.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "舊桌機的電腦", "value": 1, "locationImage": "/images/exe5/powerup/reg_20.webp" },
 
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦3", "locationImage": "/images/exe5/powerup/side_mem_01.webp" },
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "引擎的電腦", "locationImage": "/images/exe5/powerup/side_mem_02.webp" },

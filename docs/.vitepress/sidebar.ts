@@ -377,6 +377,7 @@ export const sidebar: DefaultTheme.Sidebar = {
           part2: true,
           itemCard: true,
           activityChip: true,
+          characterCard: true,
           specialCard: true
         }
       })
