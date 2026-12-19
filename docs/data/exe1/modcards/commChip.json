@@ -1,0 +1,12 @@
+[
+  {
+    "id": "001",
+    "title": { "en": "Bass F", "zh": "佛魯迪 F", "ja": "フォルテ F" },
+    "description": { "en": "", "zh": "獲得「佛魯迪 F」！\n※只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe1/ecard/bass.webp",
+    "version": ""
+  }
+]

@@ -1,0 +1,22 @@
+[
+  {
+    "id": "001",
+    "title": { "en": "Punk P", "zh": "龐克 P", "ja": "パンク P" },
+    "description": { "en": "", "zh": "獲得「龐克 P」！\n※每個版本只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe3/ecard/punk.webp",
+    "version": ""
+  },
+  {
+    "id": "002",
+    "title": { "en": "Bass GS", "zh": "佛魯迪 GS", "ja": "フォルテ GS" },
+    "description": { "en": "", "zh": "獲得「佛魯迪 GS」！\n※每個版本只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe3/ecard/bass_gs.webp",
+    "version": ""
+  }
+]

@@ -1,22 +1,22 @@
 [
   {
-    "id": "001",
-    "title": { "en": "", "zh": "勝者之力 G", "ja": "グランプリパワー G" },
+    "id": "134-C001",
+    "title": { "en": "Grand Prix Power G", "zh": "勝者之力 G", "ja": "グランプリパワー G" },
     "description": { "en": "", "zh": "獲得「勝者之力 G」！\n※每個版本只能載入1次", "ja": "" },
     "effect": { "en": "", "zh": "", "ja": "" },
     "side_effect": { "en": "", "zh": "", "ja": "" },
     "address": "",
-    "image": "",
+    "image": "/images/exe4/ecard/activity-chip/134-C001.webp",
     "version": ""
   },
   {
-    "id": "002",
-    "title": { "en": "", "zh": "迪歐 D", "ja": "デューオ D" },
+    "id": "134-C002",
+    "title": { "en": "Duo D", "zh": "迪歐 D", "ja": "デューオ D" },
     "description": { "en": "", "zh": "獲得「迪歐 D」！\n※每個版本只能載入1次", "ja": "" },
     "effect": { "en": "", "zh": "", "ja": "" },
     "side_effect": { "en": "", "zh": "", "ja": "" },
     "address": "",
-    "image": "",
+    "image": "/images/exe4/ecard/activity-chip/134-C002.webp",
     "version": ""
   }
 ]

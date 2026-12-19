@@ -1,0 +1,52 @@
+[
+  {
+    "id": "001",
+    "title": { "en": "GateMan SP", "zh": "閘門人 SP", "ja": "ゲートマン SP" },
+    "description": { "en": "", "zh": "獲得「閘門人 SP」！\n※只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe2/ecard/gateman_sp.webp",
+    "version": ""
+  },
+  {
+    "id": "002",
+    "title": { "en": "Fire Gospel", "zh": "火戈斯巴魯 X", "ja": "ファイアゴスペル X" },
+    "description": { "en": "", "zh": "獲得「火戈斯巴魯 X」！\n※只能載入1次\n※只通訊對戰時，戈斯巴魯系列的晶片只能同時使用1枚", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe2/ecard/fire_gospel.webp",
+    "version": ""
+  },
+  {
+    "id": "003",
+    "title": { "en": "Aqua Gospel", "zh": "水戈斯巴魯 X", "ja": "アクアゴスペル X" },
+    "description": { "en": "", "zh": "獲得「水戈斯巴魯 X」！\n※只能載入1次\n※只通訊對戰時，戈斯巴魯系列的晶片只能同時使用1枚", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe2/ecard/aqua_gospel.webp",
+    "version": ""
+  },
+  {
+    "id": "004",
+    "title": { "en": "Elec Gospel", "zh": "電戈斯巴魯 X", "ja": "エレキゴスペル X" },
+    "description": { "en": "", "zh": "獲得「電戈斯巴魯 X」！\n※只能載入1次\n※只通訊對戰時，戈斯巴魯系列的晶片只能同時使用1枚", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe2/ecard/elec_gospel.webp",
+    "version": ""
+  },
+  {
+    "id": "005",
+    "title": { "en": "Wood Gospel", "zh": "木戈斯巴魯 X", "ja": "ウッドゴスペル X" },
+    "description": { "en": "", "zh": "獲得「木戈斯巴魯 X」！\n※只能載入1次\n※只通訊對戰時，戈斯巴魯系列的晶片只能同時使用1枚", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe2/ecard/wood_gospel.webp",
+    "version": ""
+  }
+]

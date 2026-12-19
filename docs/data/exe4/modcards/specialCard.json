@@ -2,23 +2,23 @@
   "series": "exe4",
   "data": [
     {
-      "id": "001",
-      "title": { "en": "", "zh": "武器變更", "ja": "ウエポンチェンジ" },
+      "id": "132-B001",
+      "title": { "en": "Weapon Change", "zh": "武器變更", "ja": "ウエポンチェンジ" },
       "description": { "en": "", "zh": "將 B 使用的武器變更為迷你炸彈！", "ja": "" },
-      "effect": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "CoroCoro Comic promo", "zh": "《快樂快樂月刊》的隨書附錄（贈品）", "ja": "コロコロコミック付録" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "0A",
-      "image": "",
+      "image": "/images/exe4/ecard/special-card/134-B001.webp",
       "version": ""
     },
     {
       "id": "002",
-      "title": { "en": "", "zh": "Z光劍", "ja": "" },
+      "title": { "en": "Z Saver", "zh": "Z光劍", "ja": "Zセイバー" },
       "description": { "en": "", "zh": "獲得「Z光劍 Z」！\n※每個版本只能載入1次", "ja": "" },
       "effect": { "en": "", "zh": "", "ja": "" },
       "side_effect": { "en": "", "zh": "", "ja": "" },
       "address": "",
-      "image": "",
+      "image": "/images/exe4/ecard/special-card/z_saver.webp",
       "version": ""
     }
   ]
