@@ -1,6 +1,5 @@
 <script setup lang="ts">
 import { ref, computed } from 'vue'
-import { withBase } from 'vitepress'
 import type { ModCardItem, ModCardDataset } from '../types'
 // import ImagePopUp from './ImagePopUp.vue'
 
@@ -150,7 +149,7 @@ const availableVersions = computed(() => {
   )
 })
 
-// 透過 VitePress withBase 解析圖片路徑
+// ImagePopUp 內部已呼叫 withBase，這裡只做正規化，避免重複加上 base 路徑
 const resolveImageSrc = (src: string | null | undefined): string => {
   if (isEmpty(src)) return ''
   const raw = String(src).trim()
@@ -177,6 +176,7 @@ const filteredCards = computed(() => {
       const verMeta = !isEmpty(card.version) ? getVersionMeta(card.version) : null
 
       const fields: Array<string | number | null | undefined> = [
+        card.no,
         card.id,
         card.title?.zh,
         card.title?.ja,
@@ -248,6 +248,7 @@ const filteredCards = computed(() => {
         <table class="modcard-table">
           <thead>
             <tr>
+              <th>No</th>
               <th>ID</th>
               <th>名稱</th>
               <th>說明</th>
@@ -261,7 +262,8 @@ const filteredCards = computed(() => {
             </tr>
           </thead>
           <tbody>
-            <tr v-for="(card, idx) in filteredCards" :key="card.id ?? idx">
+            <tr v-for="(card, idx) in filteredCards" :key="card.id ?? card.no ?? idx">
+              <td class="mono-cell">{{ formatText(card.no) }}</td>
               <td class="mono-cell">{{ formatText(card.id) }}</td>
               <td class="title-cell">
                 <ImagePopUp
@@ -563,3 +565,4 @@ const filteredCards = computed(() => {
   }
 }
 </style>
+```[cite: 3]

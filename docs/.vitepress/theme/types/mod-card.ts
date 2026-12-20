@@ -1,6 +1,7 @@
 import type { LocalizedText, GameSeries } from './common'
 
 export interface ModCardItem {
+  no?: number | string | null;
   id: string;
   title: LocalizedText;
   description: LocalizedText;
