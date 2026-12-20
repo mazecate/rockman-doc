@@ -6,9 +6,9 @@ aside: false
 # EXE 4 通訊晶片圖鑑
 
 <script setup>
-  // import chipsData from '@/data/exe4/chips/activityChip.json'
+  import chipsData from '@/data/exe4/chips/activityChip.json'
 </script>
 
 <ClientOnly>
-  <!-- <ChipTable :chips="chipsData.data" /> -->
+  <ChipTable :chips="chipsData" />
 </ClientOnly>

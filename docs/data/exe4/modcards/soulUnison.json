@@ -2,6 +2,7 @@
   "series": "exe4",
   "data": [
     {
+      "no": "",
       "id": "134-G001",
       "title": { "en": "", "zh": "蘿露之魂", "ja": "ロールソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
@@ -12,6 +13,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G002",
       "title": { "en": "", "zh": "氣力之魂", "ja": "ガッツソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
@@ -22,6 +24,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G003",
       "title": { "en": "", "zh": "風之魂", "ja": "ウインドソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
@@ -32,6 +35,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G004",
       "title": { "en": "", "zh": "偵察之魂", "ja": "サーチソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現偵察之魂的狀態！", "ja": "" },
@@ -42,6 +46,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G005",
       "title": { "en": "", "zh": "火焰之魂", "ja": "ファイアソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現火焰之魂的狀態！", "ja": "" },
@@ -52,6 +57,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G006",
       "title": { "en": "", "zh": "閃電之魂", "ja": "サンダーソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現閃電之魂的狀態！", "ja": "" },
@@ -62,6 +68,7 @@
       "version": "redSun"
     },
     {
+      "no": "",
       "id": "134-G007",
       "title": { "en": "", "zh": "布魯斯之魂", "ja": "ブルースソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
@@ -72,6 +79,7 @@
       "version": "blueMoon"
     },
     {
+      "no": "",
       "id": "134-G008",
       "title": { "en": "", "zh": "數字之魂", "ja": "ナンバーソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
@@ -82,6 +90,7 @@
       "version": "blueMoon"
     },
     {
+      "no": "",
       "id": "134-G009",
       "title": { "en": "", "zh": "金屬之魂", "ja": "メタルソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
@@ -92,6 +101,7 @@
       "version": "blueMoon"
     },
     {
+      "no": "",
       "id": "134-G010",
       "title": { "en": "", "zh": "廢鐵之魂", "ja": "ジャンクソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
@@ -102,6 +112,7 @@
       "version": "blueMoon"
     },
     {
+      "no": "",
       "id": "134-G011",
       "title": { "en": "", "zh": "水之魂", "ja": "アクアソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
@@ -112,6 +123,7 @@
       "version": "blueMoon"
     },
     {
+      "no": "",
       "id": "134-G012",
       "title": { "en": "", "zh": "木之魂", "ja": "ウッドソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },

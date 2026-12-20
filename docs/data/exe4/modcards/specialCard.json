@@ -2,6 +2,7 @@
   "series": "exe4",
   "data": [
     {
+      "no": "000",
       "id": "132-B001",
       "title": { "en": "Weapon Change", "zh": "武器變更", "ja": "ウエポンチェンジ" },
       "description": { "en": "", "zh": "將 B 使用的武器變更為迷你炸彈！", "ja": "" },
@@ -12,6 +13,7 @@
       "version": ""
     },
     {
+      "no": "",
       "id": "002",
       "title": { "en": "Z Saver", "zh": "Z光劍", "ja": "Zセイバー" },
       "description": { "en": "", "zh": "獲得「Z光劍 Z」！\n※每個版本只能載入1次", "ja": "" },

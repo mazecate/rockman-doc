@@ -1,5 +1,6 @@
 [
   {
+    "no": "",
     "id": "134-C001",
     "title": { "en": "Grand Prix Power G", "zh": "勝者之力 G", "ja": "グランプリパワー G" },
     "description": { "en": "", "zh": "獲得「勝者之力 G」！\n※每個版本只能載入1次", "ja": "" },
@@ -10,6 +11,7 @@
     "version": ""
   },
   {
+    "no": "",
     "id": "134-C002",
     "title": { "en": "Duo D", "zh": "迪歐 D", "ja": "デューオ D" },
     "description": { "en": "", "zh": "獲得「迪歐 D」！\n※每個版本只能載入1次", "ja": "" },

@@ -313,6 +313,7 @@ export const sidebar: DefaultTheme.Sidebar = {
         chips: { 
           standard: true,
           mega: true,
+          activity: true,
           versions: {
             white: { giga: true },
             black: { giga: true }
@@ -338,6 +339,7 @@ export const sidebar: DefaultTheme.Sidebar = {
         chips: {
           standard: true,
           dark: true,
+          activity: true,
           versions: {
             redSun: { mega: true, giga: true, secret: true, },
             blueMoon: { mega: true, giga: true, secret: true, }
@@ -350,7 +352,8 @@ export const sidebar: DefaultTheme.Sidebar = {
           part4: true,
           soulUnison: true,
           activityChip: true,
-          specialCard: true
+          specialCard: true,
+          characterCard: true
         }
       })
     },
@@ -367,6 +370,7 @@ export const sidebar: DefaultTheme.Sidebar = {
         chips: {
           standard: true,
           dark: true,
+          activity: true,
           versions: {
             teamBlues: { mega: true, giga: true, secret: true, },
             teamColonel: { mega: true, giga: true, secret: true, }
