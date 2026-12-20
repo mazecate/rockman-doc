@@ -6,7 +6,7 @@
       "title": { "en": "", "zh": "蘿露之魂", "ja": "ロールソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現蘿露之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/roll_soul.webp",
       "version": "redSun"
@@ -16,7 +16,7 @@
       "title": { "en": "", "zh": "氣力之魂", "ja": "ガッツソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現氣力之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/guts_soul.webp",
       "version": "redSun"
@@ -26,7 +26,7 @@
       "title": { "en": "", "zh": "風之魂", "ja": "ウインドソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現風之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/wind_soul.webp",
       "version": "redSun"
@@ -36,7 +36,7 @@
       "title": { "en": "", "zh": "偵察之魂", "ja": "サーチソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現偵察之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現偵察之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/search_soul.webp",
       "version": "redSun"
@@ -46,7 +46,7 @@
       "title": { "en": "", "zh": "火焰之魂", "ja": "ファイアソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現火焰之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現火焰之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/fire_soul.webp",
       "version": "redSun"
@@ -56,7 +56,7 @@
       "title": { "en": "", "zh": "閃電之魂", "ja": "サンダーソウル" },
       "description": { "en": "", "zh": "【RED SUN專用】\n持續呈現閃電之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【RED SUN專用】\n持續呈現閃電之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/thunder_soul.webp",
       "version": "redSun"
@@ -66,7 +66,7 @@
       "title": { "en": "", "zh": "布魯斯之魂", "ja": "ブルースソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現布魯斯之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/proto_soul.webp",
       "version": "blueMoon"
@@ -76,7 +76,7 @@
       "title": { "en": "", "zh": "數字之魂", "ja": "ナンバーソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現數字之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/number_soul.webp",
       "version": "blueMoon"
@@ -86,7 +86,7 @@
       "title": { "en": "", "zh": "金屬之魂", "ja": "メタルソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現金屬之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/metal_soul.webp",
       "version": "blueMoon"
@@ -96,7 +96,7 @@
       "title": { "en": "", "zh": "廢鐵之魂", "ja": "ジャンクソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現廢鐵之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/junk_soul.webp",
       "version": "blueMoon"
@@ -106,7 +106,7 @@
       "title": { "en": "", "zh": "水之魂", "ja": "アクアソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現水之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/aqua_soul.webp",
       "version": "blueMoon"
@@ -116,7 +116,7 @@
       "title": { "en": "", "zh": "木之魂", "ja": "ウッドソウル" },
       "description": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
       "effect": { "en": "", "zh": "【BLUE MOON專用】\n持續呈現木之魂的狀態！", "ja": "" },
-      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "戰鬥時不斷扣減HP", "ja": "" },
       "address": "0E",
       "image": "/images/exe4/ecard/soul-unison/wood_soul.webp",
       "version": "blueMoon"

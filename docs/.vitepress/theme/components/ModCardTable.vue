@@ -478,6 +478,7 @@ const filteredCards = computed(() => {
 
 .title-cell {
   min-width: 140px;
+  white-space: nowrap;
 }
 
 .zh-title {

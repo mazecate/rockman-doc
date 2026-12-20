@@ -6,10 +6,13 @@ aside: false
 
 # 洛克人 EXE 4 改造卡：Part 1
 
-本頁整理《洛克人 EXE 4》**改造卡 Part 1** 的所有卡片資料，包含卡片名稱、所需容量與能力效果。
+<!-- 本頁整理《洛克人 EXE 4》**改造卡 Part 1** 的所有卡片資料，包含卡片名稱、所需容量與能力效果。
 
-## 卡片列表
+## 卡片列表 -->
 
-| 編號 | 卡片名稱 | 容量 | 能力效果 | 備註 |
-| :--- | :--- | :---: | :--- | :--- |
-| 001 | 範例卡片 | 10MB | HP +100 | - |
+<script setup lang="ts">
+import p1Data from '@/data/exe4/modcards/part1.json'
+// import ModCardTable from '@/theme/components/ModCardTable.vue'
+</script>
+
+<ModCardTable :cards="p1Data" />

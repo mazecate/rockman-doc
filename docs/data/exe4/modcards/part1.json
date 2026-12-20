@@ -1,0 +1,305 @@
+{
+  "series": "exe4",
+  "data": [
+    {
+      "id": "134-A001",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加100！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A001.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A002",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加100！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0C",
+      "image": "/images/exe4/ecard/part1/134-A002.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A003",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加150！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part1/134-A003.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A004",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加150！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A004.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A005",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加200！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A005.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A006",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加200！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part1/134-A006.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A007",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加250！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0C",
+      "image": "/images/exe4/ecard/part1/134-A007.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A008",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加250！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A008.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A009",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加300！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A009.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A010",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加300！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part1/134-A010.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A011",
+      "title": { "en": "", "zh": "初始防護罩100", "ja": "ファーストバリア100" },
+      "description": { "en": "", "zh": "戰鬥開始時附加防護罩100！", "ja": "最初からバリア100がついている!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0C",
+      "image": "/images/exe4/ecard/part1/134-A011.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A012",
+      "title": { "en": "", "zh": "子彈改造", "ja": "バスターを改造" },
+      "description": { "en": "", "zh": "子彈攻擊附加效果(盲目)！", "ja": "バスター攻撃に追加効果がつく!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A012.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A013",
+      "title": { "en": "", "zh": "子彈改造", "ja": "バスターを改造" },
+      "description": { "en": "", "zh": "子彈攻擊附加效果(地面草地化)！", "ja": "バスター攻撃に追加効果がつく!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A013.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A014",
+      "title": { "en": "", "zh": "更改地面", "ja": "パネルチェンジ" },
+      "description": { "en": "", "zh": "洛克人移動後地面將變化為金屬地面！", "ja": "ロックマンが歩いたときにパネルが変化する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part1/134-A014.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A015",
+      "title": { "en": "", "zh": "更改地面", "ja": "パネルチェンジ" },
+      "description": { "en": "", "zh": "洛克人移動後地面將變化為碎裂地面！", "ja": "ロックマンが歩いたときにパネルが変化する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part1/134-A015.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A016",
+      "title": { "en": "", "zh": "更改地面", "ja": "パネルチェンジ" },
+      "description": { "en": "", "zh": "洛克人移動後地面將變化為地穴地面！", "ja": "ロックマンが歩いたときにパネルが変化する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part1/134-A016.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A017",
+      "title": { "en": "", "zh": "改裝2", "ja": "カスタム2" },
+      "description": { "en": "", "zh": "改裝畫面中可選擇晶片增加2枚！", "ja": "カスタム画面で選べるチップの枚数を+2!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A017.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A018",
+      "title": { "en": "", "zh": "MEGA資料2", "ja": "メガフォルダ2" },
+      "description": { "en": "", "zh": "可放入資料夾中的MEGA晶片增加2枚！", "ja": "フォルダに入れられるメガクラスチップの枚数を+2!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part1/134-A018.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A019",
+      "title": { "en": "", "zh": "子彈攻擊力10", "ja": "バスター攻撃力10" },
+      "description": { "en": "", "zh": "洛克砲攻擊力變為10！", "ja": "ロックバスターの攻撃力を10に!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part1/134-A019.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A020",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為氣力機關槍！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A020.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A021",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為加農砲！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A021.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A022",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為迷你炸彈！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A022.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A023",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為熱焰散彈！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A023.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A024",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為泡沫散彈！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A024.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A025",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為雷電球1！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A025.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A026",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為劍！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A026.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A027",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為散射槍！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part1/134-A027.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A028",
+      "title": { "en": "", "zh": "PET畫面顏色變更", "ja": "PET画面カラー変更" },
+      "description": { "en": "", "zh": "變更PET畫面的顏色！", "ja": "PET画面のカラーを変更!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0F",
+      "image": "/images/exe4/ecard/part1/134-A028.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A029",
+      "title": { "en": "", "zh": "PET畫面顏色變更", "ja": "PET画面カラー変更" },
+      "description": { "en": "", "zh": "變更PET畫面的顏色！", "ja": "PET画面のカラーを変更!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0F",
+      "image": "/images/exe4/ecard/part1/134-A029.webp",
+      "version": ""
+    },
+    {
+      "id": "134-A030",
+      "title": { "en": "", "zh": "PET畫面顏色變更", "ja": "PET画面カラー変更" },
+      "description": { "en": "", "zh": "變更PET畫面的顏色！", "ja": "PET画面のカラーを変更!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0F",
+      "image": "/images/exe4/ecard/part1/134-A030.webp",
+      "version": ""
+    }
+  ]
+}
