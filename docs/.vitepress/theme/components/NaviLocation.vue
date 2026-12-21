@@ -51,6 +51,10 @@ const getVersionClass = (version?: string) => {
     if (version === '藍月亮') return 'version-bluemoon'
     if (version === '紅太陽') return 'version-redsun'
   }
+  if (edition === 'exe5') {
+    if (version === '卡尼爾隊' || version === '卡尼爾') return 'version-colonel'
+    if (version === '布魯斯隊' || version === '布魯斯') return 'version-blues'
+  }
   return 'version-common'
 }
 
@@ -202,6 +206,48 @@ const getBadgeClass = (type: string) => {
 .navi-card:hover {
   transform: translateY(-2px);
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+/* EXE5: 卡尼爾隊 (Team of Colonel) - 取自標題背景電藍 */
+.navi-card.version-colonel {
+  background: linear-gradient(135deg, rgba(29, 78, 216, 0.10) 0%, var(--vp-c-bg-alt) 100%);
+  border-color: rgba(29, 78, 216, 0.35);
+  border-left: 4px solid #1d4ed8;
+}
+.navi-badge.version-colonel {
+  color: #1d4ed8;
+  background: rgba(29, 78, 216, 0.15);
+}
+.dark .navi-card.version-colonel {
+  background: linear-gradient(135deg, rgba(59, 130, 246, 0.14) 0%, var(--vp-c-bg-alt) 100%);
+  border-color: rgba(96, 165, 250, 0.4);
+  border-left: 4px solid #60a5fa;
+}
+.dark .navi-badge.version-colonel {
+  color: #93c5fd;
+  background: rgba(59, 130, 246, 0.2);
+}
+
+/* EXE5: 布魯斯隊 (Team of Blues) - 再沉一階的暗紅/酒紅 + 紫紅層次 */
+.navi-card.version-blues {
+  background: linear-gradient(135deg, rgba(136, 19, 55, 0.11) 0%, rgba(127, 29, 29, 0.11) 55%, var(--vp-c-bg-alt) 100%);
+  border-color: rgba(127, 29, 29, 0.48);
+  border-left: 4px solid #7f1d1d;
+}
+.navi-badge.version-blues {
+  color: #fecdd3;
+  background: linear-gradient(135deg, #7f1d1d, #881337);
+  border: 1px solid rgba(159, 18, 57, 0.55);
+}
+.dark .navi-card.version-blues {
+  background: linear-gradient(135deg, rgba(159, 18, 57, 0.18) 0%, rgba(127, 29, 29, 0.20) 55%, var(--vp-c-bg-alt) 100%);
+  border-color: rgba(225, 29, 72, 0.42);
+  border-left: 4px solid #be123c;
+}
+.dark .navi-badge.version-blues {
+  color: #ffe4e6;
+  background: linear-gradient(135deg, #881337, #4c0519);
+  border: 1px solid rgba(244, 63, 94, 0.4);
 }
 
 .navi-card.version-bluemoon {

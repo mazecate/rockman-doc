@@ -424,7 +424,7 @@
     ]
   },
   {
-    "name": "搜索人",
+    "name": "偵察人",
     "nameEn": "SearchMan",
     "nameJp": "サーチマン",
     "gameVersion": "布魯斯隊",
@@ -436,20 +436,20 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話入隊事件對話戰鬥"
+        "note": "第5章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 2",
+        "location": "安多區域 2",
         "locationImage": "",
         "locationEn": "End Area 2",
         "locationJp": "エンドエリア2",
         "isRandom": false,
-        "note": "通過解放任務5後，於解放入口前出現戰鬥資料"
+        "note": "解放任務5之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
-        "location": "終末區域 3",
+        "location": "安多區域 3",
         "locationImage": "",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
@@ -458,7 +458,7 @@
       },
       {
         "versionType": "SP",
-        "location": "終末區域 3",
+        "location": "安多區域 3",
         "locationImage": "",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
@@ -489,20 +489,20 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話入隊事件對話戰鬥"
+        "note": "第5章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 2",
+        "location": "安多區域 2",
         "locationImage": "",
         "locationEn": "End Area 2",
         "locationJp": "エンドエリア2",
         "isRandom": false,
-        "note": "通過解放任務5後，於解放入口前出現戰鬥資料"
+        "note": "解放任務5之後，於解放入口前出現"
       },
       {
         "versionType": "V3",
-        "location": "終末區域 3",
+        "location": "安多區域 3",
         "locationImage": "",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
@@ -511,7 +511,7 @@
       },
       {
         "versionType": "SP",
-        "location": "終末區域 3",
+        "location": "安多區域 3",
         "locationImage": "",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
@@ -542,11 +542,11 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話入隊事件對話戰鬥"
+        "note": "第6章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 5",
+        "location": "安多區域 5",
         "locationImage": "",
         "locationEn": "End Area 5",
         "locationJp": "エンドエリア5",
@@ -555,7 +555,7 @@
       },
       {
         "versionType": "V3",
-        "location": "終末區域 4",
+        "location": "安多區域 4",
         "locationImage": "",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
@@ -564,7 +564,7 @@
       },
       {
         "versionType": "SP",
-        "location": "終末區域 4",
+        "location": "安多區域 4",
         "locationImage": "",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
@@ -595,11 +595,11 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話入隊事件對話戰鬥"
+        "note": "第6章頭目"
       },
       {
         "versionType": "V2",
-        "location": "終末區域 5",
+        "location": "安多區域 5",
         "locationImage": "",
         "locationEn": "End Area 5",
         "locationJp": "エンドエリア5",
@@ -608,7 +608,7 @@
       },
       {
         "versionType": "V3",
-        "location": "終末區域 4",
+        "location": "安多區域 4",
         "locationImage": "",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
@@ -617,7 +617,7 @@
       },
       {
         "versionType": "SP",
-        "location": "終末區域 4",
+        "location": "安多區域 4",
         "locationImage": "",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
@@ -639,7 +639,7 @@
     "name": "暴風雪人",
     "nameEn": "BlizzardMan",
     "nameJp": "ブリザードマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -692,7 +692,7 @@
     "name": "陰暗人",
     "nameEn": "ShadeMan",
     "nameJp": "シェードマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -745,7 +745,7 @@
     "name": "雲人",
     "nameEn": "CloudMan",
     "nameJp": "クラウドマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -798,7 +798,7 @@
     "name": "宇宙人",
     "nameEn": "CosmoMan",
     "nameJp": "コスモマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -807,7 +807,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話頭目（終末區域5／鯱魚城電腦4）"
+        "note": "第5話頭目（安多區域5／鯱魚城電腦4）"
       },
       {
         "versionType": "V2",
@@ -851,7 +851,7 @@
     "name": "欖球人",
     "nameEn": "GridMan",
     "nameJp": "フットマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -904,11 +904,11 @@
     "name": "燕子人",
     "nameEn": "LarkMan",
     "nameJp": "スワローマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
-        "location": "裏網路 1（由終末區域1進入）",
+        "location": "裏網路 1（由安多區域1進入）",
         "locationImage": "",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
@@ -917,7 +917,7 @@
       },
       {
         "versionType": "V2",
-        "location": "裏網路 1（由終末區域1進入）",
+        "location": "裏網路 1（由安多區域1進入）",
         "locationImage": "",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
@@ -926,7 +926,7 @@
       },
       {
         "versionType": "V3",
-        "location": "裏網路 1（由終末區域1進入）",
+        "location": "裏網路 1（由安多區域1進入）",
         "locationImage": "",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
@@ -957,7 +957,7 @@
     "name": "黑暗洛克人",
     "nameEn": "DarkMegaMan",
     "nameJp": "ダークロックマン",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
@@ -966,7 +966,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第4話主線頭目（終末區域2）"
+        "note": "第4話主線頭目（安多區域2）"
       },
       {
         "versionType": "V2",
@@ -1010,7 +1010,7 @@
     "name": "佛魯迪",
     "nameEn": "Bass",
     "nameJp": "フォルテ",
-    "gameVersion": "雙版本共通",
+    "gameVersion": "雙版本",
     "locations": [
       {
         "versionType": "V1",
