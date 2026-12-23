@@ -26,6 +26,8 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "魚虎的電腦3", "locationImage": "/images/exe5/powerup/hp_18.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "日暮屋司令室維修中的個人電腦", "locationImage": "/images/exe5/powerup/hp_19.webp" },
 	
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "裏網路1", "locationImage": "/images/exe5/powerup/hp_20.webp" },
+	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },
 
@@ -51,10 +53,14 @@
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "操舵室的救生衣", "value": 2, "locationImage": "/images/exe5/powerup/reg_18.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "舊裝置的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_19.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "舊桌機的電腦", "value": 1, "locationImage": "/images/exe5/powerup/reg_20.webp" },
+	
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "裏網路2", "value": 3, "locationImage": "/images/exe5/powerup/reg_21.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "資訊板的電腦3", "value": 3, "locationImage": "/images/exe5/powerup/reg_22.webp" },
 
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦3", "locationImage": "/images/exe5/powerup/side_mem_01.webp" },
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "引擎的電腦", "locationImage": "/images/exe5/powerup/side_mem_02.webp" },
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "安多市城堡入口的接待櫃台", "locationImage": "/images/exe5/powerup/side_mem_03.webp" },
 	
-	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦4", "locationImage": "/images/exe5/powerup/expand_mem_01.webp"  }
+	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦4", "locationImage": "/images/exe5/powerup/expand_mem_01.webp"  },
+	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "裏網路3", "locationImage": "/images/exe5/powerup/expand_mem_02.webp"  }
 ]
