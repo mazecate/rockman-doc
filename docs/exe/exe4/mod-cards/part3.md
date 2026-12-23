@@ -10,8 +10,8 @@ aside: false
 
 ## 卡片列表 -->
 
-<!-- <script setup lang="ts">
+<script setup lang="ts">
 import p3Data from '@/data/exe4/modcards/part3.json'
 </script>
 
-<ModCardTable :cards="p3Data" /> -->
+<ModCardTable :cards="p3Data" />

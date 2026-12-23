@@ -10,9 +10,8 @@ aside: false
 
 ## 卡片列表 -->
 
-<!-- <script setup lang="ts">
+<script setup lang="ts">
 import p4Data from '@/data/exe4/modcards/part4.json'
-// import ModCardTable from '@/theme/components/ModCardTable.vue'
 </script>
 
-<ModCardTable :cards="p4Data" /> -->
+<ModCardTable :cards="p4Data" />
