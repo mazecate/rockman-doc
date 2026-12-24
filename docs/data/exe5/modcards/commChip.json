@@ -1,0 +1,24 @@
+[
+  {
+    "no": "001",
+    "id": "136-G001",
+    "title": { "en": "Leaders' Raid L", "zh": "領袖突襲 L", "ja": "リーダーズレイド L" },
+    "description": { "en": "", "zh": "獲得「領袖突襲 L」！\n※每個版本只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe5/ecard/activity-chip/136-G001.webp",
+    "version": ""
+  },
+  {
+    "no": "002",
+    "id": "136-G002",
+    "title": { "en": "Lord of Chaos X", "zh": "混沌君主 X", "ja": "ロードオブカオス X" },
+    "description": { "en": "", "zh": "獲得「混沌君主 X」！\n※每個版本只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe5/ecard/activity-chip/136-G002.webp",
+    "version": ""
+  }
+]
