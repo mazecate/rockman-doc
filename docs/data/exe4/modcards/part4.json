@@ -1,1 +1,335 @@
-[]
+{
+  "series": "exe4",
+  "data": [
+    {
+      "no": "091",
+      "id": "134-F001",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加700！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F001.webp",
+      "version": ""
+    },
+    {
+      "no": "092",
+      "id": "134-F002",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加750！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F002.webp",
+      "version": ""
+    },
+    {
+      "no": "093",
+      "id": "134-F003",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加750！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F003.webp",
+      "version": ""
+    },
+    {
+      "no": "094",
+      "id": "134-F004",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加800！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F004.webp",
+      "version": ""
+    },
+    {
+      "no": "095",
+      "id": "134-F005",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加800！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F005.webp",
+      "version": ""
+    },
+    {
+      "no": "096",
+      "id": "134-F006",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加850！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F006.webp",
+      "version": ""
+    },
+    {
+      "no": "097",
+      "id": "134-F007",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加850！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F007.webp",
+      "version": ""
+    },
+    {
+      "no": "098",
+      "id": "134-F008",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加900！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F008.webp",
+      "version": ""
+    },
+    {
+      "no": "099",
+      "id": "134-F009",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加900！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F009.webp",
+      "version": ""
+    },
+    {
+      "no": "100",
+      "id": "134-F010",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加950！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0B",
+      "image": "/images/exe4/ecard/part4/134-F010.webp",
+      "version": ""
+    },
+    {
+      "no": "101",
+      "id": "134-F011",
+      "title": { "en": "", "zh": "強化HP最大值", "ja": "マックスHPを強化" },
+      "description": { "en": "", "zh": "洛克人的HP最大值增加1000！", "ja": "ロックマンのマックスHPをアップさせる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F011.webp",
+      "version": ""
+    },
+    {
+      "no": "102",
+      "id": "134-F012",
+      "title": { "en": "", "zh": "子彈改造", "ja": "バスターを改造" },
+      "description": { "en": "", "zh": "子彈攻擊附加效果(結冰地面)！", "ja": "バスター攻撃に追加効果がつく!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F012.webp",
+      "version": ""
+    },
+    {
+      "no": "103",
+      "id": "134-F013",
+      "title": { "en": "", "zh": "充值量表全滿1/2", "ja": "チャージフルカスタム1/2" },
+      "description": { "en": "", "zh": "1組2枚才能發揮效果的超強化改造！\nB 集氣攻擊將發動量表全滿！", "ja": "2枚1組で効果が発揮される超強化改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part4/134-F013.webp",
+      "version": ""
+    },
+    {
+      "no": "104",
+      "id": "134-F014",
+      "title": { "en": "", "zh": "充值量表全滿2/2", "ja": "チャージフルカスタム2/2" },
+      "description": { "en": "", "zh": "1組2枚才能發揮效果的超強化改造！\nB 集氣攻擊將發動量表全滿！", "ja": "2枚1組で効果が発揮される超強化改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F014.webp",
+      "version": ""
+    },
+    {
+      "no": "105",
+      "id": "134-F015",
+      "title": { "en": "", "zh": "更改地面", "ja": "パネルチェンジ" },
+      "description": { "en": "", "zh": "洛克人移動後地面將變化為神聖地面！", "ja": "ロックマンが歩いたときにパネルが変化する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part4/134-F015.webp",
+      "version": ""
+    },
+    {
+      "no": "106",
+      "id": "134-F016",
+      "title": { "en": "", "zh": "武器變更", "ja": "ウエポンチェンジ" },
+      "description": { "en": "", "zh": "將 B 使用的武器變更為反射！", "ja": "Bボタンで使う武器を変更する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F016.webp",
+      "version": ""
+    },
+    {
+      "no": "107",
+      "id": "134-F017",
+      "title": { "en": "", "zh": "武器變更", "ja": "ウエポンチェンジ" },
+      "description": { "en": "", "zh": "將 B 使用的武器變更為花灑！", "ja": "Bボタンで使う武器を変更する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F017.webp",
+      "version": ""
+    },
+    {
+      "no": "108",
+      "id": "134-F018",
+      "title": { "en": "", "zh": "武器變更", "ja": "ウエポンチェンジ" },
+      "description": { "en": "", "zh": "將 B 使用的武器變更為水槍！", "ja": "Bボタンで使う武器を変更する!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F018.webp",
+      "version": ""
+    },
+    {
+      "no": "109",
+      "id": "134-F019",
+      "title": { "en": "", "zh": "MEGA資料3", "ja": "メガフォルダ3" },
+      "description": { "en": "", "zh": "可放入資料夾中的MEGA晶片增加3枚！", "ja": "フォルダに入れられるメガクラスチップの枚数を+3!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0C",
+      "image": "/images/exe4/ecard/part4/134-F019.webp",
+      "version": ""
+    },
+    {
+      "no": "110",
+      "id": "134-F020",
+      "title": { "en": "", "zh": "改裝3", "ja": "カスタム3" },
+      "description": { "en": "", "zh": "改裝畫面中可選擇晶片增加3枚！", "ja": "カスタム画面で選べるチップの枚数を+3!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part4/134-F020.webp",
+      "version": ""
+    },
+    {
+      "no": "111",
+      "id": "134-F021",
+      "title": { "en": "", "zh": "GIGA資料1", "ja": "ギガフォルダ1" },
+      "description": { "en": "", "zh": "可放入資料夾中的GIGA晶片增加1枚！", "ja": "フォルダに入れられるギガクラスチップの枚数を+1!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0A",
+      "image": "/images/exe4/ecard/part4/134-F021.webp",
+      "version": ""
+    },
+    {
+      "no": "112",
+      "id": "134-F022",
+      "title": { "en": "", "zh": "B + ← 發動技能", "ja": "B+左で技発動" },
+      "description": { "en": "", "zh": "輸入 B + ← 的命令便可發動三重裂解！", "ja": "B+左のコマンド入力で技が発動するようになる!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0D",
+      "image": "/images/exe4/ecard/part4/134-F022.webp",
+      "version": ""
+    },
+    {
+      "no": "113",
+      "id": "134-F023",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為廣域射擊3！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F023.webp",
+      "version": ""
+    },
+    {
+      "no": "114",
+      "id": "134-F024",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為雷電球3！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F024.webp",
+      "version": ""
+    },
+    {
+      "no": "115",
+      "id": "134-F025",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為風神球拍！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F025.webp",
+      "version": ""
+    },
+    {
+      "no": "116",
+      "id": "134-F026",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為MEGA能量炸彈！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F026.webp",
+      "version": ""
+    },
+    {
+      "no": "117",
+      "id": "134-F027",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為砲丸！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F027.webp",
+      "version": ""
+    },
+    {
+      "no": "118",
+      "id": "134-F028",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為BUG炸彈！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F028.webp",
+      "version": ""
+    },
+    {
+      "no": "119",
+      "id": "134-F029",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為寬刃！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F029.webp",
+      "version": ""
+    },
+    {
+      "no": "120",
+      "id": "134-F030",
+      "title": { "en": "", "zh": "集氣武器變更", "ja": "チャージ武器を変更" },
+      "description": { "en": "", "zh": "將 B 集氣攻擊時發射的武器改造為長刃！", "ja": "Bボタンのため撃ちで発射する武器を別のものに改造!" },
+      "effect": { "en": "", "zh": "", "ja": "" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "0E",
+      "image": "/images/exe4/ecard/part4/134-F030.webp",
+      "version": ""
+    }
+  ]
+}
