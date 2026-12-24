@@ -21,7 +21,7 @@
         "locationEn": "Undernet 2",
         "locationJp": "ウラインターネット2",
         "isRandom": false,
-        "note": "解放任務入口前戰鬥資料（第6話後）"
+        "note": "解放任務6 - 黑暗布魯斯"
       },
       {
         "versionType": "V3",
@@ -30,7 +30,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -39,7 +39,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
@@ -83,7 +83,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -92,7 +92,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
@@ -123,20 +123,20 @@
       {
         "versionType": "V2",
         "location": "歐蘭島區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe3/navi_location/magnetman_v2.webp",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "解放任務2之後，於解放入口前出現"
+        "note": "完成解放任務2"
       },
       {
         "versionType": "V3",
         "location": "秋原區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe3/navi_location/magnetman_knightman_v3.webp",
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -145,11 +145,11 @@
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -176,20 +176,20 @@
       {
         "versionType": "V2",
         "location": "歐蘭島區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/knightman_v2.webp",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "解放任務2之後，於解放入口前出現"
+        "note": "完成解放任務2"
       },
       {
         "versionType": "V3",
         "location": "秋原區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/magnetman_knightman_v3.webp",
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -198,11 +198,11 @@
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -229,20 +229,20 @@
       {
         "versionType": "V2",
         "location": "科學省區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/gyroman_v2.webp",
         "locationEn": "SciLab Area 2",
         "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "解放任務3之後，於解放入口前出現"
+        "note": "完成解放任務3"
       },
       {
         "versionType": "V3",
         "location": "奧蘭島區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/gyroman_shadowman_v3.webp",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -251,11 +251,11 @@
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -282,20 +282,20 @@
       {
         "versionType": "V2",
         "location": "科學省區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/shadowman_v2.webp",
         "locationEn": "SciLab Area 2",
         "locationJp": "科学省エリア2",
         "isRandom": false,
-        "note": "解放任務3之後，於解放入口前出現"
+        "note": "完成解放任務3"
       },
       {
         "versionType": "V3",
         "location": "奧蘭島區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/gyroman_shadowman_v3.webp",
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -304,11 +304,11 @@
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -335,20 +335,20 @@
       {
         "versionType": "V2",
         "location": "安多區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/napalmman_v2.webp",
         "locationEn": "End Area 1",
         "locationJp": "エンドエリア1",
         "isRandom": false,
-        "note": "解放任務4之後，於解放入口前出現"
+        "note": "完成解放任務4"
       },
       {
         "versionType": "V3",
         "location": "科學省區域 4",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/napalmman_tomahawkman_v3.webp",
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -357,11 +357,11 @@
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -388,20 +388,20 @@
       {
         "versionType": "V2",
         "location": "安多區域 1",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/tomahawkman_v2.webp",
         "locationEn": "End Area 1",
         "locationJp": "エンドエリア1",
         "isRandom": false,
-        "note": "解放任務4之後，於解放入口前出現"
+        "note": "完成解放任務4"
       },
       {
         "versionType": "V3",
         "location": "科學省區域 4",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/napalmman_tomahawkman_v3.webp",
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -410,11 +410,11 @@
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -441,20 +441,20 @@
       {
         "versionType": "V2",
         "location": "安多區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/searchman_v2.webp",
         "locationEn": "End Area 2",
         "locationJp": "エンドエリア2",
         "isRandom": false,
-        "note": "解放任務5之後，於解放入口前出現"
+        "note": "完成解放任務5"
       },
       {
         "versionType": "V3",
         "location": "安多區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/searchman_numberman_v3.webp",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -463,11 +463,11 @@
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
+        "note": ""
       },
       {
         "versionType": "DS",
-        "location": "無獨立頭目",
+        "location": "",
         "locationImage": "",
         "locationEn": "N/A",
         "locationJp": "なし",
@@ -494,20 +494,20 @@
       {
         "versionType": "V2",
         "location": "安多區域 2",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/numberman_v2.webp",
         "locationEn": "End Area 2",
         "locationJp": "エンドエリア2",
         "isRandom": false,
-        "note": "解放任務5之後，於解放入口前出現"
+        "note": "完成解放任務5"
       },
       {
         "versionType": "V3",
         "location": "安多區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/searchman_numberman_v3.webp",
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -516,16 +516,7 @@
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -546,21 +537,21 @@
       },
       {
         "versionType": "V2",
-        "location": "安多區域 5",
-        "locationImage": "",
-        "locationEn": "End Area 5",
-        "locationJp": "エンドエリア5",
+        "location": "裏網路 3",
+        "locationImage": "/images/exe5/navi_location/meddy_v2.webp",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット 3",
         "isRandom": false,
-        "note": "通過解放任務6後，於解放入口前出現戰鬥資料"
+        "note": "完成解放任務6"
       },
       {
         "versionType": "V3",
         "location": "安多區域 4",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/meddy_toadman_v3.webp",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -569,16 +560,7 @@
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -599,21 +581,21 @@
       },
       {
         "versionType": "V2",
-        "location": "安多區域 5",
-        "locationImage": "",
-        "locationEn": "End Area 5",
-        "locationJp": "エンドエリア5",
+        "location": "裏網路 3",
+        "locationImage": "/images/exe5/navi_location/toadman_v2.webp",
+        "locationEn": "Undernet 3",
+        "locationJp": "ウラインターネット 3",
         "isRandom": false,
-        "note": "通過解放任務6後，於解放入口前出現戰鬥資料"
+        "note": "完成解放任務6"
       },
       {
         "versionType": "V3",
         "location": "安多區域 4",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/meddy_toadman_v3.webp",
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -622,16 +604,7 @@
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -648,7 +621,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第1話頭目（秋原區域3／鑽孔機電腦4）"
+        "note": "解放任務1頭目"
       },
       {
         "versionType": "V2",
@@ -666,7 +639,7 @@
         "locationEn": "ACDC Area 3",
         "locationJp": "秋原エリア3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -675,16 +648,7 @@
         "locationEn": "ACDC Area 3",
         "locationJp": "秋原エリア3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -701,7 +665,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第2話頭目（奧蘭島區域3）"
+        "note": "解放任務2頭目"
       },
       {
         "versionType": "V2",
@@ -719,7 +683,7 @@
         "locationEn": "Oran Area 3",
         "locationJp": "オラン島エリア3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -728,16 +692,7 @@
         "locationEn": "Oran Area 3",
         "locationJp": "オラン島エリア3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -754,7 +709,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第3話頭目（科學省區域3）"
+        "note": "解放任務3頭目"
       },
       {
         "versionType": "V2",
@@ -772,7 +727,7 @@
         "locationEn": "SciLab Area 3",
         "locationJp": "科学省エリア3",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -781,16 +736,7 @@
         "locationEn": "SciLab Area 3",
         "locationJp": "科学省エリア3",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -807,7 +753,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第5話頭目（安多區域5／鯱魚城電腦4）"
+        "note": "解放任務5頭目"
       },
       {
         "versionType": "V2",
@@ -825,7 +771,7 @@
         "locationEn": "Undernet 4",
         "locationJp": "ウラインターネット4",
         "isRandom": false,
-        "note": "擊敗V2並登出後，於定點出現幽靈領航員"
+        "note": "擊敗V2後才會出現"
       },
       {
         "versionType": "SP",
@@ -834,16 +780,7 @@
         "locationEn": "Undernet 4",
         "locationJp": "ウラインターネット4",
         "isRandom": true,
-        "note": "擊敗V3後於該區域隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -855,30 +792,30 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "奧蘭島礦山（真人操作員對話）",
-        "locationImage": "",
+        "location": "歐蘭島廢礦山",
+        "locationImage": "/images/exe5/navi_location/gridman_v123.webp",
         "locationEn": "Oran Island Mine",
         "locationJp": "オラン島 鉱山",
         "isRandom": false,
-        "note": "現實世界與名人對話挑戰V1（第2話起）"
+        "note": "與名人對話(第2章後)"
       },
       {
         "versionType": "V2",
-        "location": "奧蘭島礦山（真人操作員對話）",
-        "locationImage": "",
+        "location": "歐蘭島廢礦山",
+        "locationImage": "/images/exe5/navi_location/gridman_v123.webp",
         "locationEn": "Oran Island Mine",
         "locationJp": "オラン島 鉱山",
         "isRandom": false,
-        "note": "擊敗V1且劇情推進至第4話後，再次對話挑戰V2"
+        "note": "與名人對話(第4章和擊敗V1)"
       },
       {
         "versionType": "V3",
-        "location": "奧蘭島礦山（真人操作員對話）",
-        "locationImage": "",
+        "location": "歐蘭島廢礦山",
+        "locationImage": "/images/exe5/navi_location/gridman_v123.webp",
         "locationEn": "Oran Island Mine",
         "locationJp": "オラン島 鉱山",
         "isRandom": false,
-        "note": "擊敗V2且劇情推進至第7話後，再次對話挑戰V3"
+        "note": "與名人對話(第7章和擊敗V3)"
       },
       {
         "versionType": "SP",
@@ -887,16 +824,7 @@
         "locationEn": "Oran Area 2",
         "locationJp": "オラン島エリア2",
         "isRandom": true,
-        "note": "擊敗V3後於奧蘭島區域2隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -908,30 +836,30 @@
     "locations": [
       {
         "versionType": "V1",
-        "location": "裏網路 1（由安多區域1進入）",
-        "locationImage": "",
+        "location": "裏網路 1",
+        "locationImage": "/images/exe5/navi_location/larkman_v123.webp",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": false,
-        "note": "第5話起於裏網路1高台對話挑戰V1"
+        "note": "第5章對話 (由安多區域1進入)"
       },
       {
         "versionType": "V2",
-        "location": "裏網路 1（由安多區域1進入）",
-        "locationImage": "",
+        "location": "裏網路 1",
+        "locationImage": "/images/exe5/navi_location/larkman_v123.webp",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": false,
-        "note": "擊敗V1且劇情推進至第6話後，再次對話挑戰V2"
+        "note": "第6章對話和擊敗V1 (由安多區域1進入)"
       },
       {
         "versionType": "V3",
-        "location": "裏網路 1（由安多區域1進入）",
-        "locationImage": "",
+        "location": "裏網路 1",
+        "locationImage": "/images/exe5/navi_location/larkman_v123.webp",
         "locationEn": "Undernet 1",
         "locationJp": "ウラインターネット1",
         "isRandom": false,
-        "note": "擊敗V2且劇情推進至第7話後，再次對話挑戰V3"
+        "note": "第7章對話V2 (由安多區域1進入)"
       },
       {
         "versionType": "SP",
@@ -940,16 +868,7 @@
         "locationEn": "Undernet 2",
         "locationJp": "ウラインターネット2",
         "isRandom": true,
-        "note": "擊敗V3後於裏網路2隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無獨立頭目",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "DS晶片由擊敗V3或低評價擊敗SP獲得"
+        "note": ""
       }
     ]
   },
@@ -966,7 +885,7 @@
         "locationEn": "Main Story",
         "locationJp": "メインストーリー",
         "isRandom": false,
-        "note": "第4話主線頭目（安多區域2）"
+        "note": "解放任務4頭目"
       },
       {
         "versionType": "V2",
@@ -976,33 +895,6 @@
         "locationJp": "ネビュラホールエリア6",
         "isRandom": false,
         "note": "混沌之主（Chaos Lord）任務中登場（Alpha形態）"
-      },
-      {
-        "versionType": "V3",
-        "location": "無",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "無V3幽靈形態"
-      },
-      {
-        "versionType": "SP",
-        "location": "無",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "無SP隨機遇敵"
-      },
-      {
-        "versionType": "DS",
-        "location": "無",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "無獨立領航員晶片（依善惡度變身）"
       }
     ]
   },
@@ -1047,15 +939,6 @@
         "locationJp": "ネビュラホールエリア6",
         "isRandom": true,
         "note": "擊敗星雲黑洞區域6的V3形態並登出後隨機遇敵（使用改造卡時會變為BassXX）"
-      },
-      {
-        "versionType": "DS",
-        "location": "無",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "佛魯迪晶片為GIGA級，無DS形態"
       }
     ]
   }
