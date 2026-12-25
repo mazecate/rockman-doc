@@ -941,5 +941,31 @@
         "note": "擊敗星雲黑洞區域6的V3形態並登出後隨機遇敵（使用改造卡時會變為BassXX）"
       }
     ]
+  },
+  {
+    "name": "星雲灰暗",
+    "nameEn": "",
+    "nameJp": "",
+    "gameVersion": "雙版本",
+    "locations": [
+      {
+        "versionType": "V1",
+        "location": "無",
+        "locationImage": "",
+        "locationEn": "N/A",
+        "locationJp": "なし",
+        "isRandom": false,
+        "note": "最終章頭目"
+      },
+      {
+        "versionType": "SP",
+        "location": "",
+        "locationImage": "",
+        "locationEn": "",
+        "locationJp": "",
+        "isRandom": true,
+        "note": "(集齊7徽章)"
+      }
+    ]
   }
 ]

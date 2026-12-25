@@ -3,6 +3,19 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "秋原區域2", "price": "3200Z", "locationImage": "" },
 	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "秋原區域2", "price": "5000Z", "locationImage": "" },
 
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "歐蘭島區域1", "price": "2500Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "歐蘭島區域1", "price": "6000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "歐蘭島區域1", "price": "10000Z", "locationImage": "" },
+
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "安多區域1", "price": "6000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "安多區域1", "price": "10000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "安多區域1", "price": "14000Z", "locationImage": "" },
+
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "10000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "15000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "20000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "30000Z", "locationImage": "" },
+
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "locationImage": "/images/exe5/powerup/hp_01.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "題材的電腦", "locationImage": "/images/exe5/powerup/hp_02.webp" },
 	
@@ -30,6 +43,8 @@
 	
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "歐蘭島區域2", "locationImage": "/images/exe5/powerup/hp_21.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "道管裝置的電腦", "locationImage": "/images/exe5/powerup/hp_22.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "工廠的電腦1", "locationImage": "/images/exe5/powerup/hp_23.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "工廠的電腦3", "locationImage": "/images/exe5/powerup/hp_24.webp" },
 	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },
@@ -61,10 +76,12 @@
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "資訊板的電腦3", "value": 3, "locationImage": "/images/exe5/powerup/reg_22.webp" },
 	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "過去的科學省打印機旁的紙盒", "value": 1, "locationImage": "/images/exe5/powerup/reg_23.webp" },
+	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "工廠的電腦2", "value": 3, "locationImage": "/images/exe5/powerup/reg_24.webp" },
 
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦3", "locationImage": "/images/exe5/powerup/side_mem_01.webp" },
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "引擎的電腦", "locationImage": "/images/exe5/powerup/side_mem_02.webp" },
 	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "安多市城堡入口的接待櫃台", "locationImage": "/images/exe5/powerup/side_mem_03.webp" },
+	{ "type": "sub", "name": "副記憶體", "method": "神秘數據（藍色）", "location": "工廠的電腦4", "locationImage": "" },
 	
 	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "豪華客船電腦4", "locationImage": "/images/exe5/powerup/expand_mem_01.webp"  },
 	{ "type": "expand", "name": "擴充記憶體", "method": "神秘數據（藍色）", "location": "裏網路3", "locationImage": "/images/exe5/powerup/expand_mem_02.webp"  }

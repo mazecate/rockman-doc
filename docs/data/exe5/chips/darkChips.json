@@ -48,9 +48,9 @@
       },
       "element": "游標",
       "damage": 300,
-      "codes": [],
+      "codes": ["R"],
       "memory": "99 MB",
-      "drops": [],
+      "drops": ["晶片製造機的電腦"],
       "rarity": 5,
       "description": {
         "zh": "停止在周圍轉動的游標並進行攻擊吧",
