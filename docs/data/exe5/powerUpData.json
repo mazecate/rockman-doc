@@ -11,10 +11,15 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "安多區域1", "price": "10000Z", "locationImage": "" },
 	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "安多區域1", "price": "14000Z", "locationImage": "" },
 
-	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "10000Z", "locationImage": "" },
-	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "15000Z", "locationImage": "" },
-	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "20000Z", "locationImage": "" },
-	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裡網路3", "price": "30000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裹網路3", "price": "10000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裹網路3", "price": "15000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裹網路3", "price": "20000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "裹網路3", "price": "30000Z", "locationImage": "" },
+
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "星雲區域2", "price": "20000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "星雲區域2", "price": "26000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "星雲區域2", "price": "34000Z", "locationImage": "" },
+	{ "type": "hp", "name": "HP記憶體", "method": "網路商人購入", "location": "星雲區域2", "price": "50000Z", "locationImage": "" },
 
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "locationImage": "/images/exe5/powerup/hp_01.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "題材的電腦", "locationImage": "/images/exe5/powerup/hp_02.webp" },

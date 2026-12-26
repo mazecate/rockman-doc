@@ -21,12 +21,12 @@
         "locationEn": "Undernet 2",
         "locationJp": "ウラインターネット2",
         "isRandom": false,
-        "note": "解放任務6 - 黑暗布魯斯"
+        "note": "解放任務6頭目"
       },
       {
         "versionType": "V3",
         "location": "裏網路 3",
-        "locationImage": "",
+        "locationImage": "/images/exe3/navi_location/protoman_colonel_v3.webp",
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
@@ -74,12 +74,12 @@
         "locationEn": "Undernet 2",
         "locationJp": "ウラインターネット2",
         "isRandom": false,
-        "note": "解放任務入口前戰鬥資料（第6話後）"
+        "note": "解放任務6頭目"
       },
       {
         "versionType": "V3",
         "location": "裏網路 3",
-        "locationImage": "",
+        "locationImage": "/images/exe3/navi_location/protoman_colonel_v3.webp",
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
@@ -630,7 +630,7 @@
         "locationEn": "Factory Comp 1",
         "locationJp": "工場の電脳1",
         "isRandom": false,
-        "note": "第7話最終迷宮內定點出現"
+        "note": "最終章"
       },
       {
         "versionType": "V3",
@@ -674,7 +674,7 @@
         "locationEn": "Factory Comp 2",
         "locationJp": "工場の電脳2",
         "isRandom": false,
-        "note": "第7話最終迷宮內定點出現"
+        "note": "最終章"
       },
       {
         "versionType": "V3",
@@ -718,7 +718,7 @@
         "locationEn": "Factory Comp 3",
         "locationJp": "工場の電脳3",
         "isRandom": false,
-        "note": "第7話最終迷宮內定點出現"
+        "note": "最終章"
       },
       {
         "versionType": "V3",
@@ -762,7 +762,7 @@
         "locationEn": "Factory Comp 4",
         "locationJp": "工場の電脳4",
         "isRandom": false,
-        "note": "第7話最終迷宮內定點出現"
+        "note": "最終章"
       },
       {
         "versionType": "V3",
