@@ -13,7 +13,8 @@
       { "name": "超級火神砲 S", "nameEn": "", "nameJp": "スーパーバルカン S", "price": 9800, "quantity": 1 },
       { "name": "快速量表 Q", "nameEn": "", "nameJp": "クイックゲージ Q", "price": 10000, "quantity": 1 },
       { "name": "憤怒元素 K", "nameEn": "", "nameJp": "エレメントレイジ K", "price": 12000, "quantity": 1 },
-      { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "blues" }
+      { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "teamBlues" },
+      { "name": "??? D", "nameEn": "", "nameJp": "フェニックス D", "price": 25000, "quantity": 1, "version": "teamColonel" }
     ]
   },
   {
@@ -108,11 +109,11 @@
 		"currency": "Zenny",
 		"items": [
 			{ "name": "HP+50 (白色)", "nameEn": "HP+50 (White)", "nameJp": "HP+50 (白)", "price": 1300, "quantity": 1, "version": "" },
-			{ "name": "靈魂時間+1 (粉紅色)", "nameEn": "(White)", "nameJp": "(白)", "price": 3800, "quantity": 1, "version": "" },
-			{ "name": "MEGA資料1 (綠色)", "nameEn": "(Green)", "nameJp": "(綠)", "price": 4700, "quantity": 1, "version": "" },
-			{ "name": "自我回復 (粉紅色)", "nameEn": "(Pink)", "nameJp": "(ピンク)", "price": 5500, "quantity": 1, "version": "" },
+			{ "name": "靈魂時間+1 (粉紅色)", "nameEn": "(White)", "nameJp": "ソウルタイム+1 (ピンク)", "price": 3800, "quantity": 1, "version": "" },
+			{ "name": "MEGA資料1 (綠色)", "nameEn": "(Green)", "nameJp": "メガフォルダ+1 (綠)", "price": 4700, "quantity": 1, "version": "" },
+			{ "name": "自我回復 (粉紅色)", "nameEn": "(Pink)", "nameJp": "セルフリカバリー (ピンク)", "price": 5500, "quantity": 1, "version": "" },
 			{ "name": "HP+200 (白色)", "nameEn": "HP+200 (White)", "nameJp": "HP+200 (白)", "price": 6000, "quantity": 1, "version": "" },
-			{ "name": "超級裝甲 (紅色)", "nameEn": "(Red)", "nameJp": "()", "price": 7800, "quantity": 1, "version": "" }
+			{ "name": "超級裝甲 (紅色)", "nameEn": "(Red)", "nameJp": "スーパーアーマー (赤)", "price": 7800, "quantity": 1, "version": "" }
 		]
 	},
 	{
@@ -121,12 +122,12 @@
     "shopNameJp": "ウラインターネット 3",
 		"currency": "Zenny",
 		"items": [
-			{ "name": "我是魚 (藍色)", "nameEn": "(Blue)", "nameJp": "", "price": 4200, "quantity": 1, "version": "" },
-			{ "name": "改裝1 (藍色)", "nameEn": "(Blue)", "nameJp": "", "price": 5500, "quantity": 1, "version": "" },
-			{ "name": "叢林地帶 (綠色)", "nameEn": "(Green)", "nameJp": "(綠)", "price": 6000, "quantity": 1, "version": "" },
-			{ "name": "反射 (白色)", "nameEn": "(White)", "nameJp": "(白)", "price": 8700, "quantity": 1, "version": "" },
+			{ "name": "我是魚 (藍色)", "nameEn": "(Blue)", "nameJp": "アイムフィッシュ (青)", "price": 4200, "quantity": 1, "version": "" },
+			{ "name": "改裝1 (藍色)", "nameEn": "(Blue)", "nameJp": "カスタム1 (青)", "price": 5500, "quantity": 1, "version": "" },
+			{ "name": "叢林地帶 (綠色)", "nameEn": "(Green)", "nameJp": "ジャングルランド (綠)", "price": 6000, "quantity": 1, "version": "" },
+			{ "name": "反射 (白色)", "nameEn": "(White)", "nameJp": "リフレクト (白)", "price": 8700, "quantity": 1, "version": "" },
 			{ "name": "HP+400 (白色)", "nameEn": "HP+400 (White)", "nameJp": "HP+400 (白)", "price": 10000, "quantity": 1, "version": "" },
-			{ "name": "BUG停止器 (白色)", "nameEn": "(White)", "nameJp": "()", "price": 13000, "quantity": 1, "version": "" }
+			{ "name": "BUG停止器 (白色)", "nameEn": "(White)", "nameJp": "バグストッパー (白)", "price": 13000, "quantity": 1, "version": "" }
 		]
 	},
 	{
@@ -136,12 +137,12 @@
 		"currency": "bugFrag",
     "type": "Bug碎片",
 		"items": [
-			{ "name": "自動跑步 (紅色)", "nameEn": "", "nameJp": "", "price": "8 個", "quantity": 1, "version": "" },
-			{ "name": "風神球拍 B", "nameEn": "", "nameJp": "", "price": "12 個", "quantity": 1, "version": "" },
-			{ "name": "百萬富翁 (綠色)", "nameEn": "(Green)", "nameJp": "(綠)", "price": "22 個", "quantity": 1, "version": "" },
-			{ "name": "岩漿種子 P", "nameEn": "", "nameJp": "", "price": "26 個", "quantity": 1, "version": "" },
-			{ "name": "漂浮鞋 (藍色)", "nameEn": "", "nameJp": "", "price": "40 個", "quantity": 1, "version": "" },
-			{ "name": "騷靈 P", "nameEn": "", "nameJp": "", "price": "60 個", "quantity": 1, "version": "" }
+			{ "name": "自動跑步 (紅色)", "nameEn": "", "nameJp": "オートランニング (赤)", "price": "8 個", "quantity": 1, "version": "" },
+			{ "name": "風神球拍 B", "nameEn": "", "nameJp": "フウジンラケット B", "price": "12 個", "quantity": 1, "version": "" },
+			{ "name": "百萬富翁 (綠色)", "nameEn": "(Green)", "nameJp": "ミリオネア (綠)", "price": "22 個", "quantity": 1, "version": "" },
+			{ "name": "岩漿種子 P", "nameEn": "", "nameJp": "マグマシード P", "price": "26 個", "quantity": 1, "version": "" },
+			{ "name": "漂浮鞋 (藍色)", "nameEn": "", "nameJp": "フロートシューズ (青)", "price": "40 個", "quantity": 1, "version": "" },
+			{ "name": "騷靈 P", "nameEn": "", "nameJp": "ポルターガイスト P", "price": "60 個", "quantity": 1, "version": "" }
 		]
 	},
 	{
@@ -151,12 +152,13 @@
 		"currency": "bugFrag",
     "type": "Bug碎片",
 		"items": [
-			{ "name": "忍術衝刺 (藍色)", "nameEn": "", "nameJp": "", "price": "20 個", "quantity": 1, "version": "" },
-			{ "name": "大洪水 D", "nameEn": "", "nameJp": "", "price": "26 個", "quantity": 1, "version": "" },
-			{ "name": "HP+300 (黃色)", "nameEn": "(Yellow)", "nameJp": "(黃)", "price": "30 個", "quantity": 1, "version": "" },
-			{ "name": "攻擊+30 *", "nameEn": "", "nameJp": "", "price": "50 個", "quantity": 1, "version": "" },
-			{ "name": "GIGA資料1 (紅色)", "nameEn": "", "nameJp": "", "price": "90 個", "quantity": 1, "version": "" },
-			{ "name": "詛咒BUG C", "nameEn": "", "nameJp": "", "price": "100 個", "quantity": 1, "version": "" }
+			{ "name": "忍術衝刺 (藍色)", "nameEn": "", "nameJp": "シノビダッシュ (青)", "price": "20 個", "quantity": 1, "version": "" },
+			{ "name": "大洪水 D", "nameEn": "", "nameJp": "ダイコウズイ D", "price": "26 個", "quantity": 1, "version": "" },
+			{ "name": "HP+300 (黃色)", "nameEn": "HP+300 (Yellow)", "nameJp": "HP+300 (黃)", "price": "30 個", "quantity": 1, "version": "" },
+			{ "name": "攻擊+30 *", "nameEn": "", "nameJp": "アタック+30 *", "price": "50 個", "quantity": 1, "version": "" },
+			{ "name": "GIGA資料1 (紅色)", "nameEn": "", "nameJp": "ギガフォルダ1 (赤)", "price": "90 個", "quantity": 1, "version": "" },
+			{ "name": "詛咒BUG C", "nameEn": "", "nameJp": "カースオブバグ C", "price": "100 個", "quantity": 1, "version": "teamBlues" },
+			{ "name": "??? C", "nameEn": "", "nameJp": "バグチャージ B", "price": "100 個", "quantity": 1, "version": "teamColonel" }
 		]
 	},
   {
