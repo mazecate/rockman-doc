@@ -18,6 +18,31 @@
     ]
   },
   {
+    "shopName": "日暮屋大拍賣",
+    "shopNameEn": "Higsby's Chip Shop - Bargain Bin",
+    "shopNameJp": "ヒグレヤ·ワゴンセール",
+    "currency": "Zenny",
+    "type": "網絡商人",
+    "items": [
+      { "name": "迷你炸彈 *", "nameEn": "", "nameJp": "ミニボム *", "price": 300, "quantity": 1 },
+      { "name": "火神砲1 *", "nameEn": "", "nameJp": "バルカン1 *", "price": 400, "quantity": 1 },
+      { "name": "防護罩 *", "nameEn": "", "nameJp": "バリア *", "price": 600, "quantity": 1 },
+      { "name": "雷電球 *", "nameEn": "", "nameJp": "サンダーボール *", "price": 1000, "quantity": 1 },
+      { "name": "色點 *", "nameEn": "", "nameJp": "カラーポイント *", "price": 2500, "quantity": 1 },
+      { "name": "迴力鏢 *", "nameEn": "", "nameJp": "ブーメラン *", "price": 5000, "quantity": 1 }
+    ]
+  },
+  {
+    "shopName": "日暮屋展示棚架",
+    "shopNameEn": "Higsby's Showcase",
+    "shopNameJp": "ヒグレヤ·チップが飾ってある棚",
+    "currency": "Zenny",
+    "type": "網絡商人",
+    "items": [
+      { "name": "強戈 *", "nameEn": "", "nameJp": "", "price": 7300, "quantity": 1 }
+    ]
+  },
+  {
     "shopName": "秋原區域2",
     "shopNameEn": "ACDC Area 2",
     "shopNameJp": "秋原エリア2",
