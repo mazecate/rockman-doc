@@ -30,7 +30,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -83,7 +83,7 @@
         "locationEn": "Undernet 3",
         "locationJp": "ウラインターネット3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -136,7 +136,7 @@
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -189,7 +189,7 @@
         "locationEn": "ACDC Area 1",
         "locationJp": "秋原エリア1",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -242,7 +242,7 @@
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -295,7 +295,7 @@
         "locationEn": "Oran Area 1",
         "locationJp": "オラン島エリア1",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -348,7 +348,7 @@
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -401,7 +401,7 @@
         "locationEn": "SciLab Area 4",
         "locationJp": "科学省エリア4",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -454,7 +454,7 @@
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -507,7 +507,7 @@
         "locationEn": "End Area 3",
         "locationJp": "エンドエリア3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -551,7 +551,7 @@
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -595,7 +595,7 @@
         "locationEn": "End Area 4",
         "locationJp": "エンドエリア4",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -635,11 +635,11 @@
       {
         "versionType": "V3",
         "location": "秋原區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/blizzardman_v3.webp",
         "locationEn": "ACDC Area 3",
         "locationJp": "秋原エリア3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -678,16 +678,16 @@
       },
       {
         "versionType": "V3",
-        "location": "奧蘭島區域 3",
-        "locationImage": "",
+        "location": "歐蘭島區域 3",
+        "locationImage": "/images/exe5/navi_location/shademan_v3.webp",
         "locationEn": "Oran Area 3",
         "locationJp": "オラン島エリア3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
-        "location": "奧蘭島區域 3",
+        "location": "歐蘭島區域 3",
         "locationImage": "",
         "locationEn": "Oran Area 3",
         "locationJp": "オラン島エリア3",
@@ -723,11 +723,11 @@
       {
         "versionType": "V3",
         "location": "科學省區域 3",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/cloudman_v3.webp",
         "locationEn": "SciLab Area 3",
         "locationJp": "科学省エリア3",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -767,11 +767,11 @@
       {
         "versionType": "V3",
         "location": "裏網路 4",
-        "locationImage": "",
+        "locationImage": "/images/exe5/navi_location/cosmoman_v3.webp",
         "locationEn": "Undernet 4",
         "locationJp": "ウラインターネット4",
         "isRandom": false,
-        "note": "擊敗V2後才會出現"
+        "note": ""
       },
       {
         "versionType": "SP",
@@ -904,15 +904,6 @@
     "nameJp": "フォルテ",
     "gameVersion": "雙版本",
     "locations": [
-      {
-        "versionType": "V1",
-        "location": "無",
-        "locationImage": "",
-        "locationEn": "N/A",
-        "locationJp": "なし",
-        "isRandom": false,
-        "note": "本編主線不登場，破關後於隱藏區域登場"
-      },
       {
         "versionType": "V2",
         "location": "星雲黑洞區域 4",
