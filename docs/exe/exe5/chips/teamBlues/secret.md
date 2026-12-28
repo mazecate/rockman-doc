@@ -6,7 +6,7 @@ aside: false
 # EXE 5 布魯斯小隊秘密晶片圖鑑
 
 <script setup>
-  import chipsData from '@/data/exe5/chips/bluesSecretChip.json'
+  import chipsData from '@/data/exe5/chips/teamBluesSecretChip.json'
 </script>
 
 <ClientOnly>
