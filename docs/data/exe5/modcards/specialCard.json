@@ -1,0 +1,161 @@
+{
+  "series": "exe5-special-card",
+  "data": [
+    {
+      "no": "001",
+      "id": "136-C001",
+      "title": { "en": "", "zh": "夢幻病毒", "ja": "ドリームウイルス" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+10%\n初始夢之靈", "ja": "HP+10%\nファーストドリームオーラ" },
+      "side_effect": { "en": "", "zh": "改裝受傷BUG", "ja": "カスタムダメージバグ" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C001.webp",
+      "version": "",
+      "memory": "55MB"
+    },
+    {
+      "no": "002",
+      "id": "136-C002",
+      "title": { "en": "", "zh": "戈斯巴魯", "ja": "ゴスペル" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+600", "ja": "HP+600" },
+      "side_effect": { "en": "", "zh": "狀態異常BUG\n心靈之窗BUG\n戰鬥中 HP BUG\n改裝中HP BUG", "ja": "ステータスバグ\nココロウインドウバグ\nバトル中HPバグ\nカスタム中HPバグ" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C002.webp",
+      "version": "",
+      "memory": "60MB"
+    },
+    {
+      "no": "003",
+      "id": "136-C003",
+      "title": { "en": "", "zh": "賽雷納德", "ja": "セレナード" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "使用晶片時回復\nB集氣：反射", "ja": "チップ使用時にリカバリー\nBボタンためうちでリフレクト" },
+      "side_effect": { "en": "", "zh": "HP-20%", "ja": "HP-20%" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C003.webp",
+      "version": "",
+      "memory": "50MB"
+    },
+    {
+      "no": "004",
+      "id": "136-C004",
+      "title": { "en": "", "zh": "原型", "ja": "プロト" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+100\nGIGA資料+2", "ja": "HP+100\nギガフォルダ+2" },
+      "side_effect": { "en": "", "zh": "改裝-3", "ja": "カスタム-3" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C004.webp",
+      "version": "",
+      "memory": "55MB"
+    },
+    {
+      "no": "005",
+      "id": "136-C005",
+      "title": { "en": "", "zh": "佛魯迪GS", "ja": "フォルテGS" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "集氣射擊附加HP BUG效果\nHP+300", "ja": "チャージショットにHPバグ\nHP+300" },
+      "side_effect": { "en": "", "zh": "狀態異常BUG", "ja": "ステータスバグ" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C005.webp",
+      "version": "",
+      "memory": "59MB"
+    },
+    {
+      "no": "006",
+      "id": "136-C006",
+      "title": { "en": "", "zh": "迪歐", "ja": "デューオ" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+40%\nGIGA資料+1\nMEGA資料+1", "ja": "HP+40%\nギガフォルダ+1\nメガフォルダ+1" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C006.webp",
+      "version": "",
+      "memory": "70MB"
+    },
+    {
+      "no": "007",
+      "id": "136-C007",
+      "title": { "en": "", "zh": "佛魯迪 XX", "ja": "フォルテXX" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+400\n飛行鞋\n漂浮鞋\n初始防護罩200", "ja": "HP+400\nエアシューズ\nフロートシューズ\nファーストバリア200" },
+      "side_effect": { "en": "", "zh": "戰鬥中HP BUG", "ja": "バトル中HPバグ" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C007.webp",
+      "version": "",
+      "memory": "70MB"
+    },
+    {
+      "no": "008",
+      "id": "136-C008",
+      "title": { "en": "", "zh": "星雲灰暗", "ja": "ネビュラグレイ" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "B集氣：黑暗劍", "ja": "Bためうちでダークソード" },
+      "side_effect": { "en": "", "zh": "戰鬥中HP BUG\nHP-30%\n改裝中HP BUG", "ja": "バトル中HPバグ\nHP-30%\nカスタム中HPバグ" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C008.webp",
+      "version": "",
+      "memory": "70MB"
+    },
+    {
+      "no": "009",
+      "id": "136-C009",
+      "title": { "en": "", "zh": "爸爸的修正程式", "ja": "パパの修正プログラム" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "BUG 停止器", "ja": "バグストッパー" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C009.webp",
+      "version": "",
+      "memory": "50MB"
+    },
+    {
+      "no": "010",
+      "id": "136-C010",
+      "title": { "en": "", "zh": "光 彩斗", "ja": "光 彩斗" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "攻擊×2\nMEGA資料+2\nGIGA資料+1\n改裝+3", "ja": "アタック×2\nメガフォルダ+2\nギガフォルダ+1\nカスタム+3" },
+      "side_effect": { "en": "", "zh": "HP-50%", "ja": "HP-50%" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-C010.webp",
+      "version": "",
+      "memory": "80MB"
+    },
+    {
+      "no": "011",
+      "id": "136-D001",
+      "title": { "en": "", "zh": "佛魯迪交錯洛克人【TEAM BLUES】", "ja": "フォルテクロスロックマン" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+200\n超級裝甲\n三重子彈\nB 集氣：高速亂射\n變身為佛魯迪交錯洛克人", "ja": "HP+200\nスーパーアーマー\nBボタンでトリプルバスター\nBためうちでシューティングバスター\nロックマンの姿がFCR（金）に変化" },
+      "side_effect": { "en": "", "zh": "MEGA資料-2", "ja": "メガフォルダ-2" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-D001.webp",
+      "version": "TEAM-BLUES",
+      "memory": "70MB"
+    },
+    {
+      "no": "012",
+      "id": "136-D001",
+      "title": { "en": "", "zh": "佛魯迪交錯洛克人【TEAM COLONEL】", "ja": "フォルテクロスロックマン" },
+      "description": { "en": "", "zh": "", "ja": "" },
+      "effect": { "en": "", "zh": "HP+20%\n漂浮鞋\n三重子彈\nB 集氣：地獄轉輪\n變身為佛魯迪交錯洛克人", "ja": "HP+20%\nフロートシューズ\nBボタンでトリプルバスター\nBためうちでヘルズローリング\nロックマンの姿がFCR（銀）に変化" },
+      "side_effect": { "en": "", "zh": "MEGA資料-2", "ja": "メガフォルダ-2" },
+      "address": "",
+      "image": "/images/exe5/ecard/rare/136-D001.webp",
+      "version": "TEAM-COLONEL",
+      "memory": "70MB"
+    },
+    {
+      "no": "013",
+      "id": "",
+      "title": { "en": "", "zh": "彌補戰鬥晶片套組", "ja": "補填バトルチップセット" },
+      "description": { "en": "", "zh": "※每個版本只能載入1次", "ja": "※各バージョンで1回だけ読み込めます" },
+      "effect": { "en": "", "zh": "「替身 *」\n「超級北風 *」\n「偷竊復仇 F」\n「稻草人 T」", "ja": "「カワリミ *」\n「スーパーキタカゼ *」\n「スチールリベンジ F」\n「ワラニンギョウ T」" },
+      "side_effect": { "en": "", "zh": "", "ja": "" },
+      "address": "",
+      "image": "",
+      "version": "",
+      "memory": ""
+    }
+  ]
+}

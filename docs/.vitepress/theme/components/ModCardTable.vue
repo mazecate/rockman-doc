@@ -87,12 +87,12 @@ const getVersionMeta = (version?: string | null) => {
       return { key: 'exe4-red-sun', icon: '☀️', label: 'EXE4 紅日' }
     case 'exe4':
       return { key: 'exe4', icon: '🎮', label: 'EXE4' }
-    case 'exe5-team-protoman':
-    case 'exe5-protoman':
-    case 'team-protoman':
-    case 'protoman':
+    case 'exe5-team-blues':
+    case 'exe5-blues':
+    case 'team-blues':
+    case 'blues':
     case '布魯斯隊':
-      return { key: 'exe5-team-protoman', icon: '🔵', label: 'EXE5 布魯斯隊' }
+      return { key: 'exe5-team-blues', icon: '🔵', label: 'EXE5 布魯斯隊' }
     case 'exe5-team-colonel':
     case 'exe5-colonel':
     case 'team-colonel':
