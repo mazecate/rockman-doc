@@ -39,7 +39,7 @@
 										{{ chip.element }}
 									</span>
 								</td>
-								<!-- Memory 內容 -->
+								<!-- Memory 內容  -->
 								<td v-if="hasMemory">
 									{{ 'memory' in chip && chip.memory !== undefined ? chip.memory : '-' }}
 								</td>
