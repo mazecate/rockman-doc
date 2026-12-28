@@ -51,6 +51,7 @@
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "工廠的電腦1", "locationImage": "/images/exe5/powerup/hp_23.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "工廠的電腦3", "locationImage": "/images/exe5/powerup/hp_24.webp" },
 	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "安多市的天守外觀的男人(完成表關後)", "locationImage": "/images/exe5/powerup/hp_25.webp" },
+	{ "type": "hp", "name": "HP記憶體", "method": "神秘數據（藍色）", "location": "星雲黑洞區域2", "locationImage": "/images/exe5/powerup/hp_26.webp" },
 	
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "狗屋的電腦", "value": 2, "locationImage": "/images/exe5/powerup/reg_01.webp" },
 	{ "type": "reg", "name": "常規強化", "method": "神秘數據（藍色）", "location": "迪卡歐的首頁", "value": 1, "locationImage": "/images/exe5/powerup/reg_02.webp" },

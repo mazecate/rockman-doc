@@ -113,7 +113,7 @@
     ]
   },
   {
-    "shopName": "星雲區域2",
+    "shopName": "星雲黑洞區域2",
     "shopNameEn": "Nebula Area 2",
     "shopNameJp": "ネビュラホールエリア 2",
     "currency": "Zenny",
@@ -123,10 +123,10 @@
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 26000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 34000, "quantity": 1 },
       { "name": "HP記憶體", "nameEn": "HP Memory", "nameJp": "HPメモリ", "price": 50000, "quantity": 1 },
-      { "name": "??? R", "nameEn": "", "nameJp": "バグボム R", "price": 10000, "quantity": 1 },
-      { "name": "??? N", "nameEn": "", "nameJp": "ノイズストーム N", "price": 16000, "quantity": 1 },
-      { "name": "??? Z", "nameEn": "", "nameJp": "ワラニンギョウ Z", "price": 22000, "quantity": 1 },
-      { "name": "??? W", "nameEn": "", "nameJp": "ブラックウイング W", "price": 28000, "quantity": 1 }
+      { "name": "BUG炸彈 R", "nameEn": "", "nameJp": "バグボム R", "price": 10000, "quantity": 1 },
+      { "name": "噪音風暴 N", "nameEn": "", "nameJp": "ノイズストーム N", "price": 16000, "quantity": 1 },
+      { "name": "稻草人 Z", "nameEn": "", "nameJp": "ワラニンギョウ Z", "price": 22000, "quantity": 1 },
+      { "name": "黑色尾翼 W", "nameEn": "", "nameJp": "ブラックウイング W", "price": 28000, "quantity": 1 }
     ]
   },
 	{
