@@ -18,7 +18,7 @@ const cardList = computed<ModCardItem[]>(() =>
   Array.isArray(props.cards) ? props.cards : (props.cards?.data ?? [])
 )
 
-// exe4 -> 顯示改造位址、隱藏容量
+// exe4 -> 顯示改造位址 和 隱藏容量
 // exe5 / exe6 -> 顯示容量、隱藏改造位址
 // 其他或未指定 -> 兩者皆顯示
 const showAddress = computed(() => {
