@@ -1,0 +1,35 @@
+[
+  {
+    "no": "",
+    "id": "137-G001",
+    "title": { "en": "Double Beast W", "zh": "雙重野獸 W", "ja": "ダブルビースト W" },
+    "description": { "en": "", "zh": "獲得「雙重野獸 W」！\n※每個版本只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe6/ecard/activity-chip/137-G001.webp",
+    "version": ""
+  },
+  {
+    "no": "",
+    "id": "137-G002",
+    "title": { "en": "Gregar X", "zh": "庫雷卡 X", "ja": "グレイガ X" },
+    "description": { "en": "", "zh": "獲得「庫雷卡 X」！\n※CYBEAST GREGAR版本專用\n※只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe6/ecard/activity-chip/137-G002.webp",
+    "version": "Gregar"
+  },
+  {
+    "no": "",
+    "id": "137-G002",
+    "title": { "en": "Falzar X", "zh": "法爾沙 X", "ja": "ファルザー X" },
+    "description": { "en": "", "zh": "獲得「法爾沙 X」！\n※CYBEAST FALZAR版本專用\n※只能載入1次", "ja": "" },
+    "effect": { "en": "", "zh": "", "ja": "" },
+    "side_effect": { "en": "", "zh": "", "ja": "" },
+    "address": "",
+    "image": "/images/exe6/ecard/activity-chip/137-G002.webp",
+    "version": "Falzar"
+  }
+]

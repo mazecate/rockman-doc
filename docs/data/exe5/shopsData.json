@@ -6,11 +6,11 @@
     "currency": "Zenny",
     "type": "網絡商人",
     "items": [
-      { "name": "溜溜球 D", "nameEn": "", "nameJp": "ヨーヨー D", "price": 5800, "quantity": 1 },
-      { "name": "盲目 D", "nameEn": "", "nameJp": "ブラインド D", "price": 6500, "quantity": 1 },
-      { "name": "冰之種子 A", "nameEn": "", "nameJp": "アイスシード A", "price": 7300, "quantity": 1 },
-      { "name": "太陽槍2 G", "nameEn": "", "nameJp": "ガンデルソル2 G", "price": 8400, "quantity": 1 },
-      { "name": "超級火神砲 S", "nameEn": "", "nameJp": "スーパーバルカン S", "price": 9800, "quantity": 1 },
+      { "name": "溜溜球 D", "nameEn": "", "nameJp": "ヨーヨー D", "price": 5800, "quantity": 3 },
+      { "name": "盲目 D", "nameEn": "", "nameJp": "ブラインド D", "price": 6500, "quantity": 3 },
+      { "name": "冰之種子 A", "nameEn": "", "nameJp": "アイスシード A", "price": 7300, "quantity": 3 },
+      { "name": "太陽槍2 G", "nameEn": "", "nameJp": "ガンデルソル2 G", "price": 8400, "quantity": 3 },
+      { "name": "超級火神砲 S", "nameEn": "", "nameJp": "スーパーバルカン S", "price": 9800, "quantity": 2 },
       { "name": "快速量表 Q", "nameEn": "", "nameJp": "クイックゲージ Q", "price": 10000, "quantity": 1 },
       { "name": "憤怒元素 K", "nameEn": "", "nameJp": "エレメントレイジ K", "price": 12000, "quantity": 1 },
       { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "teamBlues" },
@@ -39,7 +39,9 @@
     "currency": "Zenny",
     "type": "網絡商人",
     "items": [
-      { "name": "強戈 *", "nameEn": "", "nameJp": "", "price": 7300, "quantity": 1 }
+      { "name": "強戈 *", "nameEn": "", "nameJp": "", "price": 7300, "quantity": 1 },
+      { "name": "泡沫包覆 Y", "nameEn": "", "nameJp": "", "price": 4200, "quantity": 1 },
+      { "name": "數字球 N", "nameEn": "", "nameJp": "", "price": 9500, "quantity": 1 }
     ]
   },
   {
