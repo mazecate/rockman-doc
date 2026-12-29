@@ -1,0 +1,268 @@
+[
+  {
+    "no": 1,
+    "nameZh": "GIGA加農砲1",
+    "nameEn": "",
+    "damage": 400,
+    "combination": ["S001 加農砲 A", "S001 加農砲 B", "S001 加農砲 C"],
+    "description": "向前方敵人發射GIGA的加農砲攻擊！"
+  },
+  {
+    "no": 2,
+    "nameZh": "GIGA加農砲2",
+    "nameEn": "",
+    "damage": 500,
+    "combination": [
+      "S002 高超加農砲 D",
+      "S002 高超加農砲 E",
+      "S002 高超加農砲 F"
+    ],
+    "description": "向前方敵人發射GIGA的加農砲攻擊！"
+  },
+  {
+    "no": 3,
+    "nameZh": "GIGA加農砲3",
+    "nameEn": "",
+    "damage": 600,
+    "combination": [
+      "S003 MEGA加農砲 F",
+      "S003 MEGA加農砲 G",
+      "S003 MEGA加農砲 H"
+    ],
+    "description": "向前方敵人發射GIGA的加農砲攻擊！"
+  },
+  {
+    "no": 4,
+    "nameZh": "無限火神砲1",
+    "nameEn": "",
+    "damage": 20,
+    "combination": ["S005 火神砲1 C", "S005 火神砲1 D", "S005 火神砲1 E"],
+    "description": "向前方敵人發射20連發的必殺火神砲攻擊！"
+  },
+  {
+    "no": 5,
+    "nameZh": "無限火神砲2",
+    "nameEn": "",
+    "damage": 20,
+    "combination": ["S006 火神砲2 A", "S006 火神砲2 B", "S006 火神砲2 C"],
+    "description": "向前方敵人發射24連發的必殺火神砲攻擊！"
+  },
+  {
+    "no": 6,
+    "nameZh": "無限火神砲3",
+    "nameEn": "",
+    "damage": 20,
+    "combination": ["S007 火神砲3 L", "S007 火神砲3 M", "S007 火神砲3 N"],
+    "description": "向前方敵人發射28連發的必殺火神砲攻擊！"
+  },
+  {
+    "no": 7,
+    "nameZh": "瘋狂拳擊手1",
+    "nameEn": "",
+    "damage": 100,
+    "combination": ["S080 火焰拳1 O", "S080 火焰拳1 P", "S080 火焰拳1 Q"],
+    "description": "向前方各列連續揮出火焰之拳！"
+  },
+  {
+    "no": 8,
+    "nameZh": "瘋狂拳擊手2",
+    "nameEn": "",
+    "damage": 150,
+    "combination": ["S081 火焰拳2 H", "S081 火焰拳2 I", "S081 火焰拳2 J"],
+    "description": "向前方各列連續揮出火焰之拳！"
+  },
+  {
+    "no": 9,
+    "nameZh": "瘋狂拳擊手3",
+    "nameEn": "",
+    "damage": 200,
+    "combination": ["S082 火焰拳3 E", "S082 火焰拳3 F", "S082 火焰拳3 G"],
+    "description": "向前方各列連續揮出火焰之拳！"
+  },
+  {
+    "no": 10,
+    "nameZh": "超級廣域1",
+    "nameEn": "",
+    "damage": 100,
+    "combination": ["S018 廣域射擊1 L", "S018 廣域射擊1 M", "S018 廣域射擊1 N"],
+    "description": "可貫穿的3連射廣域射擊！"
+  },
+  {
+    "no": 11,
+    "nameZh": "超級廣域2",
+    "nameEn": "",
+    "damage": 120,
+    "combination": ["S019 廣域射擊2 E", "S019 廣域射擊2 F", "S019 廣域射擊2 G"],
+    "description": "可貫穿的3連射廣域射擊！"
+  },
+  {
+    "no": 12,
+    "nameZh": "超級廣域3",
+    "nameEn": "",
+    "damage": 140,
+    "combination": ["S020 廣域射擊3 S", "S020 廣域射擊3 T", "S020 廣域射擊3 U"],
+    "description": "可貫穿的3連射廣域射擊！"
+  },
+  {
+    "no": 13,
+    "nameZh": "搖星遊行1",
+    "nameEn": "",
+    "damage": 80,
+    "combination": ["S096 太空搖星1 G", "S096 太空搖星1 H", "S096 太空搖星1 I"],
+    "description": "搖搖晃晃前進的搖星遊行！讓對手麻痺！"
+  },
+  {
+    "no": 14,
+    "nameZh": "搖星遊行2",
+    "nameEn": "",
+    "damage": 110,
+    "combination": ["S097 太空搖星2 B", "S097 太空搖星2 C", "S097 太空搖星2 D"],
+    "description": "搖搖晃晃前進的搖星遊行！讓對手麻痺！"
+  },
+  {
+    "no": 15,
+    "nameZh": "搖星遊行3",
+    "nameEn": "",
+    "damage": 140,
+    "combination": ["S098 太空搖星3 S", "S098 太空搖星3 T", "S098 太空搖星3 U"],
+    "description": "搖搖晃晃前進的搖星遊行！讓對手麻痺！"
+  },
+  {
+    "no": 16,
+    "nameZh": "仙人掌之舞1",
+    "nameEn": "",
+    "damage": 30,
+    "combination": ["S024 仙人掌球1 H", "S024 仙人掌球1 I", "S024 仙人掌球1 J"],
+    "description": "讓敵方區域持續落下仙人掌球"
+  },
+  {
+    "no": 17,
+    "nameZh": "仙人掌之舞2",
+    "nameEn": "",
+    "damage": 40,
+    "combination": ["S025 仙人掌球2 Q", "S025 仙人掌球2 R", "S025 仙人掌球2 S"],
+    "description": "讓敵方區域持續落下仙人掌球"
+  },
+  {
+    "no": 18,
+    "nameZh": "仙人掌之舞3",
+    "nameEn": "",
+    "damage": 50,
+    "combination": ["S026 仙人掌球3 L", "S026 仙人掌球3 M", "S026 仙人掌球3 N"],
+    "description": "讓敵方區域持續落下仙人掌球"
+  },
+  {
+    "no": 19,
+    "nameZh": "超級爆破",
+    "nameEn": "",
+    "damage": 50,
+    "combination": ["S008 散射槍 C", "S008 散射槍 D", "S008 散射槍 E"],
+    "description": "擊中後會擴散至周圍的連續爆裂攻擊"
+  },
+  {
+    "no": 20,
+    "nameZh": "夢之劍",
+    "nameEn": "",
+    "damage": 400,
+    "combination": [
+      ["S051 劍 S", "S052 寬劍 S", "S053 長劍 S"],
+      ["S051 劍 L", "S054 寬刃 L", "S055 長刃 L"]
+    ],
+    "description": "橫2格縱3格範圍的巨大劍攻擊！"
+  },
+  {
+    "no": 21,
+    "nameZh": "偉哉溜溜球",
+    "nameEn": "",
+    "damage": 100,
+    "combination": ["S066 溜溜球 D", "S066 溜溜球 E", "S066 溜溜球 F"],
+    "description": "向縱向3列前進的溜溜球！"
+  },
+  {
+    "no": 22,
+    "nameZh": "地獄氣墊球",
+    "nameEn": "",
+    "damage": 100,
+    "combination": ["S070 氣墊球 Q", "S070 氣墊球 R", "S070 氣墊球 S"],
+    "description": "一面彈射一面前進的恐怖氣墊球攻擊！"
+  },
+  {
+    "no": 23,
+    "nameZh": "毒氣法老王",
+    "nameEn": "",
+    "damage": 0,
+    "combination": ["S043 BUG炸彈 A", "S156 死鬥3 A", "毒氣阿努比斯 A"],
+    "description": "在前方放置產生毒的法老王像"
+  },
+  {
+    "no": 24,
+    "nameZh": "宇宙監獄",
+    "nameEn": "",
+    "damage": 60,
+    "combination": [
+      ["S095 流星大地3 C", "S095 流星大地3 C", "M050 宇宙人SP C"],
+      ["S095 流星大地3 C", "S095 流星大地3 C", "M051 宇宙人DS C"]
+    ],
+    "description": "從宇宙洞召喚行星進行攻擊！"
+  },
+  {
+    "no": 25,
+    "nameZh": "野性燕子",
+    "nameEn": "",
+    "damage": 200,
+    "combination": [
+      ["S063 武士劍1 S", "S063 武士劍1 S", "M053 飛燕人SP S"],
+      ["S063 武士劍1 S", "S063 武士劍1 S", "M054 飛燕人DS S"]
+    ],
+    "description": "以必定通過的前方兩格作為軌道盤旋3次攻擊敵人"
+  },
+  {
+    "no": 26,
+    "nameZh": "橄欖球百萬踢",
+    "nameEn": "",
+    "damage": 180,
+    "combination": [
+      ["S010 標記加農砲2 F", "S010 標記加農砲2 F", "M056 橄欖球人SP F"],
+      ["S010 標記加農砲2 F", "S010 標記加農砲2 F", "M057 橄欖球人DS F"]
+    ],
+    "description": "向敵方區域踢出涵蓋4格範圍攻擊的球！"
+  },
+  {
+    "no": 27,
+    "nameZh": "巨大噪音",
+    "nameEn": "",
+    "damage": 400,
+    "combination": [
+      ["S014 脈衝光波3 S", "S014 脈衝光波3 S", "M044 陰暗人SP S"],
+      ["S014 脈衝光波3 S", "S014 脈衝光波3 S", "M045 陰暗人DS S"]
+    ],
+    "description": "最多向前延伸4格的巨大超音波！！"
+  },
+  {
+    "no": 28,
+    "nameZh": "GIGA定時炸彈",
+    "nameEn": "",
+    "damage": 600,
+    "combination": ["S113 定時炸彈1 H", "S114 定時炸彈2 H", "S115 定時炸彈3 H"],
+    "description": "在敵方區域的某處生成GIGA定時炸彈！"
+  },
+  {
+    "no": 29,
+    "nameZh": "貼身護衛",
+    "nameEn": "",
+    "damage": 70,
+    "combination": ["S172 替身 M", "S174 領航員徵用 M", "M014 妖刀村正 M"],
+    "description": "保鑣會投擲手裏劍來幫忙攻擊！"
+  },
+  {
+    "no": 30,
+    "nameZh": "吸血鬼淨化系統",
+    "nameEn": "",
+    "damage": 0,
+    "combination": [
+      ["S029 太陽槍3 D", "S029 太陽槍3 D", "M059 強戈SP D"],
+      ["S029 太陽槍3 D", "S029 太陽槍3 D", "M060 強戈DS D"]
+    ],
+    "description": "在正前方的格子設置吸血鬼淨化系統並向前方攻擊！"
+  }
+]
