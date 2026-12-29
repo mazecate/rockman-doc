@@ -1,0 +1,43 @@
+{
+  "series": "exe5-activity",
+  "data": [
+    {
+      "no": "1",
+      "name": {
+        "zh": "領袖突襲",
+        "en": "Leaders' Raid",
+        "ja": "リーダーズレイド"
+      },
+      "element": "無",
+      "damage": 200,
+      "codes": ["L"],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "混沌君主",
+        "en": "Lord of Chaos",
+        "ja": "ロードオブカオス"
+      },
+      "element": "無",
+      "damage": 500,
+      "codes": ["X"],
+      "memory": "99 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "",
+        "en": "",
+        "ja": ""
+      }
+    }
+  ]  
+}

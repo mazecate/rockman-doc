@@ -1,0 +1,4348 @@
+{
+  "series": "exe5-standard",
+  "data": [
+    {
+      "no": "1",
+      "name": {
+        "zh": "加農砲",
+        "en": "Cannon",
+        "ja": "キャノン"
+      },
+      "element": "無",
+      "damage": "40",
+      "codes": [
+        "A",
+        "B",
+        "C",
+        "*"
+      ],
+      "memory": "8 MB",
+      "drops": [
+        "加農彈"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "攻擊前方1名敵人",
+        "en": "Cannon to attack 1 enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "高超加農砲",
+        "en": "Hi Cannon",
+        "ja": "ハイキャノン"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "D",
+        "E",
+        "F"
+      ],
+      "memory": "24 MB",
+      "drops": [
+        "加農彈2"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "攻擊前方1名敵人",
+        "en": "Cannon to attack 1 enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "3",
+      "name": {
+        "zh": "MEGA加農砲",
+        "en": "Mega Cannon",
+        "ja": "メガキャノン"
+      },
+      "element": "無",
+      "damage": "120",
+      "codes": [
+        "F",
+        "G",
+        "H"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "加農彈3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "攻擊前方1名敵人",
+        "en": "Cannon to attack 1 enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "4",
+      "name": {
+        "zh": "空氣彈",
+        "en": "Air Shoot",
+        "ja": "エアシュート"
+      },
+      "element": "風",
+      "damage": "20",
+      "codes": [
+        "*"
+      ],
+      "memory": "6 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "擊中時能將對手擊退1格的空氣砲",
+        "en": "Knock enmy back 1 square",
+        "ja": ""
+      }
+    },
+    {
+      "no": "5",
+      "name": {
+        "zh": "火神砲1",
+        "en": "Vulcan 1",
+        "ja": "バルカン1"
+      },
+      "element": "無",
+      "damage": "10",
+      "codes": [
+        "C",
+        "D",
+        "E",
+        "*"
+      ],
+      "memory": "6 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "3連射火神砲擊中時可貫穿後方1格！",
+        "en": "3-shot to pierce 1 panel!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "6",
+      "name": {
+        "zh": "火神砲2",
+        "en": "Vulcan 2",
+        "ja": "バルカン2"
+      },
+      "element": "無",
+      "damage": "10",
+      "codes": [
+        "A",
+        "B",
+        "C"
+      ],
+      "memory": "18 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "5連射火神砲擊中時可貫穿後方1格！",
+        "en": "5-shot to pierce 1 panel!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "7",
+      "name": {
+        "zh": "火神砲3",
+        "en": "Vulcan 3",
+        "ja": "バルカン3"
+      },
+      "element": "無",
+      "damage": "10",
+      "codes": [
+        "L",
+        "M",
+        "N"
+      ],
+      "memory": "30 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "7連射火神砲擊中時可貫穿後方1格！",
+        "en": "7-shot to pierce 1 panel!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "8",
+      "name": {
+        "zh": "散射槍",
+        "en": "Spreader",
+        "ja": "スプレッドガン"
+      },
+      "element": "無",
+      "damage": "30",
+      "codes": [
+        "C",
+        "D",
+        "E",
+        "*"
+      ],
+      "memory": "10 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "對目標及其周圍1格進行廣範圍攻擊！",
+        "en": "Creates a large explosion",
+        "ja": ""
+      }
+    },
+    {
+      "no": "9",
+      "name": {
+        "zh": "標記加農砲1",
+        "en": "Mark Cannon 1",
+        "ja": "マークキャノン1"
+      },
+      "element": "游標",
+      "damage": "70",
+      "codes": [
+        "L",
+        "M",
+        "S"
+      ],
+      "memory": "18 MB",
+      "drops": [
+        "加農防"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "鎖定前方3列的敵人以加農砲攻擊！",
+        "en": "DoomerEX locks on 3 rows",
+        "ja": ""
+      }
+    },
+    {
+      "no": "10",
+      "name": {
+        "zh": "標記加農砲2",
+        "en": "Mark Cannon 2",
+        "ja": "マークキャノン2"
+      },
+      "element": "游標",
+      "damage": "100",
+      "codes": [
+        "D",
+        "F",
+        "Z"
+      ],
+      "memory": "27 MB",
+      "drops": [
+        "加農突"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "鎖定前方3列的敵人以加農砲攻擊！",
+        "en": "DoomerEX locks on 3 rows",
+        "ja": ""
+      }
+    },
+    {
+      "no": "11",
+      "name": {
+        "zh": "標記加農砲3",
+        "en": "Mark Cannon 3",
+        "ja": "マークキャノン3"
+      },
+      "element": "游標",
+      "damage": "130",
+      "codes": [
+        "E",
+        "R",
+        "Y"
+      ],
+      "memory": "36 MB",
+      "drops": [
+        "加農陸"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "鎖定前方3列的敵人以加農砲攻擊！",
+        "en": "DoomerEX locks on 3 rows",
+        "ja": ""
+      }
+    },
+    {
+      "no": "12",
+      "name": {
+        "zh": "脈衝光波1",
+        "en": "Pulsar 1",
+        "ja": "パルスビーム1"
+      },
+      "element": "無",
+      "damage": "70",
+      "codes": [
+        "F",
+        "P",
+        "T"
+      ],
+      "memory": "14 MB",
+      "drops": [
+        "脈衝蝠"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前施展音波攻擊！擊中物品時會擴散至周圍！",
+        "en": "Sonic attack spreads when hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "13",
+      "name": {
+        "zh": "脈衝光波2",
+        "en": "Pulsar 2",
+        "ja": "パルスビーム2"
+      },
+      "element": "無",
+      "damage": "90",
+      "codes": [
+        "E",
+        "G",
+        "M"
+      ],
+      "memory": "26 MB",
+      "drops": [
+        "脈衝魔"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前施展音波攻擊！擊中物品時會擴散至周圍！",
+        "en": "Sonic attack spreads when hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "14",
+      "name": {
+        "zh": "脈衝光波3",
+        "en": "Pulsar 3",
+        "ja": "パルスビーム3"
+      },
+      "element": "無",
+      "damage": "110",
+      "codes": [
+        "C",
+        "R",
+        "S"
+      ],
+      "memory": "38 MB",
+      "drops": [
+        "脈衝骨"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前施展音波攻擊！擊中物品時會擴散至周圍！",
+        "en": "Sonic attack spreads when hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "15",
+      "name": {
+        "zh": "戰車砲1",
+        "en": "Tank Cannon 1",
+        "ja": "センシャホウ1"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "A",
+        "E",
+        "P"
+      ],
+      "memory": "20 MB",
+      "drops": [
+        "履帶攻擊"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方進行炮擊！到達畫面邊界時縱向3格會產生爆風",
+        "en": "3sq blast if hits end row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "16",
+      "name": {
+        "zh": "戰車砲2",
+        "en": "Tank Cannon 2",
+        "ja": "センシャホウ2"
+      },
+      "element": "無",
+      "damage": "120",
+      "codes": [
+        "B",
+        "T",
+        "Y"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "履帶襲擊"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方進行炮擊！到達畫面邊界時縱向3格會產生爆風",
+        "en": "3sq blast if hits end row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "17",
+      "name": {
+        "zh": "戰車砲3",
+        "en": "Tank Cannon 3",
+        "ja": "センシャホウ3"
+      },
+      "element": "無",
+      "damage": "160",
+      "codes": [
+        "F",
+        "M",
+        "R"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "履帶拋擊"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方進行炮擊！到達畫面邊界時縱向3格會產生爆風",
+        "en": "3sq blast if hits end row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "18",
+      "name": {
+        "zh": "廣域射擊1",
+        "en": "Wide Shot 1",
+        "ja": "ワイドショット1"
+      },
+      "element": "水",
+      "damage": "70",
+      "codes": [
+        "L",
+        "M",
+        "N"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "翼魟客"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方擊發縱向3格範圍的廣域射擊！",
+        "en": "Fires 3sq shotgun blast!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "19",
+      "name": {
+        "zh": "廣域射擊2",
+        "en": "Wide Shot 2",
+        "ja": "ワイドショット2"
+      },
+      "element": "水",
+      "damage": "90",
+      "codes": [
+        "E",
+        "F",
+        "G"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "翼魟斯"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方擊發縱向3格範圍的廣域射擊！",
+        "en": "Fires 3sq shotgun blast!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "20",
+      "name": {
+        "zh": "廣域射擊3",
+        "en": "Wide Shot 3",
+        "ja": "ワイドショット3"
+      },
+      "element": "水",
+      "damage": "110",
+      "codes": [
+        "S",
+        "T",
+        "U"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "翼魟必"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方擊發縱向3格範圍的廣域射擊！",
+        "en": "Fires 3sq shotgun blast!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "21",
+      "name": {
+        "zh": "電氣絲繩1",
+        "en": "Elec Reel 1",
+        "ja": "エレキリール1"
+      },
+      "element": "電",
+      "damage": "80",
+      "codes": [
+        "C",
+        "V",
+        "Z"
+      ],
+      "memory": "32 MB",
+      "drops": [
+        "雷牙鬼"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前射出電氣絲繩！電力會流向附近敵人",
+        "en": "Elec wire shocks enemies",
+        "ja": ""
+      }
+    },
+    {
+      "no": "22",
+      "name": {
+        "zh": "電氣絲繩2",
+        "en": "Elec Reel 2",
+        "ja": "エレキリール2"
+      },
+      "element": "電",
+      "damage": "100",
+      "codes": [
+        "B",
+        "Q",
+        "Y"
+      ],
+      "memory": "46 MB",
+      "drops": [
+        "雷角鬼"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前射出電氣絲繩！電力會流向附近敵人",
+        "en": "Elec wire shocks enemies",
+        "ja": ""
+      }
+    },
+    {
+      "no": "23",
+      "name": {
+        "zh": "電氣絲繩3",
+        "en": "Elec Reel 3",
+        "ja": "エレキリール3"
+      },
+      "element": "電",
+      "damage": "120",
+      "codes": [
+        "E",
+        "L",
+        "R"
+      ],
+      "memory": "60 MB",
+      "drops": [
+        "雷地鬼"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前射出電氣絲繩！電力會流向附近敵人",
+        "en": "Elec wire shocks enemies",
+        "ja": ""
+      }
+    },
+    {
+      "no": "24",
+      "name": {
+        "zh": "仙人掌球1",
+        "en": "Cactus Ball 1",
+        "ja": "サボテンボール1"
+      },
+      "element": "木",
+      "damage": "30",
+      "codes": [
+        "H",
+        "I",
+        "J"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "仙人滾"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方2格放出仙人掌會彈跳前進4次！",
+        "en": "Jumps forward 4 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "25",
+      "name": {
+        "zh": "仙人掌球2",
+        "en": "Cactus Ball 2",
+        "ja": "サボテンボール2"
+      },
+      "element": "木",
+      "damage": "40",
+      "codes": [
+        "Q",
+        "R",
+        "S"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "仙人丸"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方2格放出仙人掌會彈跳前進4次！",
+        "en": "Jumps forward 4 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "26",
+      "name": {
+        "zh": "仙人掌球3",
+        "en": "Cactus Ball 3",
+        "ja": "サボテンボール3"
+      },
+      "element": "木",
+      "damage": "50",
+      "codes": [
+        "L",
+        "M",
+        "N"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "仙人草"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方2格放出仙人掌會彈跳前進4次！",
+        "en": "Jumps forward 4 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "27",
+      "name": {
+        "zh": "太陽槍1",
+        "en": "Gun del Sol 1",
+        "ja": "ガンデルソル1"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "A",
+        "S",
+        "U",
+        "*"
+      ],
+      "memory": "15 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "持續按住Ⓐ向前方2格處發射縱向3格的日光",
+        "en": "Sunshine appear w/ Button",
+        "ja": ""
+      }
+    },
+    {
+      "no": "28",
+      "name": {
+        "zh": "太陽槍2",
+        "en": "Gun del Sol 2",
+        "ja": "ガンデルソル2"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "G",
+        "U",
+        "Y"
+      ],
+      "memory": "25 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "持續按住Ⓐ向前方2格處發射縱向3格的日光",
+        "en": "Sunshine appear w/ Button",
+        "ja": ""
+      }
+    },
+    {
+      "no": "29",
+      "name": {
+        "zh": "太陽槍3",
+        "en": "Gun del Sol 3",
+        "ja": "ガンデルソル3"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "D",
+        "M",
+        "O"
+      ],
+      "memory": "35 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "持續按住Ⓐ向前方2格處發射縱向3格的日光",
+        "en": "Sunshine appear w/ Button",
+        "ja": ""
+      }
+    },
+    {
+      "no": "30",
+      "name": {
+        "zh": "憤怒元素",
+        "en": "Element Rage",
+        "ja": "エレメントレイジ"
+      },
+      "element": "無",
+      "damage": "90",
+      "codes": [
+        "E",
+        "K",
+        "W",
+        "*"
+      ],
+      "memory": "39 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "攻擊前方3格只要地面有屬性則威力提升",
+        "en": "Powers Up when over elemental square",
+        "ja": ""
+      }
+    },
+    {
+      "no": "31",
+      "name": {
+        "zh": "雷電球",
+        "en": "Thunder",
+        "ja": "サンダーボール"
+      },
+      "element": "電",
+      "damage": "40",
+      "codes": [
+        "B",
+        "L",
+        "P",
+        "*"
+      ],
+      "memory": "7 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "緩慢追擊的電氣攻擊擊中會產生麻痹！",
+        "en": "Paralyzing electric attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "32",
+      "name": {
+        "zh": "龍捲風",
+        "en": "Tornado",
+        "ja": "トルネード"
+      },
+      "element": "風",
+      "damage": "20",
+      "codes": [
+        "D",
+        "L",
+        "R"
+      ],
+      "memory": "22 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "於前方2格處產生8連擊龍捲風！",
+        "en": "8 hit storm 2 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "33",
+      "name": {
+        "zh": "噪音風暴",
+        "en": "Static",
+        "ja": "ノイズストーム"
+      },
+      "element": "風",
+      "damage": "20",
+      "codes": [
+        "N",
+        "S",
+        "V",
+        "*"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方2格施展噪音風暴！發生BUG時威力提升",
+        "en": "A static blast 2 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "34",
+      "name": {
+        "zh": "迷你炸彈",
+        "en": "Mini Bomb",
+        "ja": "ミニボム"
+      },
+      "element": "無",
+      "damage": "50",
+      "codes": [
+        "B",
+        "G",
+        "L",
+        "*"
+      ],
+      "memory": "5 MB",
+      "drops": [
+        "甲蟲坦克",
+        "甲蟲坦克2"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "朝前方3格處投擲迷你炸彈",
+        "en": "Throws a minibomb 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "35",
+      "name": {
+        "zh": "能量炸彈",
+        "en": "Energy Bomb",
+        "ja": "エナジーボム"
+      },
+      "element": "無",
+      "damage": "40",
+      "codes": [
+        "E",
+        "P",
+        "W"
+      ],
+      "memory": "11 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "朝前方3格處投擲連續爆發的炸彈",
+        "en": "Throws a bomb 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "36",
+      "name": {
+        "zh": "MEGA能量炸彈",
+        "en": "Mega Energy Bomb",
+        "ja": "メガエナジーボム"
+      },
+      "element": "無",
+      "damage": "60",
+      "codes": [
+        "C",
+        "K",
+        "Z"
+      ],
+      "memory": "30 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "朝前方3格處投擲連續爆發的炸彈",
+        "en": "Throws a bomb 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "37",
+      "name": {
+        "zh": "裂縫炸彈",
+        "en": "Crack Bomb",
+        "ja": "クラックボム"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "C",
+        "R",
+        "V",
+        "*"
+      ],
+      "memory": "18 MB",
+      "drops": [
+        "甲蟲坦克"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "投向前方3格處！對縱向3格攻擊地面將會碎裂！",
+        "en": "Bomb cracks 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "38",
+      "name": {
+        "zh": "癱瘓炸彈",
+        "en": "Paralyze Bomb",
+        "ja": "パラライズボム"
+      },
+      "element": "無",
+      "damage": "90",
+      "codes": [
+        "H",
+        "N",
+        "P"
+      ],
+      "memory": "34 MB",
+      "drops": [
+        "甲蟲坦克2"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "投向前方3格處！對縱向3格攻擊附帶麻痹效果！",
+        "en": "Bomb paralyzes 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "39",
+      "name": {
+        "zh": "重置炸彈",
+        "en": "Reset Bomb",
+        "ja": "リセットボム"
+      },
+      "element": "無",
+      "damage": "100",
+      "codes": [
+        "D",
+        "I",
+        "O"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "甲蟲坦克3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "投向前方3格處！對縱向3格攻擊附帶威力下降效果！",
+        "en": "Reduces power 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "40",
+      "name": {
+        "zh": "地震動1",
+        "en": "Quake 1",
+        "ja": "アースクエイク1"
+      },
+      "element": "破壞",
+      "damage": "100",
+      "codes": [
+        "A",
+        "K",
+        "P"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "浮砝碼"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "於前方3格處施展地震攻擊地面將會碎裂！",
+        "en": "Quake cracks 3 squares head",
+        "ja": ""
+      }
+    },
+    {
+      "no": "41",
+      "name": {
+        "zh": "地震動2",
+        "en": "Quake 2",
+        "ja": "アースクエイク2"
+      },
+      "element": "破壞",
+      "damage": "150",
+      "codes": [
+        "B",
+        "L",
+        "Y"
+      ],
+      "memory": "25 MB",
+      "drops": [
+        "浮砝碼2"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "於前方3格處施展地震攻擊地面將會碎裂！",
+        "en": "Quake cracks 3 squares head",
+        "ja": ""
+      }
+    },
+    {
+      "no": "42",
+      "name": {
+        "zh": "地震動3",
+        "en": "Quake 3",
+        "ja": "アースクエイク3"
+      },
+      "element": "破壞",
+      "damage": "200",
+      "codes": [
+        "F",
+        "H",
+        "N"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "浮砝碼3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "於前方3格處施展地震攻擊地面將會碎裂！",
+        "en": "Quake cracks 3 squares head",
+        "ja": ""
+      }
+    },
+    {
+      "no": "43",
+      "name": {
+        "zh": "BUG炸彈",
+        "en": "Bug Bomb",
+        "ja": "バグボム"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "A",
+        "R",
+        "T",
+        "*"
+      ],
+      "memory": "30 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方3格投擲BUG炸彈使對手發生BUG",
+        "en": "Throws a BugBomb 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "44",
+      "name": {
+        "zh": "砲丸",
+        "en": "Howitzer / Cannon Ball",
+        "ja": "ホウガン"
+      },
+      "element": "破壞",
+      "damage": "140",
+      "codes": [
+        "C",
+        "T",
+        "Z",
+        "*"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "堅硬炮座"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "朝前方3格處投擲砲丸！砲丸可以破壞地面！",
+        "en": "Breaks 3rd panel ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "45",
+      "name": {
+        "zh": "黑色炸彈",
+        "en": "Black Bomb",
+        "ja": "ブラックボム"
+      },
+      "element": "火",
+      "damage": "210",
+      "codes": [
+        "L",
+        "R",
+        "Z"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方3格處投擲未爆彈！以火焰攻擊使其爆發",
+        "en": "Firebomb hits 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "46",
+      "name": {
+        "zh": "間歇泉",
+        "en": "Geyser",
+        "ja": "カンケツセン"
+      },
+      "element": "水",
+      "damage": "200",
+      "codes": [
+        "G",
+        "M",
+        "S"
+      ],
+      "memory": "38 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方3格扔出若地面有洞則會噴出水柱！",
+        "en": "Geyser 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "47",
+      "name": {
+        "zh": "岩漿種子",
+        "en": "Lava Seed",
+        "ja": "マグマシード"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "H",
+        "K",
+        "P",
+        "*"
+      ],
+      "memory": "60 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "於前方3格處播種！使總共9格的地面岩漿化！",
+        "en": "Makes 9 square lava zone 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "48",
+      "name": {
+        "zh": "海洋種子",
+        "en": "Sea Seed",
+        "ja": "オーシャンシード"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "D",
+        "J",
+        "M",
+        "*"
+      ],
+      "memory": "28 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "於前方3格處播種！使總共9格的地面變成水地面！",
+        "en": "Makes 9 square water zone 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "49",
+      "name": {
+        "zh": "冰之種子",
+        "en": "Ice Seed",
+        "ja": "アイスシード"
+      },
+      "element": "水",
+      "damage": "",
+      "codes": [
+        "A",
+        "K",
+        "Q",
+        "*"
+      ],
+      "memory": "42 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "於前方3格處播種！使總共9格的地面結冰！",
+        "en": "Makes 9 square ice zone 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "50",
+      "name": {
+        "zh": "草地種子",
+        "en": "Grass Seed",
+        "ja": "クサムラシード"
+      },
+      "element": "木",
+      "damage": "",
+      "codes": [
+        "A",
+        "M",
+        "W",
+        "*"
+      ],
+      "memory": "24 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "於前方3格處播種！使總共9格的地面草地化！",
+        "en": "Makes 9 square meadow 3 squares ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "51",
+      "name": {
+        "zh": "劍",
+        "en": "Sword",
+        "ja": "ソード"
+      },
+      "element": "劍",
+      "damage": "80",
+      "codes": [
+        "C",
+        "L",
+        "S",
+        "*"
+      ],
+      "memory": "9 MB",
+      "drops": [
+        "劍火兵",
+        "劍水兵"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "揮劍攻擊前方敵人攻擊範圍為1格",
+        "en": "Cuts enemy in front range: 1",
+        "ja": ""
+      }
+    },
+    {
+      "no": "52",
+      "name": {
+        "zh": "寬劍",
+        "en": "Wide Sword",
+        "ja": "ワイドソード"
+      },
+      "element": "劍",
+      "damage": "80",
+      "codes": [
+        "K",
+        "S",
+        "Z"
+      ],
+      "memory": "16 MB",
+      "drops": [
+        "劍兵"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "揮劍攻擊前方敵人攻擊範圍為縱向3格",
+        "en": "Cuts enemy in front range: 3",
+        "ja": ""
+      }
+    },
+    {
+      "no": "53",
+      "name": {
+        "zh": "長劍",
+        "en": "Long Sword",
+        "ja": "ロングソード"
+      },
+      "element": "劍",
+      "damage": "80",
+      "codes": [
+        "C",
+        "M",
+        "S"
+      ],
+      "memory": "25 MB",
+      "drops": [
+        "劍兵"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "揮劍攻擊前方敵人攻擊範圍為橫向2格",
+        "en": "Cuts enemy in front range : 2",
+        "ja": ""
+      }
+    },
+    {
+      "no": "54",
+      "name": {
+        "zh": "寬刃",
+        "en": "Wide Blade",
+        "ja": "ワイドブレード"
+      },
+      "element": "劍",
+      "damage": "150",
+      "codes": [
+        "A",
+        "L",
+        "V"
+      ],
+      "memory": "38 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "揮劍攻擊前方敵人攻擊範圍為縱向3格",
+        "en": "Cuts enemy in front range : 3",
+        "ja": ""
+      }
+    },
+    {
+      "no": "55",
+      "name": {
+        "zh": "長刃",
+        "en": "Long Blade",
+        "ja": "ロングブレード"
+      },
+      "element": "劍",
+      "damage": "150",
+      "codes": [
+        "E",
+        "L",
+        "P"
+      ],
+      "memory": "40 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "揮劍攻擊前方敵人攻擊範圍為橫向2格",
+        "en": "Cuts enemy in front rang : 2",
+        "ja": ""
+      }
+    },
+    {
+      "no": "56",
+      "name": {
+        "zh": "改裝劍",
+        "en": "Custom Sword",
+        "ja": "カスタムソード"
+      },
+      "element": "劍",
+      "damage": "???",
+      "codes": [
+        "E",
+        "L",
+        "R"
+      ],
+      "memory": "20 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "改裝計量表越接近全滿時攻擊力越高！",
+        "en": "Cust Gauge = attack strength",
+        "ja": ""
+      }
+    },
+    {
+      "no": "57",
+      "name": {
+        "zh": "變化劍",
+        "en": "Variable Sword",
+        "ja": "バリアブルソード"
+      },
+      "element": "劍",
+      "damage": "160",
+      "codes": [
+        "B",
+        "C",
+        "V"
+      ],
+      "memory": "60 MB",
+      "drops": [
+        "認真的萊西"
+      ],
+      "rarity": 4,
+      "description": {
+        "zh": "能自由變化的戰術劍",
+        "en": "A magical shifting sword",
+        "ja": ""
+      }
+    },
+    {
+      "no": "58",
+      "name": {
+        "zh": "居合架式",
+        "en": "Slasher",
+        "ja": "イアイフォーム"
+      },
+      "element": "劍",
+      "damage": "240",
+      "codes": [
+        "B",
+        "I",
+        "R"
+      ],
+      "memory": "18 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "按住Ⓐ的期間斬擊闖入的敵人！",
+        "en": "Cuts while A button is held",
+        "ja": ""
+      }
+    },
+    {
+      "no": "59",
+      "name": {
+        "zh": "風神球拍",
+        "en": "Wind Racket",
+        "ja": "フウジンラケット"
+      },
+      "element": "風",
+      "damage": "100",
+      "codes": [
+        "B",
+        "F",
+        "J",
+        "*"
+      ],
+      "memory": "23 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "用風吹走正前方的敵人！攻擊範圍為縱向3格",
+        "en": "Blow enemy in front! Range: 3",
+        "ja": ""
+      }
+    },
+    {
+      "no": "60",
+      "name": {
+        "zh": "圓月苦無1",
+        "en": "Moon Blade 1",
+        "ja": "エンゲツクナイ1"
+      },
+      "element": "劍",
+      "damage": "90",
+      "codes": [
+        "E",
+        "N",
+        "Z"
+      ],
+      "memory": "23 MB",
+      "drops": [
+        "下忍"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "在自身周圍施展迴旋斬！使敵方重傷",
+        "en": "Slices enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "61",
+      "name": {
+        "zh": "圓月苦無2",
+        "en": "Moon Blade 2",
+        "ja": "エンゲツクナイ2"
+      },
+      "element": "劍",
+      "damage": "110",
+      "codes": [
+        "G",
+        "O",
+        "V"
+      ],
+      "memory": "36 MB",
+      "drops": [
+        "中忍"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "在自身周圍施展迴旋斬！使敵方重傷",
+        "en": "Slices enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "62",
+      "name": {
+        "zh": "圓月苦無3",
+        "en": "Moon Blade 3",
+        "ja": "エンゲツクナイ3"
+      },
+      "element": "劍",
+      "damage": "130",
+      "codes": [
+        "C",
+        "L",
+        "T"
+      ],
+      "memory": "49 MB",
+      "drops": [
+        "上忍"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "在自身周圍施展迴旋斬！使敵方重傷",
+        "en": "Slices enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "63",
+      "name": {
+        "zh": "武士劍1",
+        "en": "Katana 1",
+        "ja": "サムライソード1"
+      },
+      "element": "劍",
+      "damage": "60",
+      "codes": [
+        "D",
+        "H",
+        "S"
+      ],
+      "memory": "25 MB",
+      "drops": [
+        "斬衛門"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "用長劍及寬劍進行2次連續斬擊！",
+        "en": "Cuts twice once wide once long",
+        "ja": ""
+      }
+    },
+    {
+      "no": "64",
+      "name": {
+        "zh": "武士劍2",
+        "en": "Katana 2",
+        "ja": "サムライソード2"
+      },
+      "element": "劍",
+      "damage": "80",
+      "codes": [
+        "B",
+        "R",
+        "W"
+      ],
+      "memory": "37 MB",
+      "drops": [
+        "屠衛門"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "用長劍及寬劍進行2次連續斬擊！",
+        "en": "Cuts twice once wide once long",
+        "ja": ""
+      }
+    },
+    {
+      "no": "65",
+      "name": {
+        "zh": "武士劍3",
+        "en": "Katana 3",
+        "ja": "サムライソード3"
+      },
+      "element": "劍",
+      "damage": "100",
+      "codes": [
+        "A",
+        "J",
+        "Z"
+      ],
+      "memory": "49 MB",
+      "drops": [
+        "摧衛門"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "用長劍及寬劍進行2次連續斬擊！",
+        "en": "Cuts twice once wide once long",
+        "ja": ""
+      }
+    },
+    {
+      "no": "66",
+      "name": {
+        "zh": "溜溜球",
+        "en": "Yo-yo",
+        "ja": "ヨーヨー"
+      },
+      "element": "無",
+      "damage": "50",
+      "codes": [
+        "D",
+        "E",
+        "F"
+      ],
+      "memory": "32 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "往前飛3格為止的溜溜球攻擊！3格前擊中3連擊",
+        "en": "Yoyo attack reaches 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "67",
+      "name": {
+        "zh": "鑽椎臂1",
+        "en": "Drill Arm 1",
+        "ja": "ドリルアーム1"
+      },
+      "element": "破壞",
+      "damage": "60",
+      "codes": [
+        "A",
+        "J",
+        "W"
+      ],
+      "memory": "38 MB",
+      "drops": [
+        "爬泳鑽"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方2格範圍進行電鑽攻擊！將敵人推遠！",
+        "en": "Knocks enmy 2sq away",
+        "ja": ""
+      }
+    },
+    {
+      "no": "68",
+      "name": {
+        "zh": "鑽椎臂2",
+        "en": "Drill Arm 2",
+        "ja": "ドリルアーム2"
+      },
+      "element": "破壞",
+      "damage": "70",
+      "codes": [
+        "D",
+        "L",
+        "S"
+      ],
+      "memory": "51 MB",
+      "drops": [
+        "堅泳鑽"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方2格範圍進行電鑽攻擊！將敵人推遠！",
+        "en": "Knocks enmy 2sq away",
+        "ja": ""
+      }
+    },
+    {
+      "no": "69",
+      "name": {
+        "zh": "鑽椎臂3",
+        "en": "Drill Arm 3",
+        "ja": "ドリルアーム3"
+      },
+      "element": "破壞",
+      "damage": "80",
+      "codes": [
+        "I",
+        "P",
+        "Z"
+      ],
+      "memory": "64 MB",
+      "drops": [
+        "速泳鑽"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方2格範圍進行電鑽攻擊！將敵人推遠！",
+        "en": "Knocks enmy 2sq away",
+        "ja": ""
+      }
+    },
+    {
+      "no": "70",
+      "name": {
+        "zh": "氣墊球",
+        "en": "Air Hockey",
+        "ja": "エアホッケー"
+      },
+      "element": "破壞",
+      "damage": "40",
+      "codes": [
+        "Q",
+        "R",
+        "S"
+      ],
+      "memory": "40 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向斜右方投出能在牆壁反彈的氣墊球！",
+        "en": "Ricochet attack to right",
+        "ja": ""
+      }
+    },
+    {
+      "no": "71",
+      "name": {
+        "zh": "骷髏鎖鏈1",
+        "en": "Skully 1",
+        "ja": "スカルチェーン1"
+      },
+      "element": "無",
+      "damage": "100",
+      "codes": [
+        "C",
+        "K",
+        "S"
+      ],
+      "memory": "34 MB",
+      "drops": [
+        "骨骷髏"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "只會前進3格追擊的骨頭！擊中後會產生混亂",
+        "en": "Confuses enemy if it hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "72",
+      "name": {
+        "zh": "骷髏鎖鏈2",
+        "en": "Skully 2",
+        "ja": "スカルチェーン2"
+      },
+      "element": "無",
+      "damage": "120",
+      "codes": [
+        "A",
+        "H",
+        "V"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "骨骸髏"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "只會前進3格追擊的骨頭！擊中後會產生混亂",
+        "en": "Confuses enemy if it hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "73",
+      "name": {
+        "zh": "骷髏鎖鏈3",
+        "en": "Skully 3",
+        "ja": "スカルチェーン3"
+      },
+      "element": "無",
+      "damage": "140",
+      "codes": [
+        "G",
+        "N",
+        "U"
+      ],
+      "memory": "76 MB",
+      "drops": [
+        "骨髑髏"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "只會前進3格追擊的骨頭！擊中後會產生混亂",
+        "en": "Confuses enemy if it hits",
+        "ja": ""
+      }
+    },
+    {
+      "no": "74",
+      "name": {
+        "zh": "水之漩渦1",
+        "en": "Aqua Whirl 1",
+        "ja": "アクアワール1"
+      },
+      "element": "水",
+      "damage": "70",
+      "codes": [
+        "B",
+        "F",
+        "N"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "渦卷蟹"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "以畫圓的方式旋轉前進的漩渦！將地面轉變為水面",
+        "en": "Whirlwind makes water sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "75",
+      "name": {
+        "zh": "水之漩渦2",
+        "en": "Aqua Whirl 2",
+        "ja": "アクアワール2"
+      },
+      "element": "水",
+      "damage": "100",
+      "codes": [
+        "A",
+        "H",
+        "O"
+      ],
+      "memory": "42 MB",
+      "drops": [
+        "渦潮蟹"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "以畫圓的方式旋轉前進的漩渦！將地面轉變為水面",
+        "en": "Whirlwind makes water sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "76",
+      "name": {
+        "zh": "水之漩渦3",
+        "en": "Aqua Whirl 3",
+        "ja": "アクアワール3"
+      },
+      "element": "水",
+      "damage": "130",
+      "codes": [
+        "D",
+        "I",
+        "R"
+      ],
+      "memory": "54 MB",
+      "drops": [
+        "渦招蟹"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "以畫圓的方式旋轉前進的漩渦！將地面轉變為水面",
+        "en": "Whirlwind makes water sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "77",
+      "name": {
+        "zh": "空氣輪1",
+        "en": "Air Spin 1",
+        "ja": "エアホイール1"
+      },
+      "element": "風",
+      "damage": "40",
+      "codes": [
+        "C",
+        "E",
+        "O"
+      ],
+      "memory": "32 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方滑出以狂風侵襲周圍的車輪",
+        "en": "Spits out hurricane attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "78",
+      "name": {
+        "zh": "空氣輪2",
+        "en": "Air Spin 2",
+        "ja": "エアホイール2"
+      },
+      "element": "風",
+      "damage": "40",
+      "codes": [
+        "B",
+        "H",
+        "W"
+      ],
+      "memory": "44 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方滑出以狂風侵襲周圍的車輪",
+        "en": "Spits out hurricane attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "79",
+      "name": {
+        "zh": "空氣輪3",
+        "en": "Air Spin 3",
+        "ja": "エアホイール3"
+      },
+      "element": "風",
+      "damage": "40",
+      "codes": [
+        "A",
+        "G",
+        "J"
+      ],
+      "memory": "56 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方滑出以狂風侵襲周圍的車輪",
+        "en": "Spits out hurricane attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "80",
+      "name": {
+        "zh": "火焰拳1",
+        "en": "Fire Hit 1",
+        "ja": "ファイアパンチ1"
+      },
+      "element": "火",
+      "damage": "60",
+      "codes": [
+        "O",
+        "P",
+        "Q"
+      ],
+      "memory": "12 MB",
+      "drops": [
+        "拳冠"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向前方3列中最近的敵人那一列出拳攻擊！",
+        "en": "Slams closest enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "81",
+      "name": {
+        "zh": "火焰拳2",
+        "en": "Fire Hit 2",
+        "ja": "ファイアパンチ2"
+      },
+      "element": "火",
+      "damage": "100",
+      "codes": [
+        "H",
+        "I",
+        "J"
+      ],
+      "memory": "28 MB",
+      "drops": [
+        "拳霸"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向前方3列中最近的敵人那一列出拳攻擊！",
+        "en": "Slams closest enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "82",
+      "name": {
+        "zh": "火焰拳3",
+        "en": "Fire Hit 3",
+        "ja": "ファイアパンチ3"
+      },
+      "element": "火",
+      "damage": "140",
+      "codes": [
+        "E",
+        "F",
+        "G"
+      ],
+      "memory": "44 MB",
+      "drops": [
+        "拳皇"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方3列中最近的敵人那一列出拳攻擊！",
+        "en": "Slams closest enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "83",
+      "name": {
+        "zh": "灼熱軀體1",
+        "en": "Hot Body 1",
+        "ja": "ヒートボディ1"
+      },
+      "element": "火",
+      "damage": "110",
+      "codes": [
+        "A",
+        "F",
+        "P"
+      ],
+      "memory": "28 MB",
+      "drops": [
+        "龍燐"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "對自身周圍的敵人進行火焰攻擊！火焰將會延燒！",
+        "en": "Burns all enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "84",
+      "name": {
+        "zh": "灼熱軀體2",
+        "en": "Hot Body 2",
+        "ja": "ヒートボディ2"
+      },
+      "element": "火",
+      "damage": "130",
+      "codes": [
+        "C",
+        "R",
+        "W"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "龍鐳"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "對自身周圍的敵人進行火焰攻擊！火焰將會延燒！",
+        "en": "Burns all enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "85",
+      "name": {
+        "zh": "灼熱軀體3",
+        "en": "Hot Body 3",
+        "ja": "ヒートボディ3"
+      },
+      "element": "火",
+      "damage": "150",
+      "codes": [
+        "J",
+        "M",
+        "S"
+      ],
+      "memory": "52 MB",
+      "drops": [
+        "龍靂"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "對自身周圍的敵人進行火焰攻擊！火焰將會延燒！",
+        "en": "Burns all enemies around",
+        "ja": ""
+      }
+    },
+    {
+      "no": "86",
+      "name": {
+        "zh": "側擊泡沫1",
+        "en": "Side Bubble 1",
+        "ja": "サイドバブル1"
+      },
+      "element": "水",
+      "damage": "90",
+      "codes": [
+        "D",
+        "Q",
+        "S"
+      ],
+      "memory": "25 MB",
+      "drops": [
+        "海軍艇"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "發射裝有錨會往斜前方前進的泡泡攻擊",
+        "en": "Bubbles spread in a big V",
+        "ja": ""
+      }
+    },
+    {
+      "no": "87",
+      "name": {
+        "zh": "側擊泡沫2",
+        "en": "Side Bubble 2",
+        "ja": "サイドバブル2"
+      },
+      "element": "水",
+      "damage": "110",
+      "codes": [
+        "H",
+        "L",
+        "W"
+      ],
+      "memory": "35 MB",
+      "drops": [
+        "海軍艟"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "發射裝有錨會往斜前方前進的泡泡攻擊",
+        "en": "Bubbles spread in a big V",
+        "ja": ""
+      }
+    },
+    {
+      "no": "88",
+      "name": {
+        "zh": "側擊泡沫3",
+        "en": "Side Bubble 3",
+        "ja": "サイドバブル3"
+      },
+      "element": "水",
+      "damage": "130",
+      "codes": [
+        "E",
+        "N",
+        "P"
+      ],
+      "memory": "45 MB",
+      "drops": [
+        "海軍艫"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "發射裝有錨會往斜前方前進的泡泡攻擊",
+        "en": "Bubbles spread in a big V",
+        "ja": ""
+      }
+    },
+    {
+      "no": "89",
+      "name": {
+        "zh": "改裝電擊1",
+        "en": "Custom Volt 1",
+        "ja": "カスタムボルト1"
+      },
+      "element": "電",
+      "damage": "???",
+      "codes": [
+        "A",
+        "V",
+        "Y"
+      ],
+      "memory": "40 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "發射擴散電擊攻擊！需要消耗改裝計量表",
+        "en": "Consumes Custom Gauge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "90",
+      "name": {
+        "zh": "改裝電擊2",
+        "en": "Custom Volt 2",
+        "ja": "カスタムボルト2"
+      },
+      "element": "電",
+      "damage": "???",
+      "codes": [
+        "C",
+        "E",
+        "G"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "發射擴散電擊攻擊！需要消耗改裝計量表",
+        "en": "Consumes Custom Gauge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "91",
+      "name": {
+        "zh": "改裝電擊3",
+        "en": "Custom Volt 3",
+        "ja": "カスタムボルト3"
+      },
+      "element": "電",
+      "damage": "???",
+      "codes": [
+        "G",
+        "M",
+        "P"
+      ],
+      "memory": "70 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "發射擴散電擊攻擊！需要消耗改裝計量表",
+        "en": "Consumes Custom Gauge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "92",
+      "name": {
+        "zh": "迴力鏢",
+        "en": "Boomerang",
+        "ja": "ブーメラン"
+      },
+      "element": "木",
+      "damage": "60",
+      "codes": [
+        "A",
+        "L",
+        "V",
+        "*"
+      ],
+      "memory": "16 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "沿著戰場邊緣飛行的貫穿迴力鏢",
+        "en": "Boomerang encircles field",
+        "ja": ""
+      }
+    },
+    {
+      "no": "93",
+      "name": {
+        "zh": "流星大地1",
+        "en": "Asteroid 1",
+        "ja": "メテオアース1"
+      },
+      "element": "火",
+      "damage": "60",
+      "codes": [
+        "A",
+        "Q",
+        "T"
+      ],
+      "memory": "26 MB",
+      "drops": [
+        "流星火焰"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "瞄準敵人降下隕石使地面碎裂！",
+        "en": "Meteors crack panels!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "94",
+      "name": {
+        "zh": "流星大地2",
+        "en": "Asteroid 2",
+        "ja": "メテオアース2"
+      },
+      "element": "火",
+      "damage": "70",
+      "codes": [
+        "E",
+        "M",
+        "U"
+      ],
+      "memory": "42 MB",
+      "drops": [
+        "全面火焰"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "瞄準敵人降下隕石使地面碎裂！",
+        "en": "Meteors crack panels!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "95",
+      "name": {
+        "zh": "流星大地3",
+        "en": "Asteroid 3",
+        "ja": "メテオアース3"
+      },
+      "element": "火",
+      "damage": "80",
+      "codes": [
+        "C",
+        "P",
+        "Y"
+      ],
+      "memory": "56 MB",
+      "drops": [
+        "死亡火焰"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "瞄準敵人降下隕石使地面碎裂！",
+        "en": "Meteors crack panels!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "96",
+      "name": {
+        "zh": "太空搖星1",
+        "en": "Space Shake 1",
+        "ja": "スペースユラ1"
+      },
+      "element": "電",
+      "damage": "60",
+      "codes": [
+        "G",
+        "H",
+        "I"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "搖星"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "向縱向3格範圍發射搖晃著前進的搖星！",
+        "en": "Shakey shivers 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "97",
+      "name": {
+        "zh": "太空搖星2",
+        "en": "Space Shake 2",
+        "ja": "スペースユラ2"
+      },
+      "element": "電",
+      "damage": "80",
+      "codes": [
+        "B",
+        "C",
+        "D"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "搖搖星"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "向縱向3格範圍發射搖晃著前進的搖星！",
+        "en": "Shakey shivers 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "98",
+      "name": {
+        "zh": "太空搖星3",
+        "en": "Space Shake 3",
+        "ja": "スペースユラ3"
+      },
+      "element": "電",
+      "damage": "100",
+      "codes": [
+        "S",
+        "T",
+        "U"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "搖星王"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "向縱向3格範圍發射搖晃著前進的搖星！",
+        "en": "Shakey shivers 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "99",
+      "name": {
+        "zh": "閃電之王1",
+        "en": "Voltz 1",
+        "ja": "イナズマキング1"
+      },
+      "element": "電",
+      "damage": "100",
+      "codes": [
+        "K",
+        "O",
+        "Y"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "閃燈球"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "前方3格處出現皮卡拉！並放出十字雷電",
+        "en": "Sensor2 ElecShock 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "100",
+      "name": {
+        "zh": "閃電之王2",
+        "en": "Voltz 2",
+        "ja": "イナズマキング2"
+      },
+      "element": "電",
+      "damage": "120",
+      "codes": [
+        "J",
+        "U",
+        "Z"
+      ],
+      "memory": "48 MB",
+      "drops": [
+        "閃燈塔"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "前方3格處出現皮卡拉！並放出十字雷電",
+        "en": "Sensor2 ElecShock 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "101",
+      "name": {
+        "zh": "閃電之王3",
+        "en": "Voltz 3",
+        "ja": "イナズマキング3"
+      },
+      "element": "電",
+      "damage": "140",
+      "codes": [
+        "A",
+        "H",
+        "V"
+      ],
+      "memory": "66 MB",
+      "drops": [
+        "閃燈薩"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "前方3格處出現皮卡拉！並放出十字雷電",
+        "en": "Sensor2 ElecShock 3sq ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "102",
+      "name": {
+        "zh": "木頭鼻子1",
+        "en": "Wood Nose 1",
+        "ja": "ウッディノーズ1"
+      },
+      "element": "木",
+      "damage": "100",
+      "codes": [
+        "F",
+        "R",
+        "W"
+      ],
+      "memory": "27 MB",
+      "drops": [
+        "木點鼻"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "在前方撒下種子從畫面外會長出延伸2格的枝芽",
+        "en": "Branch grows out from side",
+        "ja": ""
+      }
+    },
+    {
+      "no": "103",
+      "name": {
+        "zh": "木頭鼻子2",
+        "en": "Wood Nose 2",
+        "ja": "ウッディノーズ2"
+      },
+      "element": "木",
+      "damage": "130",
+      "codes": [
+        "J",
+        "T",
+        "Z"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "木長鼻"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "在前方撒下種子從畫面外會長出延伸2格的枝芽",
+        "en": "Branch grows out from side",
+        "ja": ""
+      }
+    },
+    {
+      "no": "104",
+      "name": {
+        "zh": "木頭鼻子3",
+        "en": "Wood Nose 3",
+        "ja": "ウッディノーズ3"
+      },
+      "element": "木",
+      "damage": "160",
+      "codes": [
+        "I",
+        "S",
+        "V"
+      ],
+      "memory": "53 MB",
+      "drops": [
+        "木巨鼻"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "在前方撒下種子從畫面外會長出延伸2格的枝芽",
+        "en": "Branch grows out from side",
+        "ja": ""
+      }
+    },
+    {
+      "no": "105",
+      "name": {
+        "zh": "竹槍",
+        "en": "Lance",
+        "ja": "バンブーランス"
+      },
+      "element": "木",
+      "damage": "130",
+      "codes": [
+        "C",
+        "L",
+        "R",
+        "*"
+      ],
+      "memory": "42 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在敵人區域的右端縱列突然產生竹槍！",
+        "en": "Lance through back line",
+        "ja": ""
+      }
+    },
+    {
+      "no": "106",
+      "name": {
+        "zh": "海嘯",
+        "en": "Wave Pit",
+        "ja": "ツナミホール"
+      },
+      "element": "水",
+      "damage": "160",
+      "codes": [
+        "B",
+        "E",
+        "Z",
+        "*"
+      ],
+      "memory": "42 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "從水地面產生海嘯",
+        "en": "Wave from water sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "107",
+      "name": {
+        "zh": "紅海嘯",
+        "en": "Red Wave",
+        "ja": "アカツナミホール"
+      },
+      "element": "火",
+      "damage": "190",
+      "codes": [
+        "A",
+        "F",
+        "H",
+        "*"
+      ],
+      "memory": "48 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "從岩漿地面產生紅海嘯",
+        "en": "RedWave out of lava sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "108",
+      "name": {
+        "zh": "泥海嘯",
+        "en": "Mud Wave",
+        "ja": "ドロツナミホール"
+      },
+      "element": "木",
+      "damage": "170",
+      "codes": [
+        "D",
+        "N",
+        "W",
+        "*"
+      ],
+      "memory": "54 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "從有洞的地面產生泥海嘯",
+        "en": "MudWave out of hole",
+        "ja": ""
+      }
+    },
+    {
+      "no": "109",
+      "name": {
+        "zh": "下雨吧",
+        "en": "Rainy Day",
+        "ja": "カモンレイン"
+      },
+      "element": "水",
+      "damage": "40",
+      "codes": [
+        "B",
+        "G",
+        "L"
+      ],
+      "memory": "47 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "吸收自身區域的水地面向敵人降下豪雨！",
+        "en": "Rains down on enemy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "110",
+      "name": {
+        "zh": "招來蛇",
+        "en": "Snake",
+        "ja": "カモンスネーク"
+      },
+      "element": "木",
+      "damage": "30",
+      "codes": [
+        "C",
+        "M",
+        "Z"
+      ],
+      "memory": "60 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "從自己區域的地面洞穴中竄出小蛇",
+        "en": "Call snake from hole in area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "111",
+      "name": {
+        "zh": "大型槍彈",
+        "en": "Magnum",
+        "ja": "マグナム"
+      },
+      "element": "游標",
+      "damage": "130",
+      "codes": [
+        "E",
+        "O",
+        "V"
+      ],
+      "memory": "52 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "停下游標發射大型槍彈破壞地面",
+        "en": "Cursor destroys panels!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "112",
+      "name": {
+        "zh": "旋轉槍",
+        "en": "Circle Gun",
+        "ja": "サークルガン"
+      },
+      "element": "游標",
+      "damage": "100",
+      "codes": [
+        "A",
+        "C",
+        "F"
+      ],
+      "memory": "50 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "按下Ⓐ停住移動的準星並進行射擊攻擊！",
+        "en": "Stop site w/ Button and attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "113",
+      "name": {
+        "zh": "定時炸彈1",
+        "en": "Time Bomb 1",
+        "ja": "カウントボム1"
+      },
+      "element": "置物",
+      "damage": "100",
+      "codes": [
+        "H",
+        "N",
+        "T"
+      ],
+      "memory": "32 MB",
+      "drops": [
+        "手炸彈"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "在敵方區域中設置3秒後會爆炸的定時炸彈！",
+        "en": "Explodes 3 seconds later",
+        "ja": ""
+      }
+    },
+    {
+      "no": "114",
+      "name": {
+        "zh": "定時炸彈2",
+        "en": "Time Bomb 2",
+        "ja": "カウントボム2"
+      },
+      "element": "置物",
+      "damage": "140",
+      "codes": [
+        "D",
+        "H",
+        "Z"
+      ],
+      "memory": "54 MB",
+      "drops": [
+        "手炸彈2（奪炸彈）"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "在敵方區域中設置3秒後會爆炸的定時炸彈！",
+        "en": "Explodes 3 seconds later",
+        "ja": ""
+      }
+    },
+    {
+      "no": "115",
+      "name": {
+        "zh": "定時炸彈3",
+        "en": "Time Bomb 3",
+        "ja": "カウントボム3"
+      },
+      "element": "置物",
+      "damage": "200",
+      "codes": [
+        "F",
+        "H",
+        "S"
+      ],
+      "memory": "76 MB",
+      "drops": [
+        "手炸彈3（拿炸彈）"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "在敵方區域中設置3秒後會爆炸的定時炸彈！",
+        "en": "Explodes 3 seconds later",
+        "ja": ""
+      }
+    },
+    {
+      "no": "116",
+      "name": {
+        "zh": "炸彈小子1",
+        "en": "Boy's Bomb 1",
+        "ja": "ボーイズボム1"
+      },
+      "element": "置物",
+      "damage": "130",
+      "codes": [
+        "C",
+        "F",
+        "S"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "爆彈男孩"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "於正前方的格子召喚炸彈小子！一推就會前進",
+        "en": "BoyBomb 1sq ahead Push it!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "117",
+      "name": {
+        "zh": "炸彈小子2",
+        "en": "Boy's Bomb 2",
+        "ja": "ボーイズボム2"
+      },
+      "element": "置物",
+      "damage": "180",
+      "codes": [
+        "H",
+        "P",
+        "W"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "爆彈工人"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "於正前方的格子召喚炸彈小子！一推就會前進",
+        "en": "BoyBomb 1sq ahead Push it!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "118",
+      "name": {
+        "zh": "炸彈小子3",
+        "en": "Boy's Bomb 3",
+        "ja": "ボーイズボム3"
+      },
+      "element": "置物",
+      "damage": "230",
+      "codes": [
+        "B",
+        "Q",
+        "Y"
+      ],
+      "memory": "50 MB",
+      "drops": [
+        "爆彈推手"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "於正前方的格子召喚炸彈小子！一推就會前進",
+        "en": "BoyBomb 1sq ahead Push it!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "119",
+      "name": {
+        "zh": "隱形地雷",
+        "en": "Mine",
+        "ja": "ステルスマイン"
+      },
+      "element": "隱身",
+      "damage": "300",
+      "codes": [
+        "H",
+        "P",
+        "T"
+      ],
+      "memory": "42 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "在敵人區域某處設置看不見的地雷！",
+        "en": "Place a mine in enmy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "120",
+      "name": {
+        "zh": "石頭方塊",
+        "en": "Rock Cube",
+        "ja": "ストーンキューブ"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "6 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "在前方的格子上設置石頭方塊",
+        "en": "Place a rock cube in front",
+        "ja": ""
+      }
+    },
+    {
+      "no": "121",
+      "name": {
+        "zh": "突風",
+        "en": "Wind",
+        "ja": "トップウ"
+      },
+      "element": "風",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "風箱"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置風箱讓風吹向敵人區域",
+        "en": "WindBox blows at enmy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "122",
+      "name": {
+        "zh": "抽風機",
+        "en": "Fan",
+        "ja": "スイコミ"
+      },
+      "element": "風",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "吸塵扇"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置真空風扇讓風將敵人吸引過來",
+        "en": "Vacuum fan pulls enemy in",
+        "ja": ""
+      }
+    },
+    {
+      "no": "123",
+      "name": {
+        "zh": "加油歌",
+        "en": "Fanfare",
+        "ja": "オウエンカ"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "F",
+        "P",
+        "Z",
+        "*"
+      ],
+      "memory": "20 MB",
+      "drops": [
+        "喇喇叭叭"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置喇喇叭叭演奏中會變成無敵狀態！",
+        "en": "Take no dmg for a while",
+        "ja": ""
+      }
+    },
+    {
+      "no": "124",
+      "name": {
+        "zh": "噪音",
+        "en": "Discord",
+        "ja": "ディスコード"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "B",
+        "J",
+        "Q",
+        "*"
+      ],
+      "memory": "20 MB",
+      "drops": [
+        "喇喇低音"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置喇喇低音演奏中對手會混亂！",
+        "en": "Confuses enemies w/ music",
+        "ja": ""
+      }
+    },
+    {
+      "no": "125",
+      "name": {
+        "zh": "定音鼓",
+        "en": "Timpani",
+        "ja": "ティンパニー"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "A",
+        "L",
+        "V",
+        "*"
+      ],
+      "memory": "20 MB",
+      "drops": [
+        "喇喇長音"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置喇喇長音演奏中產生地震對手無法移動！",
+        "en": "Paralyzes enemies w/ music",
+        "ja": ""
+      }
+    },
+    {
+      "no": "126",
+      "name": {
+        "zh": "沉默",
+        "en": "Silence",
+        "ja": "サイレンス"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "C",
+        "J",
+        "N",
+        "*"
+      ],
+      "memory": "20 MB",
+      "drops": [
+        "喇喇靜音"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "放置喇喇弱音演奏中可使對手盲目",
+        "en": "MuteAnt blinds enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "127",
+      "name": {
+        "zh": "紅色果實1",
+        "en": "Red Fruit 1",
+        "ja": "レッドフルーツ1"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "E",
+        "K",
+        "Z"
+      ],
+      "memory": "24 MB",
+      "drops": [
+        "蘋果山姆"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "出現蘋果擊中後HP回復300點！",
+        "en": "Hit apple for +300 HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "128",
+      "name": {
+        "zh": "紅色果實2",
+        "en": "Red Fruit 2",
+        "ja": "レッドフルーツ2"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "F",
+        "T",
+        "W"
+      ],
+      "memory": "48 MB",
+      "drops": [
+        "蘋果湯姆"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "出現蘋果擊中後會變成無敵狀態",
+        "en": "Hit apple for temp no damage",
+        "ja": ""
+      }
+    },
+    {
+      "no": "129",
+      "name": {
+        "zh": "紅色果實3",
+        "en": "Red Fruit 3",
+        "ja": "レッドフルーツ3"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "H",
+        "O",
+        "U"
+      ],
+      "memory": "62 MB",
+      "drops": [
+        "蘋果吉姆"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "出現蘋果擊中後會變成完全同步狀態",
+        "en": "Hit apple for Full Synchro",
+        "ja": ""
+      }
+    },
+    {
+      "no": "130",
+      "name": {
+        "zh": "稻草人",
+        "en": "Voodoo Doll",
+        "ja": "ワラニンギョウ"
+      },
+      "element": "置物",
+      "damage": "",
+      "codes": [
+        "O",
+        "T",
+        "Z"
+      ],
+      "memory": "58 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方3格處投擲讓人害怕的詛咒稻草人",
+        "en": "Throws V doll ahead",
+        "ja": ""
+      }
+    },
+    {
+      "no": "131",
+      "name": {
+        "zh": "鋼盔防禦1",
+        "en": "Guard 1",
+        "ja": "メットガード1"
+      },
+      "element": "無",
+      "damage": "50",
+      "codes": [
+        "A",
+        "D",
+        "K",
+        "*"
+      ],
+      "memory": "4 MB",
+      "drops": [
+        "小矮兵"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "抓準時機防禦將攻擊以衝擊波反彈回去！",
+        "en": "Repels an enemy's attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "132",
+      "name": {
+        "zh": "鋼盔防禦2",
+        "en": "Guard 2",
+        "ja": "メットガード2"
+      },
+      "element": "無",
+      "damage": "100",
+      "codes": [
+        "B",
+        "L",
+        "Q",
+        "*"
+      ],
+      "memory": "10 MB",
+      "drops": [
+        "小矮兵2"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "抓準時機防禦將攻擊以衝擊波反彈回去！",
+        "en": "Repels an enemy's attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "133",
+      "name": {
+        "zh": "鋼盔防禦3",
+        "en": "Guard 3",
+        "ja": "メットガード3"
+      },
+      "element": "無",
+      "damage": "150",
+      "codes": [
+        "C",
+        "M",
+        "S",
+        "*"
+      ],
+      "memory": "16 MB",
+      "drops": [
+        "小矮兵3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "抓準時機防禦將攻擊以衝擊波反彈回去！",
+        "en": "Repels an enemy's attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "134",
+      "name": {
+        "zh": "詛咒盾1",
+        "en": "Curse Shield 1",
+        "ja": "カースシールド1"
+      },
+      "element": "無",
+      "damage": "130",
+      "codes": [
+        "B",
+        "F",
+        "V"
+      ],
+      "memory": "28 MB",
+      "drops": [
+        "詛咒面"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "防禦之後會將敵人咬嚙的盾對手會被詛咒",
+        "en": "Attacks even when guarding!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "135",
+      "name": {
+        "zh": "詛咒盾2",
+        "en": "Curse Shield 2",
+        "ja": "カースシールド2"
+      },
+      "element": "無",
+      "damage": "160",
+      "codes": [
+        "C",
+        "M",
+        "R"
+      ],
+      "memory": "30 MB",
+      "drops": [
+        "詛咒訥"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "防禦之後會將敵人咬嚙的盾對手會被詛咒",
+        "en": "Attacks even when guarding!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "136",
+      "name": {
+        "zh": "詛咒盾3",
+        "en": "Curse Shield 3",
+        "ja": "カースシールド3"
+      },
+      "element": "無",
+      "damage": "190",
+      "codes": [
+        "D",
+        "O",
+        "Z"
+      ],
+      "memory": "52 MB",
+      "drops": [
+        "詛咒多"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "防禦之後會將敵人咬嚙的盾對手會被詛咒",
+        "en": "Attacks even when guarding!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "137",
+      "name": {
+        "zh": "裂解",
+        "en": "Crack Out",
+        "ja": "クラックアウト"
+      },
+      "element": "地形破壞",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "4 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "將正前方的1格消去地面破壞攻擊！",
+        "en": "Destroys 1 panel in front",
+        "ja": ""
+      }
+    },
+    {
+      "no": "138",
+      "name": {
+        "zh": "雙重裂解",
+        "en": "Double Crack",
+        "ja": "ダブルクラック"
+      },
+      "element": "地形破壞",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "7 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "將正前方的2格消去地面破壞攻擊！",
+        "en": "Destroys 2 panels in front",
+        "ja": ""
+      }
+    },
+    {
+      "no": "139",
+      "name": {
+        "zh": "三重裂解",
+        "en": "Triple Crack",
+        "ja": "トリプルクラック"
+      },
+      "element": "地形破壞",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "10 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "將正前方的3格消去地面破壞攻擊！",
+        "en": "Destroys 3 panels in front",
+        "ja": ""
+      }
+    },
+    {
+      "no": "140",
+      "name": {
+        "zh": "回復10",
+        "en": "Recovery 10",
+        "ja": "リカバリー10"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "A",
+        "C",
+        "L",
+        "*"
+      ],
+      "memory": "8 MB",
+      "drops": [
+        "鬼斯拉",
+        "鬼斯拉3"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "回復10點HP",
+        "en": "Recover 10HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "141",
+      "name": {
+        "zh": "回復30",
+        "en": "Recovery 30",
+        "ja": "リカバリー30"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "C",
+        "H",
+        "L",
+        "*"
+      ],
+      "memory": "16 MB",
+      "drops": [
+        "鬼斯拉",
+        "鬼斯拉3"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "回復30點HP",
+        "en": "Recover 30HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "142",
+      "name": {
+        "zh": "回復50",
+        "en": "Recovery 50",
+        "ja": "リカバリー50"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "B",
+        "H",
+        "O",
+        "*"
+      ],
+      "memory": "24 MB",
+      "drops": [
+        "鬼斯拉",
+        "鬼斯拉2",
+        "鬼斯拉3"
+      ],
+      "rarity": 1,
+      "description": {
+        "zh": "回復50點HP",
+        "en": "Recover 50HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "143",
+      "name": {
+        "zh": "回復80",
+        "en": "Recovery 80",
+        "ja": "リカバリー80"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "B",
+        "K",
+        "O",
+        "*"
+      ],
+      "memory": "32 MB",
+      "drops": [
+        "鬼斯拉2",
+        "鬼斯拉3"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "回復80點HP",
+        "en": "Recover 80HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "144",
+      "name": {
+        "zh": "回復120",
+        "en": "Recovery 120",
+        "ja": "リカバリー120"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "K"
+      ],
+      "memory": "40 MB",
+      "drops": [
+        "鬼斯拉3"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "回復120點HP",
+        "en": "Recover 120HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "145",
+      "name": {
+        "zh": "回復150",
+        "en": "Recovery 150",
+        "ja": "リカバリー150"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "Q"
+      ],
+      "memory": "48 MB",
+      "drops": [
+        "鬼斯拉3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "回復150點HP",
+        "en": "Recover 150HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "146",
+      "name": {
+        "zh": "回復200",
+        "en": "Recovery 200",
+        "ja": "リカバリー200"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "I"
+      ],
+      "memory": "56 MB",
+      "drops": [
+        "鬼斯拉3"
+      ],
+      "rarity": 3,
+      "description": {
+        "zh": "回復200點HP",
+        "en": "Recover 200HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "147",
+      "name": {
+        "zh": "回復300",
+        "en": "Recovery 300",
+        "ja": "リカバリー300"
+      },
+      "element": "回復",
+      "damage": "",
+      "codes": [
+        "Y"
+      ],
+      "memory": "64 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "回復300點HP",
+        "en": "Recover 300HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "148",
+      "name": {
+        "zh": "地面竊取",
+        "en": "Panel Grab",
+        "ja": "パネルスチール"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "6 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "將前方1格敵人區域轉換成自己的區域",
+        "en": "Steals 1 enemy square",
+        "ja": ""
+      }
+    },
+    {
+      "no": "149",
+      "name": {
+        "zh": "區域竊取",
+        "en": "Steal / Area Grab",
+        "ja": "エリアスチール"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "8 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "將敵人區域的左端1列轉換成自己的區域",
+        "en": "Steals left edge from enmy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "150",
+      "name": {
+        "zh": "偷竊凝膠",
+        "en": "Metal Gel",
+        "ja": "スチールゼリー"
+      },
+      "element": "水",
+      "damage": "120",
+      "codes": [
+        "F",
+        "N",
+        "T"
+      ],
+      "memory": "52 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "將敵方區域左側地面轉換為我方區域的凝膠攻擊！",
+        "en": "Gel attack steals a panel!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "151",
+      "name": {
+        "zh": "偷竊懲罰",
+        "en": "Grab Revenge / Grab Back",
+        "ja": "スチールパニシュ"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "D",
+        "L",
+        "R"
+      ],
+      "memory": "24 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "依被偷走的地面數量對對手造成20點傷害！",
+        "en": "20 damage for every stolen sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "152",
+      "name": {
+        "zh": "偷竊復仇",
+        "en": "Grab Revenge",
+        "ja": "スチールリベンジ"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "F",
+        "N",
+        "P"
+      ],
+      "memory": "48 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "依被偷走的地面數量對對手造成40點傷害！",
+        "en": "40 damage for every stolen sq",
+        "ja": ""
+      }
+    },
+    {
+      "no": "153",
+      "name": {
+        "zh": "地面復原",
+        "en": "Repair",
+        "ja": "パネルリターン"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "14 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "將自身區域的地面回復為普通狀態！",
+        "en": "Fix your area's panels",
+        "ja": ""
+      }
+    },
+    {
+      "no": "154",
+      "name": {
+        "zh": "死鬥1",
+        "en": "Geddon 1",
+        "ja": "デスマッチ1"
+      },
+      "element": "地形破壞",
+      "damage": "",
+      "codes": [
+        "M",
+        "P",
+        "Z",
+        "*"
+      ],
+      "memory": "34 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "將所有地面變為碎裂狀態！",
+        "en": "Cracks all panel on screen",
+        "ja": ""
+      }
+    },
+    {
+      "no": "155",
+      "name": {
+        "zh": "死鬥2",
+        "en": "Geddon 2",
+        "ja": "デスマッチ2"
+      },
+      "element": "地形破壞",
+      "damage": "",
+      "codes": [
+        "H",
+        "T",
+        "W"
+      ],
+      "memory": "47 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "將所有地面變為損壞狀態！",
+        "en": "Breaks all empty panels",
+        "ja": ""
+      }
+    },
+    {
+      "no": "156",
+      "name": {
+        "zh": "死鬥3",
+        "en": "Geddon 3",
+        "ja": "デスマッチ3"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "A",
+        "O",
+        "V"
+      ],
+      "memory": "62 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "將所有地面變為毒沼狀態！",
+        "en": "Turn all panels to swamp",
+        "ja": ""
+      }
+    },
+    {
+      "no": "157",
+      "name": {
+        "zh": "緩慢量表",
+        "en": "Slow Gauge",
+        "ja": "ヘビーゲージ"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "H",
+        "Q",
+        "W",
+        "*"
+      ],
+      "memory": "69 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "一定時間內改裝計量表的增加速度變慢",
+        "en": "CustGauge temporary slow down",
+        "ja": ""
+      }
+    },
+    {
+      "no": "158",
+      "name": {
+        "zh": "快速量表",
+        "en": "Fast Gauge",
+        "ja": "クイックゲージ"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "H",
+        "Q",
+        "W",
+        "*"
+      ],
+      "memory": "32 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "一定時間內改裝計量表的增加速度上升",
+        "en": "CustGauge temporary speed up",
+        "ja": ""
+      }
+    },
+    {
+      "no": "159",
+      "name": {
+        "zh": "子彈強化",
+        "en": "Buster UP",
+        "ja": "バスターアップ"
+      },
+      "element": "附加",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "5 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "該場戰鬥中子彈的攻擊力等級提升1！",
+        "en": "Power goes up by 1",
+        "ja": ""
+      }
+    },
+    {
+      "no": "160",
+      "name": {
+        "zh": "盲目",
+        "en": "Blinder",
+        "ja": "ブラインド"
+      },
+      "element": "隱身",
+      "damage": "",
+      "codes": [
+        "A",
+        "D",
+        "H",
+        "*"
+      ],
+      "memory": "9 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "用強力光線照射使對手盲目！",
+        "en": "Blinds enemy with light",
+        "ja": ""
+      }
+    },
+    {
+      "no": "161",
+      "name": {
+        "zh": "超級北風",
+        "en": "North Wind",
+        "ja": "スーパーキタカゼ"
+      },
+      "element": "風",
+      "damage": "",
+      "codes": [
+        "D",
+        "Q",
+        "V",
+        "*"
+      ],
+      "memory": "33 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "猛烈的北風可以吹飛防護罩或靈光",
+        "en": "Wind blows off auras, barriers",
+        "ja": ""
+      }
+    },
+    {
+      "no": "162",
+      "name": {
+        "zh": "神聖地面",
+        "en": "Holy Panel",
+        "ja": "ホーリーパネル"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "A",
+        "N",
+        "U",
+        "*"
+      ],
+      "memory": "24 MB",
+      "drops": [
+        "筆郎"
+      ],
+      "rarity": 2,
+      "description": {
+        "zh": "正前方的地面轉換為傷害減半的神聖地面！",
+        "en": "Creates a HolyPanel in front",
+        "ja": ""
+      }
+    },
+    {
+      "no": "163",
+      "name": {
+        "zh": "隱身",
+        "en": "Invisible",
+        "ja": "インビジブル"
+      },
+      "element": "隱身",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "12 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "一定時間內變為透明有效時間內幾乎不會被擊中",
+        "en": "Invisible for a while",
+        "ja": ""
+      }
+    },
+    {
+      "no": "164",
+      "name": {
+        "zh": "防護罩",
+        "en": "Barrier",
+        "ja": "バリア"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "B",
+        "L",
+        "S",
+        "*"
+      ],
+      "memory": "7 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "展開防護罩讓10HP的傷害無效",
+        "en": "Nullifies 10 HP of damage",
+        "ja": ""
+      }
+    },
+    {
+      "no": "165",
+      "name": {
+        "zh": "防護罩100",
+        "en": "Barrier 100",
+        "ja": "バリア100"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "P"
+      ],
+      "memory": "27 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "展開防護罩讓100HP的傷害無效",
+        "en": "Nullifies 100 HP of damage",
+        "ja": ""
+      }
+    },
+    {
+      "no": "166",
+      "name": {
+        "zh": "防護罩200",
+        "en": "Barrier 200",
+        "ja": "バリア200"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "W"
+      ],
+      "memory": "47 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "展開防護罩讓200HP的傷害無效",
+        "en": "Nullifies 200 HP of damage",
+        "ja": ""
+      }
+    },
+    {
+      "no": "167",
+      "name": {
+        "zh": "泡沫包覆",
+        "en": "Bubble Wrap",
+        "ja": "バブルラップ"
+      },
+      "element": "水",
+      "damage": "",
+      "codes": [
+        "Y"
+      ],
+      "memory": "35 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "就算被移除也能復原的防護罩對電屬性攻擊較弱",
+        "en": "Weak against elec attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "168",
+      "name": {
+        "zh": "嚴禁煙火",
+        "en": "Anti Fire",
+        "ja": "カキゲンキン"
+      },
+      "element": "火",
+      "damage": "200",
+      "codes": [
+        "E",
+        "K",
+        "T",
+        "*"
+      ],
+      "memory": "58 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱施展火屬性攻擊時自身會受到傷害！",
+        "en": "Fire attack damages you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "169",
+      "name": {
+        "zh": "大洪水",
+        "en": "Anti Water",
+        "ja": "ダイコウズイ"
+      },
+      "element": "水",
+      "damage": "200",
+      "codes": [
+        "D",
+        "G",
+        "Q",
+        "*"
+      ],
+      "memory": "54 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱施展水屬性攻擊時自身會受到傷害！",
+        "en": "Water attack damages you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "170",
+      "name": {
+        "zh": "避雷針",
+        "en": "Anti Elec",
+        "ja": "ヒライシン"
+      },
+      "element": "電",
+      "damage": "200",
+      "codes": [
+        "A",
+        "N",
+        "Y",
+        "*"
+      ],
+      "memory": "59 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱施展電屬性攻擊時自身會受到傷害！",
+        "en": "Elec attack damages you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "171",
+      "name": {
+        "zh": "迷惑森林",
+        "en": "Anti Wood",
+        "ja": "マヨイノモリ"
+      },
+      "element": "木",
+      "damage": "200",
+      "codes": [
+        "M",
+        "S",
+        "Z",
+        "*"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱施展木屬性攻擊時自身會受到傷害！",
+        "en": "Wood attack damages you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "172",
+      "name": {
+        "zh": "替身",
+        "en": "Anti Damage",
+        "ja": "カワリミ"
+      },
+      "element": "隱身",
+      "damage": "120",
+      "codes": [
+        "C",
+        "F",
+        "M",
+        "*"
+      ],
+      "memory": "31 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱被擊中時會施展手裏劍攻擊！",
+        "en": "Sets trap and throw stars",
+        "ja": ""
+      }
+    },
+    {
+      "no": "173",
+      "name": {
+        "zh": "空手奪白刃",
+        "en": "Anti Sword",
+        "ja": "シラハドリ"
+      },
+      "element": "劍",
+      "damage": "100",
+      "codes": [
+        "D",
+        "O",
+        "R"
+      ],
+      "memory": "43 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱受到劍攻擊時架開並反擊！",
+        "en": "Retaliate for sword damage",
+        "ja": ""
+      }
+    },
+    {
+      "no": "174",
+      "name": {
+        "zh": "領航員徵用",
+        "en": "Anti Navi",
+        "ja": "ナビスカウト"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "M",
+        "T",
+        "V"
+      ],
+      "memory": "44 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向敵方設置陷阱呼叫出來的領航員會反叛到自己這邊",
+        "en": "Takes the enemy's Navi away",
+        "ja": ""
+      }
+    },
+    {
+      "no": "175",
+      "name": {
+        "zh": "劣質藥品",
+        "en": "Anti Recovery",
+        "ja": "バッドメディスン"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": [
+        "B",
+        "J",
+        "P"
+      ],
+      "memory": "37 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方設置陷阱敵方的回復反而會造成傷害",
+        "en": "Damages enemy in recovery",
+        "ja": ""
+      }
+    },
+    {
+      "no": "176",
+      "name": {
+        "zh": "複製損傷",
+        "en": "Copy Damage",
+        "ja": "コピーダメージ"
+      },
+      "element": "游標",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "12 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "被游標標記的對手會複製其他敵人所受到的傷害！",
+        "en": "Duplicate damage to 2nd enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "177",
+      "name": {
+        "zh": "生命同步化",
+        "en": "Life Synchronize",
+        "ja": "ライフシンクロ"
+      },
+      "element": "游標",
+      "damage": "",
+      "codes": [
+        "B",
+        "R",
+        "S",
+        "*"
+      ],
+      "memory": "12 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "鎖定前方2格處的敵人，並將敵方的HP全部統一",
+        "en": "Makes HP same as enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "178",
+      "name": {
+        "zh": "攻擊+10",
+        "en": "Attack +10",
+        "ja": "アタック+10"
+      },
+      "element": "附加",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "6 MB",
+      "drops": [],
+      "rarity": 1,
+      "description": {
+        "zh": "選在攻擊晶片之後攻擊力+10",
+        "en": "+10 for selected attack Chip",
+        "ja": ""
+      }
+    },
+    {
+      "no": "179",
+      "name": {
+        "zh": "領航員+20",
+        "en": "Navi +20",
+        "ja": "ナビ+20"
+      },
+      "element": "附加",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "36 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "選在領航員晶片之後攻擊力+20",
+        "en": "+20 for selected Navi Chip",
+        "ja": ""
+      }
+    },
+    {
+      "no": "180",
+      "name": {
+        "zh": "色點",
+        "en": "Color Point",
+        "ja": "カラーポイント"
+      },
+      "element": "附加",
+      "damage": "",
+      "codes": [
+        "*"
+      ],
+      "memory": "25 MB",
+      "drops": [],
+      "rarity": 2,
+      "description": {
+        "zh": "以自身區域換取力量每格可使下一枚晶片攻擊力+10",
+        "en": "+10 for next chip attack",
+        "ja": ""
+      }
+    }
+  ]
+}
