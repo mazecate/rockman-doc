@@ -1,0 +1,1263 @@
+{
+  "series": "exe5-team-colonel-mega",
+  "data": [
+    {
+      "no": "1",
+      "name": {
+        "zh": "超級火神砲",
+        "en": "Super Vulcan",
+        "ja": "スーパーバルカン"
+      },
+      "element": "無",
+      "damage": "10",
+      "codes": [
+        "S"
+      ],
+      "memory": "75 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "充滿威脅的12連發火神砲！",
+        "en": "12-shot vulcan cannon",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "NEO變化",
+        "en": "Neo Variable",
+        "ja": "ネオバリアブル"
+      },
+      "element": "劍",
+      "damage": "240",
+      "codes": [
+        "V"
+      ],
+      "memory": "74 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "能自由變化的戰術劍進階版",
+        "en": "A magical shifting sword",
+        "ja": ""
+      }
+    },
+    {
+      "no": "3",
+      "name": {
+        "zh": "流星群",
+        "en": "Meteors",
+        "ja": "リュウセイグン"
+      },
+      "element": "火",
+      "damage": "40",
+      "codes": [
+        "R"
+      ],
+      "memory": "73 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "在對方區域降下無數流星！",
+        "en": "Drop many meteors on enemy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "4",
+      "name": {
+        "zh": "數字球",
+        "en": "Number Ball",
+        "ja": "ナンバーボール"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "N"
+      ],
+      "memory": "69 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方發射將HP的後2位數轉化為攻擊力的球！",
+        "en": "Last 2 HP digits = attack power",
+        "ja": ""
+      }
+    },
+    {
+      "no": "5",
+      "name": {
+        "zh": "地藏像",
+        "en": "Guardian",
+        "ja": "オジゾウサン"
+      },
+      "element": "置物",
+      "damage": "200",
+      "codes": [
+        "O"
+      ],
+      "memory": "64 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在正前方的格子放置不得破壞的地藏像",
+        "en": "Statue punishes when hit",
+        "ja": ""
+      }
+    },
+    {
+      "no": "6",
+      "name": {
+        "zh": "嫉妒",
+        "en": "Jealousy",
+        "ja": "ジェラシー"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "J"
+      ],
+      "memory": "35 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "對持有晶片的敵人依晶片枚數給予傷害",
+        "en": "More damage if the enemy has a chip",
+        "ja": ""
+      }
+    },
+    {
+      "no": "7",
+      "name": {
+        "zh": "騷靈",
+        "en": "Poltergeist",
+        "ja": "ポルターガイスト"
+      },
+      "element": "無",
+      "damage": "150",
+      "codes": [
+        "P"
+      ],
+      "memory": "40 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "打飛區域中的物體並擊中對手！",
+        "en": "Objects thrown at enemies",
+        "ja": ""
+      }
+    },
+    {
+      "no": "8",
+      "name": {
+        "zh": "BUG修正",
+        "en": "Bug Fix",
+        "ja": "バグシュウセイ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "*"
+      ],
+      "memory": "62 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "修正並移除領航員的BUG狀態",
+        "en": "Repairs and removes bugs",
+        "ja": ""
+      }
+    },
+    {
+      "no": "9",
+      "name": {
+        "zh": "量表全滿",
+        "en": "Full Custom",
+        "ja": "フルカスタム"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "*"
+      ],
+      "memory": "45 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "瞬間集滿改裝計量表！",
+        "en": "Custom Gauge instantly refills",
+        "ja": ""
+      }
+    },
+    {
+      "no": "10",
+      "name": {
+        "zh": "夢之靈",
+        "en": "Life Aura",
+        "ja": "ドリームオーラ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": ["D"],
+      "memory": "70 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "施展靈光將低於200的攻擊無效化",
+        "en": "Repel all attacks under 200",
+        "ja": ""
+      }
+    },
+    {
+      "no": "11",
+      "name": {
+        "zh": "聖殿",
+        "en": "Sanctuary",
+        "ja": "サンクチュアリ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "S"
+      ],
+      "memory": "62 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "將自身區域的所有格子轉化為神聖地面！",
+        "en": "Change all own panels to holy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "12",
+      "name": {
+        "zh": "攻擊+30",
+        "en": "Attack +30",
+        "ja": "アタック＋３０"
+      },
+      "element": "附加",
+      "damage": "-",
+      "codes": [
+        "*"
+      ],
+      "memory": "66 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "選在攻擊晶片之後攻擊力+30",
+        "en": "+30 for the selected attack chip",
+        "ja": ""
+      }
+    },
+    {
+      "no": "13",
+      "name": {
+        "zh": "雙重點數",
+        "en": "Double Point",
+        "ja": "ダブルポイント"
+      },
+      "element": "附加",
+      "damage": "-",
+      "codes": [
+        "*"
+      ],
+      "memory": "50 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "以自身區域換取力量每格可使下一枚晶片攻擊力+20",
+        "en": "+20 for the next chip's attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "14",
+      "name": {
+        "zh": "妖刀村正",
+        "en": "Muramasa Blade",
+        "ja": "ムラマサブレード"
+      },
+      "element": "劍",
+      "damage": "???",
+      "codes": [
+        "M"
+      ],
+      "memory": "81 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "將減少的HP轉化為攻擊力的詛咒之刃！",
+        "en": "Attack power equals the amount of lost HP",
+        "ja": ""
+      }
+    },
+    {
+      "no": "15",
+      "name": {
+        "zh": "毒氣阿努比斯",
+        "en": "Anubis",
+        "ja": "ポイズンアヌビス"
+      },
+      "element": "置物",
+      "damage": "-",
+      "codes": [
+        "A"
+      ],
+      "memory": "86 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "在正前方的格子放置會產生毒氣的阿努比斯像",
+        "en": "Anubis poisons enemies",
+        "ja": ""
+      }
+    },
+    {
+      "no": "16",
+      "name": {
+        "zh": "黑色尾翼",
+        "en": "Black Wing",
+        "ja": "ブラックウイング"
+      },
+      "element": "無",
+      "damage": "20",
+      "codes": [
+        "W"
+      ],
+      "memory": "58 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在敵方區域上方產生洞穴發動黑色羽翼攻擊！",
+        "en": "Wing attack from a cave",
+        "ja": ""
+      }
+    },
+    {
+      "no": "17",
+      "name": {
+        "zh": "正義的一擊",
+        "en": "Justice One",
+        "ja": "ジャスティスワン"
+      },
+      "element": "破壞",
+      "damage": "280",
+      "codes": [
+        "J"
+      ],
+      "memory": "90 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "對左邊算起第5列正中央的格子使出正義之拳！",
+        "en": "Fist attack on the center panel",
+        "ja": ""
+      }
+    },
+    {
+      "no": "18",
+      "name": {
+        "zh": "Z光劍",
+        "en": "Z-Saber",
+        "ja": "Ｚセイバー"
+      },
+      "element": "劍",
+      "damage": "100",
+      "codes": [
+        "Z"
+      ],
+      "memory": "80 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "傳說中紅色思考型機器人的3階段斬擊劍",
+        "en": "Reploid sword cuts 3 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "19",
+      "name": {
+        "zh": "蘿露",
+        "en": "Roll",
+        "ja": "ロール"
+      },
+      "element": "回復",
+      "damage": "20",
+      "codes": [
+        "R"
+      ],
+      "memory": "20 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "攻擊1個敵人後以回復愛心回復HP",
+        "en": "Attack an enemy, then heals you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "20",
+      "name": {
+        "zh": "蘿露SP",
+        "en": "Roll SP",
+        "ja": "ロールＳＰ"
+      },
+      "element": "回復",
+      "damage": "???",
+      "codes": [
+        "R"
+      ],
+      "memory": "60 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "攻擊1個敵人後以回復愛心回復HP",
+        "en": "Attack an enemy, then heals you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "21",
+      "name": {
+        "zh": "蘿露DS",
+        "en": "Roll DS",
+        "ja": "ロールＤＳ"
+      },
+      "element": "回復",
+      "damage": "???",
+      "codes": [
+        "R"
+      ],
+      "memory": "60 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "攻擊1個敵人後以回復愛心回復HP",
+        "en": "Attack an enemy, then heals you",
+        "ja": ""
+      }
+    },
+    {
+      "no": "22",
+      "name": {
+        "zh": "布魯斯",
+        "en": "ProtoMan",
+        "ja": "ブルース"
+      },
+      "element": "劍",
+      "damage": "130",
+      "codes": [
+        "B"
+      ],
+      "memory": "54 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "到敵人面前逐一斬擊，也有無法移動到面前的狀況",
+        "en": "Move in and slice enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "23",
+      "name": {
+        "zh": "布魯斯SP",
+        "en": "ProtoManSP",
+        "ja": "ブルースＳＰ"
+      },
+      "element": "劍",
+      "damage": "250",
+      "codes": [
+        "B"
+      ],
+      "memory": "79 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "到敵人面前逐一斬擊，也有無法移動到面前的狀況",
+        "en": "Move in and slice enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "24",
+      "name": {
+        "zh": "布魯斯DS",
+        "en": "ProtoManDS",
+        "ja": "ブルースＤＳ"
+      },
+      "element": "劍",
+      "damage": "???",
+      "codes": [
+        "B"
+      ],
+      "memory": "79 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "到敵人面前逐一斬擊，也有無法移動到面前的狀況",
+        "en": "Move in and slice enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "25",
+      "name": {
+        "zh": "旋翼人",
+        "en": "GyroMan",
+        "ja": "ジャイロマン"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "G"
+      ],
+      "memory": "32 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "變成直升機型態向前方同一列進行投彈攻擊！！",
+        "en": "Bombs the front of same row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "26",
+      "name": {
+        "zh": "旋翼人SP",
+        "en": "GyroManSP",
+        "ja": "ジャイロマンＳＰ"
+      },
+      "element": "無",
+      "damage": "140",
+      "codes": [
+        "G"
+      ],
+      "memory": "66 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "變成直升機型態向前方同一列進行投彈攻擊！！",
+        "en": "Bombs the front of same row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "27",
+      "name": {
+        "zh": "旋翼人DS",
+        "en": "GyroManDS",
+        "ja": "ジャイロマンＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "G"
+      ],
+      "memory": "66 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "變成直升機型態向前方同一列進行投彈攻擊！！",
+        "en": "Bombs the front of same row",
+        "ja": ""
+      }
+    },
+    {
+      "no": "28",
+      "name": {
+        "zh": "偵察人",
+        "en": "SearchMan",
+        "ja": "サーチマン"
+      },
+      "element": "游標",
+      "damage": "20",
+      "codes": [
+        "S"
+      ],
+      "memory": "42 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "按下A停住準星並使用狙擊槍進行5連射！",
+        "en": "Aim and fire 5 shots",
+        "ja": ""
+      }
+    },
+    {
+      "no": "29",
+      "name": {
+        "zh": "偵察人SP",
+        "en": "SearchManSP",
+        "ja": "サーチマンＳＰ"
+      },
+      "element": "游標",
+      "damage": "75",
+      "codes": [
+        "S"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "按下A停住準星並使用狙擊槍進行5連射！",
+        "en": "Aim and fire 5 shots",
+        "ja": ""
+      }
+    },
+    {
+      "no": "30",
+      "name": {
+        "zh": "偵察人DS",
+        "en": "SearchManDS",
+        "ja": "サーチマンＤＳ"
+      },
+      "element": "游標",
+      "damage": "???",
+      "codes": [
+        "S"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "按下A停住準星並使用狙擊槍進行5連射！",
+        "en": "Aim and fire 5 shots",
+        "ja": ""
+      }
+    },
+    {
+      "no": "31",
+      "name": {
+        "zh": "燒夷彈人",
+        "en": "NapalmMan",
+        "ja": "ナパームマン"
+      },
+      "element": "火",
+      "damage": "120",
+      "codes": [
+        "N"
+      ],
+      "memory": "38 MB>",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方4格處投擲會擴散9格的燒夷炸彈！",
+        "en": "Explosion spreads 9 panels",
+        "ja": ""
+      }
+    },
+    {
+      "no": "32",
+      "name": {
+        "zh": "燒夷彈人SP",
+        "en": "NapalmManSP",
+        "ja": "ナパームマンＳＰ"
+      },
+      "element": "火",
+      "damage": "250",
+      "codes": [
+        "N"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方4格處投擲會擴散9格的燒夷炸彈！",
+        "en": "Explosion spreads 9 panels",
+        "ja": ""
+      }
+    },
+    {
+      "no": "33",
+      "name": {
+        "zh": "燒夷彈人DS",
+        "en": "NapalmManDS",
+        "ja": "ナパームマンＤＳ"
+      },
+      "element": "火",
+      "damage": "???",
+      "codes": [
+        "N"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方4格處投擲會擴散9格的燒夷炸彈！",
+        "en": "Explosion spreads 9 panels",
+        "ja": ""
+      }
+    },
+    {
+      "no": "34",
+      "name": {
+        "zh": "磁鐵人",
+        "en": "MagnetMan",
+        "ja": "マグネットマン"
+      },
+      "element": "電",
+      "damage": "90",
+      "codes": [
+        "M"
+      ],
+      "memory": "25 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "以NS擒抱向前方突進！",
+        "en": "NS tackle and chrge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "35",
+      "name": {
+        "zh": "磁鐵人SP",
+        "en": "MagnetManSP",
+        "ja": "マグネットマンＳＰ"
+      },
+      "element": "電",
+      "damage": "200",
+      "codes": [
+        "M"
+      ],
+      "memory": "75 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "以NS擒抱向前方突進！",
+        "en": "NS tackle and chrge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "36",
+      "name": {
+        "zh": "磁鐵人DS",
+        "en": "MagnetManDS",
+        "ja": "マグネットマンＤＳ"
+      },
+      "element": "電",
+      "damage": "???",
+      "codes": [
+        "M"
+      ],
+      "memory": "75 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "以NS擒抱向前方突進！",
+        "en": "NS tackle and chrge",
+        "ja": ""
+      }
+    },
+    {
+      "no": "37",
+      "name": {
+        "zh": "梅蒂",
+        "en": "Meddy",
+        "ja": "メディ"
+      },
+      "element": "無",
+      "damage": "80",
+      "codes": [
+        "M"
+      ],
+      "memory": "36 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向敵方區域投擲2顆膠囊炸彈！",
+        "en": "Throws 2 bombs to enmy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "38",
+      "name": {
+        "zh": "梅蒂SP",
+        "en": "MeddySP",
+        "ja": "メディＳＰ"
+      },
+      "element": "無",
+      "damage": "200",
+      "codes": [
+        "M"
+      ],
+      "memory": "63 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向敵方區域投擲2顆膠囊炸彈！",
+        "en": "Throws 2 bombs to enmy area",
+        "ja": ""
+      }
+    },
+    {
+      "no": "39",
+      "name": {
+        "zh": "梅蒂DS",
+        "en": "MeddyDS",
+        "ja": "メディＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "M"
+      ],
+      "memory": "63 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向敵方區域投擲2顆膠囊炸彈！",
+        "en": "Throws 2 bombs to enmy area",
+        "ja": ""
+      }
+    },  
+    {
+      "no": "40",
+      "name": {
+        "zh": "暴風雪人",
+        "en": "BlizzardMan",
+        "ja": "ブリザードマン"
+      },
+      "element": "水",
+      "damage": "100",
+      "codes": [
+        "B"
+      ],
+      "memory": "27 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "向前方丟出雪球！擊中物品後經由滾動變得更大！",
+        "en": "Snowball expands when hit",
+        "ja": ""
+      }
+    },
+    {
+      "no": "41",
+      "name": {
+        "zh": "暴風雪人SP",
+        "en": "BlizzardMan SP",
+        "ja": "ブリザードマンＳＰ"
+      },
+      "element": "水",
+      "damage": "180",
+      "codes": [
+        "B"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方丟出雪球！擊中物品後經由滾動變得更大！",
+        "en": "Snowball expands when hit",
+        "ja": ""
+      }
+    },
+    {
+      "no": "42",
+      "name": {
+        "zh": "暴風雪人DS",
+        "en": "BlizzardMan DS",
+        "ja": "ブリザードマンＤＳ"
+      },
+      "element": "水",
+      "damage": "???",
+      "codes": [
+        "B"
+      ],
+      "memory": "55 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "向前方丟出雪球！擊中物品後經由滾動變得更大！",
+        "en": "Snowball expands when hit",
+        "ja": ""
+      }
+    },
+    {
+      "no": "43",
+      "name": {
+        "zh": "陰暗人",
+        "en": "ShadeMan",
+        "ja": "シェードマン"
+      },
+      "element": "無",
+      "damage": "120",
+      "codes": [
+        "S"
+      ],
+      "memory": "44 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "使出放射狀超音波攻擊破壞音波！",
+        "en": "Crush Noise attack in all directions",
+        "ja": ""
+      }
+    },
+    {
+      "no": "44",
+      "name": {
+        "zh": "陰暗人SP",
+        "en": "ShadeMan SP",
+        "ja": "シェードマンＳＰ"
+      },
+      "element": "無",
+      "damage": "240",
+      "codes": [
+        "S"
+      ],
+      "memory": "74 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "使出放射狀超音波攻擊破壞音波！",
+        "en": "Crush Noise attack in all directions",
+        "ja": ""
+      }
+    },
+    {
+      "no": "45",
+      "name": {
+        "zh": "陰暗人DS",
+        "en": "ShadeMan DS",
+        "ja": "シェードマンＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "S"
+      ],
+      "memory": "74 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "使出放射狀超音波攻擊破壞音波！",
+        "en": "Crush Noise attack in all directions",
+        "ja": ""
+      }
+    },
+    {
+      "no": "46",
+      "name": {
+        "zh": "雲人",
+        "en": "CloudMan",
+        "ja": "クラウドマン"
+      },
+      "element": "電",
+      "damage": "50",
+      "codes": [
+        "C"
+      ],
+      "memory": "60 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "在敵人背後產生雲施展雷電攻擊！",
+        "en": "Thunder attack behind the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "47",
+      "name": {
+        "zh": "雲人SP",
+        "en": "CloudMan SP",
+        "ja": "クラウドマンＳＰ"
+      },
+      "element": "電",
+      "damage": "110",
+      "codes": [
+        "C"
+      ],
+      "memory": "74 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在敵人背後產生雲施展雷電攻擊！",
+        "en": "Thunder attack behind the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "48",
+      "name": {
+        "zh": "雲人DS",
+        "en": "CloudMan DS",
+        "ja": "クラウドマンＤＳ"
+      },
+      "element": "電",
+      "damage": "???",
+      "codes": [
+        "C"
+      ],
+      "memory": "74 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在敵人背後產生雲施展雷電攻擊！",
+        "en": "Thunder attack behind the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "49",
+      "name": {
+        "zh": "宇宙人",
+        "en": "CosmoMan",
+        "ja": "コスモマン"
+      },
+      "element": "無",
+      "damage": "70",
+      "codes": [
+        "C"
+      ],
+      "memory": "50 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "在天空開洞落下隕石",
+        "en": "Meteors hit the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "50",
+      "name": {
+        "zh": "宇宙人SP",
+        "en": "CosmoMan SP",
+        "ja": "コスモマンＳＰ"
+      },
+      "element": "無",
+      "damage": "130",
+      "codes": [
+        "C"
+      ],
+      "memory": "80 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在天空開洞落下隕石",
+        "en": "Meteors hit the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "51",
+      "name": {
+        "zh": "宇宙人DS",
+        "en": "CosmoMan DS",
+        "ja": "コスモマンＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "C"
+      ],
+      "memory": "80 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "在天空開洞落下隕石",
+        "en": "Meteors hit the enemy",
+        "ja": ""
+      }
+    },
+    {
+      "no": "52",
+      "name": {
+        "zh": "飛燕人",
+        "en": "LarkMan",
+        "ja": "スワローマン"
+      },
+      "element": "無",
+      "damage": "140",
+      "codes": [
+        "S"
+      ],
+      "memory": "45 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "以必定通過的前方2格作為路徑盤旋並攻擊敵人",
+        "en": "Whirl forward and attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "53",
+      "name": {
+        "zh": "飛燕人SP",
+        "en": "LarkMan SP",
+        "ja": "スワローマンＳＰ"
+      },
+      "element": "無",
+      "damage": "270",
+      "codes": [
+        "S"
+      ],
+      "memory": "77 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "以必定通過的前方2格作為路徑盤旋並攻擊敵人",
+        "en": "Whirl forward and attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "54",
+      "name": {
+        "zh": "飛燕人DS",
+        "en": "LarkMan DS",
+        "ja": "スワローマンＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "S"
+      ],
+      "memory": "77 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "以必定通過的前方2格作為路徑盤旋並攻擊敵人",
+        "en": "Whirl forward and attack",
+        "ja": ""
+      }
+    },
+    {
+      "no": "55",
+      "name": {
+        "zh": "橄欖球人",
+        "en": "GridMan",
+        "ja": "フットマン"
+      },
+      "element": "無",
+      "damage": "100",
+      "codes": [
+        "F"
+      ],
+      "memory": "46 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "往斜上方衝去一到達終點就會引發大爆炸",
+        "en": "Explodes when it touches down",
+        "ja": ""
+      }
+    },
+    {
+      "no": "56",
+      "name": {
+        "zh": "橄欖球人SP",
+        "en": "GridMan SP",
+        "ja": "フットマンＳＰ"
+      },
+      "element": "無",
+      "damage": "250",
+      "codes": [
+        "F"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "往斜上方衝去一到達終點就會引發大爆炸",
+        "en": "Explodes when it touches down",
+        "ja": ""
+      }
+    },
+    {
+      "no": "57",
+      "name": {
+        "zh": "橄欖球人DS",
+        "en": "GridMan DS",
+        "ja": "フットマンＤＳ"
+      },
+      "element": "無",
+      "damage": "???",
+      "codes": [
+        "F"
+      ],
+      "memory": "72 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "往斜上方衝去一到達終點就會引發大爆炸",
+        "en": "Explodes when it touches down",
+        "ja": ""
+      }
+    },
+    {
+      "no": "58",
+      "name": {
+        "zh": "強戈",
+        "en": "Django",
+        "ja": "ジャンゴ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "D"
+      ],
+      "memory": "40 MB",
+      "drops": [],
+      "rarity": 3,
+      "description": {
+        "zh": "將前方敵人關進棺材裏並用太陽光攻擊！",
+        "en": "Burns with sunlight",
+        "ja": ""
+      }
+    },
+    {
+      "no": "59",
+      "name": {
+        "zh": "強戈SP",
+        "en": "Django SP",
+        "ja": "ジャンゴＳＰ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "D"
+      ],
+      "memory": "68 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "將前方敵人關進棺材裏並用太陽光攻擊！",
+        "en": "Burns with sunlight",
+        "ja": ""
+      }
+    },
+    {
+      "no": "60",
+      "name": {
+        "zh": "強戈DS",
+        "en": "Django DS",
+        "ja": "ジャンゴＤＳ"
+      },
+      "element": "無",
+      "damage": "-",
+      "codes": [
+        "D"
+      ],
+      "memory": "68 MB",
+      "drops": [],
+      "rarity": 4,
+      "description": {
+        "zh": "將前方敵人關進棺材裏並用太陽光攻擊！",
+        "en": "Burns with sunlight",
+        "ja": ""
+      }
+    }
+  ] 
+}

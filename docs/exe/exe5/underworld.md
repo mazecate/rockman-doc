@@ -112,12 +112,12 @@ Giga 晶片差異：
 | :--- | :--- | :--- |
 | Mega 晶片 40 種 | 通往主線 | <Badge type="tip" text="必需" /> |
 | Standard 晶片 180 種全集齊 | 通往區域5 | <Badge type="tip" text="必需" /> |
-| 擊倒電網中 5 名黑衣 Navi | スチールリベンジ N | <Badge type="warning" text="任意" /> |
+| 擊倒電網中 5 名黑衣 Navi | 偷竊復仇 N | <Badge type="warning" text="任意" /> |
 | Giga 晶片 3 種 | HP 記憶體 | <Badge type="warning" text="任意" /> |
-| 洛克人基礎 HP 900 以上 | Zセイバー Z | <Badge type="warning" text="任意" /> |
-| Dark 晶片 12 種全集齊 | ジャンゴDS D | <Badge type="warning" text="任意" /> |
-| P.A. 30 種全集齊 | ダブルポイント ＊ | <Badge type="warning" text="任意" /> |
-| Mega 晶片 60 種全集齊 | ホーリードリーム H | <Badge type="warning" text="任意" /> |
+| 洛克人基礎 HP 900 以上 | Z光劍 Z | <Badge type="warning" text="任意" /> |
+| Dark 晶片 12 種全集齊 | 強戈DS D | <Badge type="warning" text="任意" /> |
+| P.A. 30 種全集齊 | 雙重點數 ＊ | <Badge type="warning" text="任意" /> |
+| Mega 晶片 60 種全集齊 | 神聖夢幻 H | <Badge type="warning" text="任意" /> |
 
 ::: details 5 名黑衣 Navi 的位置
 - 伺服器的電腦：由科學省區域4 進入
@@ -133,19 +133,20 @@ Giga 晶片差異：
 
 ## 星雲黑洞區域5
 
-::: info 解放任務9
-
+::: info 解放任務 9 資訊
 | 項目 | 內容 |
 | :--- | :--- |
-| 隊員 | 洛克人、布魯斯、磁鐵人、旋翼人、梅蒂 |
-| BOSS | ⚔️ 宇宙人V3，暴風雪人會亂入 |
+| 隊員（布魯斯版） | 洛克人、布魯斯、磁鐵人、旋翼人、梅蒂 |
+| 隊員（卡尼爾版） | 洛克人、卡尼爾、騎士人、陰影人、蟾蜍人 |
+| BOSS | ⚔️ 宇宙人V3（コスモマンV3） |
 | 暗黑洞 | 5 個 |
 | 獎賞地台 | 2 個 |
 | 障礙地台 | 1 號、2 號、3 號 |
-| 目標 | 16 Phase |
-| 獎勵 | ≤14 Phase：ポイズンアヌビス A<br>15 至 16 Phase：コスモマンDS C<br>≥17 Phase：5000z |
-
+| 取得物品 | 武士劍3 Z、迷惑森林 M、小額金錢格 |
+| 目標 | 16 回合 |
+| 獎勵 | ≤14 回合：毒氣阿努比斯 A<br>15-16 回合：宇宙人DS C<br>≥17 回合：5000z |
 :::
+
 
 暴風雪人不用擊倒也能完成任務，不要為了打他浪費 Phase。布魯斯與梅蒂同隊，GBA 版每 Phase 有兩次存檔機會，衝 14 Phase 內時好好利用。
 
