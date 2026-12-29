@@ -14,7 +14,7 @@
       { "name": "快速量表 Q", "nameEn": "", "nameJp": "クイックゲージ Q", "price": 10000, "quantity": 1 },
       { "name": "憤怒元素 K", "nameEn": "", "nameJp": "エレメントレイジ K", "price": 12000, "quantity": 1 },
       { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "teamBlues" },
-      { "name": "??? D", "nameEn": "", "nameJp": "フェニックス D", "price": 25000, "quantity": 1, "version": "teamColonel" }
+      { "name": "鳳凰 D", "nameEn": "", "nameJp": "フェニックス D", "price": 25000, "quantity": 1, "version": "teamColonel" }
     ]
   },
   {

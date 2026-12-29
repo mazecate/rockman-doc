@@ -1,0 +1,119 @@
+{
+  "series": "exe5-blues-giga",
+  "data":  [
+    {
+      "no": "1",
+      "name": {
+        "zh": "三角刀鋒",
+        "en": "Delta Ray Edge",
+        "ja": "デルタレイエッジ"
+      },
+      "element": "無",
+      "damage": "220",
+      "codes": ["Z"],
+      "memory": "82 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "斬擊時按下A, 發動最高3段的劍攻擊",
+        "en": "Cross-slice!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "2",
+      "name": {
+        "zh": "巨人勾拳",
+        "en": "Gigant Hook",
+        "ja": "ギガントフック"
+      },
+      "element": "破壞",
+      "damage": "240",
+      "codes": ["G"],
+      "memory": "92 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "以橫向2格寬的拳頭使出2發勾拳！",
+        "en": "Meteors bombard from sky",
+        "ja": ""
+      }
+    },
+    {
+      "no": "3",
+      "name": {
+        "zh": "佛魯迪",
+        "en": "Bass",
+        "ja": "フォルテ"
+      },
+      "element": "無",
+      "damage": "60",
+      "codes": ["F"],
+      "memory": "95 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "向前方廣範圍連續發射佛魯迪子彈！",
+        "en": "A ring the hits 4 times",
+        "ja": ""
+      }
+    },
+    {
+      "no": "4",
+      "name": {
+        "zh": "神聖夢幻",
+        "en": "Holy Dream",
+        "ja": "ホーリードリーム"
+      },
+      "element": "無",
+      "damage": "50",
+      "codes": ["H"],
+      "memory": "92 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "吸收神聖地面，向前方發射神聖射擊！",
+        "en": "A rocket moves straight",
+        "ja": ""
+      }
+    },
+    {
+      "no": "5",
+      "name": {
+        "zh": "詛咒BUG",
+        "en": "Curse of Bug",
+        "ja": "カースオブバグ"
+      },
+      "element": "無",
+      "damage": "",
+      "codes": ["C"],
+      "memory": "73 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "使敵方領航員陷入重度BUG狀態！",
+        "en": "All your bugs will attack!",
+        "ja": ""
+      }
+    },
+    {
+      "no": "6",
+      "name": {
+        "zh": "死神鳳凰",
+        "en": "Death Phoenix",
+        "ja": "デスフェニックス"
+      },
+      "element": "火",
+      "damage": "150",
+      "codes": ["D"],
+      "memory": "93 MB",
+      "drops": [],
+      "rarity": 5,
+      "description": {
+        "zh": "在區域中放出闇之火焰而且能回收領航員！",
+        "en": "Fire Attack! Recover HP, too!",
+        "ja": ""
+      }
+    }
+  ]  
+}
