@@ -4,6 +4,292 @@
     {
       "id": 1,
       "name": {
+        "zh": "超級裝甲",
+        "en": "Super Armor",
+        "ja": "スーパーアーマー"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）",
+        "en": "Program merchant (Oran Area 3)",
+        "ja": "商（オラン島エリア3）"
+      },
+      "effect": {
+        "zh": "即使受到攻擊也不會硬直！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RABRALLRBA"
+    },
+    {
+      "id": 2,
+      "name": {
+        "zh": "改裝1",
+        "en": "Custom1",
+        "ja": "カスタム1"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "藍色神秘資料（科學省區域1）／程式商人（裏網路3）",
+        "en": "Blue Mystery Data (SciLab Area 1) / Program merchant (Undernet 3)",
+        "ja": "△（科学省エリア1）／商（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "改裝視窗從一開始可選擇的晶片數量＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "AARLBABALB"
+    },
+    {
+      "id": 3,
+      "name": {
+        "zh": "改裝2",
+        "en": "Custom2",
+        "ja": "カスタム2"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "抽獎號碼（15595587）",
+        "en": "Lottery number (15595587)",
+        "ja": "ロットナンバー（15595587）"
+      },
+      "effect": {
+        "zh": "改裝視窗從一開始可選擇的晶片數量＋2",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BARLLRALBR"
+    },
+    {
+      "id": 4,
+      "name": {
+        "zh": "MEGA資料1",
+        "en": "MegaFolder1",
+        "ja": "メガフォルダ1"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）／藍色神秘資料（科學省區域4）",
+        "en": "Program merchant (Oran Area 3) / Blue Mystery Data (SciLab Area 4)",
+        "ja": "商（オラン島エリア3）／△（科学省エリア4）"
+      },
+      "effect": {
+        "zh": "能放入資料夾中的MEGA晶片的數量＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BBABBRRLAR"
+    },
+    {
+      "id": 5,
+      "name": {
+        "zh": "MEGA資料2",
+        "en": "MegaFolder2",
+        "ja": "メガフォルダ2"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "抽獎號碼（97513648）",
+        "en": "Lottery number (97513648)",
+        "ja": "ロットナンバー（97513648）"
+      },
+      "effect": {
+        "zh": "能放入資料夾中的MEGA晶片的數量＋2",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LABBLBAALL"
+    },
+    {
+      "id": 6,
+      "name": {
+        "zh": "GIGA資料1",
+        "en": "GigaFolder1",
+        "ja": "ギガフォルダ1"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "BUG碎片交換屋（裏網路2）",
+        "en": "BugFrag trader (Undernet 2)",
+        "ja": "バ（ウラインターネット2）"
+      },
+      "effect": {
+        "zh": "能放入資料夾中的GIGA晶片的數量＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RRLBLLARBL"
+    },
+    {
+      "id": 7,
+      "name": {
+        "zh": "初始防護罩",
+        "en": "First Barrier",
+        "ja": "ファーストバリア"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "藍色神秘資料（松鼠電腦15）",
+        "en": "Blue Mystery Data (SquirrelComp 15)",
+        "ja": "△（リスの電脳15）"
+      },
+      "effect": {
+        "zh": "戰鬥開始即會裝備上防護罩！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RLABBARALR"
+    },
+    {
+      "id": 8,
+      "name": {
+        "zh": "盾",
+        "en": "Shield",
+        "ja": "シールド"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "藍色神秘資料（科學省區域2）",
+        "en": "Blue Mystery Data (SciLab Area 2)",
+        "ja": "△（科学省エリア2）"
+      },
+      "effect": {
+        "zh": "Ⓑ＋十字鍵可使用，能擋掉大部分攻擊的盾牌！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "ABARALRBBA"
+    },
+    {
+      "id": 9,
+      "name": {
+        "zh": "反射",
+        "en": "Reflect",
+        "ja": "リフレクト"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "程式商人（裏網路3）",
+        "en": "Program merchant (Undernet 3)",
+        "ja": "商（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "Ⓑ＋十字鍵可使用，能反彈攻擊的反射！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LLRBLLAALB"
+    },
+    {
+      "id": 10,
+      "name": {
+        "zh": "漂浮鞋",
+        "en": "Float Shoes",
+        "ja": "フロートシューズ"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "BUG碎片交換屋（科學省區域3）",
+        "en": "BugFrag trader (SciLab Area 3)",
+        "ja": "バ（科学省エリア3）"
+      },
+      "effect": {
+        "zh": "能夠稍微漂浮於地板，因此不會受到地面的影響",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "ALLBRLAAAL"
+    },
+    {
+      "id": 11,
+      "name": {
+        "zh": "飛行鞋",
+        "en": "Air Shoes",
+        "ja": "エアシューズ"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "藍色神秘資料（終端區域4・需要NEBULA ID）",
+        "en": "Blue Mystery Data (End Area 4, Nebula ID required)",
+        "ja": "△（エンドエリア4・ネビュラIDが必要）"
+      },
+      "effect": {
+        "zh": "能夠移動至沒有地面的格子！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BLBABLBBAA"
+    },
+    {
+      "id": 12,
+      "name": {
         "zh": "緊身衣",
         "en": "Undershirt",
         "ja": "アンダーシャツ"
@@ -19,228 +305,20 @@
         "ja": "ナビカス入手と同時"
       },
       "effect": {
-        "zh": "受到致命傷害時也會以 HP 1 的狀態活下來！",
+        "zh": "受到致命傷害時也會以HP 1的狀態活下來！",
         "en": "",
         "ja": ""
       },
       "programImage": "/images/exe5/programs/xxxxx.png",
       "obtainImage": null,
-      "compressionCommand": ""
+      "compressionCommand": "ARBBRLRALA"
     },
     {
-      "id": 2,
+      "id": 13,
       "name": {
-        "zh": "攻擊+1",
-        "en": "Attack +1",
-        "ja": "アタック+1"
-      },
-      "color": {
-        "zh": "粉紅",
-        "en": "Pink",
-        "ja": "ピンク"
-      },
-      "method": {
-        "zh": "取得領航員個人化裝置同時",
-        "en": "Obtained when getting the Navi Customizer",
-        "ja": "ナビカス入手と同時"
-      },
-      "effect": {
-        "zh": "洛克砲的攻擊力提升1！",
-        "en": "Increases Buster Attack by 1!",
-        "ja": "ロックバスターの攻撃力が1アップ！"
-      },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": null,
-      "compressionCommand": ""
-    },
-    {
-      "id": 2,
-      "name": {
-        "zh": "攻擊+1",
-        "en": "Attack +1",
-        "ja": "アタック+1"
-      },
-      "color": {
-        "zh": "白",
-        "en": "White",
-        "ja": "白"
-      },
-      "method": {
-        "zh": "豪華客船的電腦 4",
-        "en": "Ship Computer 4",
-        "ja": "ごうかきゃくせんの電脳 4"
-      },
-      "effect": {
-        "zh": "洛克砲的攻擊力提升1！",
-        "en": "Increases Buster Attack by 1!",
-        "ja": "ロックバスターの攻撃力が1アップ！"
-      },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": "/images/exe5/programs/parts_06.png",
-      "compressionCommand": ""
-    },
-    {
-      "id": 3,
-      "name": {
-        "zh": "連射+1",
-        "en": "Charge+1",
-        "ja": "チャージ+1"
-      },
-      "color": {
-        "zh": "白",
-        "en": "White",
-        "ja": "白"
-      },
-      "method": {
-        "zh": "取得領航員個人化裝置同時",
-        "en": "Obtained when getting the Navi Customizer",
-        "ja": "ナビカス入手と同時"
-      },
-      "effect": {
-        "zh": "洛克砲的連射力提升1！",
-        "en": "Increases Buster Rapid by 1!",
-        "ja": "ロックバスターの連射力が1アップ！"
-      },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": null,
-      "compressionCommand": ""
-    },
-    {
-      "id": 4,
-      "name": {
-        "zh": "集氣+1",
-        "en": "Charge+1",
-        "ja": "チャージ+1"
-      },
-      "color": {
-        "zh": "黃",
-        "en": "Yellow",
-        "ja": "黄"
-      },
-      "method": {
-        "zh": "鑽岩機的電腦2",
-        "en": "Drill Computer 2",
-        "ja": "さくがんきの電脳2"
-      },
-      "effect": {
-        "zh": "洛克砲的集氣力提升1！",
-        "en": "Increases Buster Charge by 1!",
-        "ja": "ロックバスターのチャージ力が1アップ！"
-      },
-      "programImage": "/images/exe5/programs/charge1_yellow.png",
-      "obtainImage": "/images/exe5/parts/parts_01.webp",
-      "compressionCommand": ""
-    },
-    {
-      "id": 5,
-      "name": {
-        "zh": "集氣+1",
-        "en": "Charge+1",
-        "ja": "チャージ+1"
-      },
-      "color": {
-        "zh": "白",
-        "en": "White",
-        "ja": "白"
-      },
-      "method": {
-        "zh": "松鼠的電腦5",
-        "en": "",
-        "ja": ""
-      },
-      "effect": {
-        "zh": "洛克砲的集氣力提升1！",
-        "en": "Increases Buster Charge by 1!",
-        "ja": "ロックバスターのチャージ力が1アップ！"
-      },
-      "programImage": "/images/exe5/programs/charge1_white.png",
-      "obtainImage": "/images/exe5/parts/parts_03.webp",
-      "compressionCommand": ""
-    },
-    {
-      "id": 6,
-      "name": {
-        "zh": "HP+50",
-        "en": "HP+50",
-        "ja": "HP+50"
-      },
-      "color": {
-        "zh": "粉紅色",
-        "en": "Pink",
-        "ja": "ピンク"
-      },
-      "method": {
-        "zh": "網路對戰機器的電腦",
-        "en": "NetBattle Machine Comp",
-        "ja": "ネットバトルマシンの電脳"
-      },
-      "effect": {
-        "zh": "HP最大值增加50！",
-        "en": "Increases Max HP by 100!",
-        "ja": "最大HPが100アップ！"
-      },
-      "programImage": "/images/exe5/programs/hp_plus_pink.png",
-      "obtainImage": "/images/exe5/parts/parts_07.webp",
-      "compressionCommand": ""
-    },
-    {
-      "id": 6,
-      "name": {
-        "zh": "HP+100",
-        "en": "HP+100",
-        "ja": "HP+100"
-      },
-      "color": {
-        "zh": "白",
-        "en": "White",
-        "ja": "白"
-      },
-      "method": {
-        "zh": "鑽岩機的電腦3",
-        "en": "Drill Computer 3",
-        "ja": "さくがんきの電脳3"
-      },
-      "effect": {
-        "zh": "HP最大值增加100！",
-        "en": "Increases Max HP by 100!",
-        "ja": "最大HPが100アップ！"
-      },
-      "programImage": "/images/exe5/programs/hp_plus_100_white.png",
-      "obtainImage": "/images/exe5/parts/parts_02.webp",
-      "compressionCommand": ""
-    },
-    {
-      "id": 6,
-      "name": {
-        "zh": "HP+100",
-        "en": "HP+100",
-        "ja": "HP+100"
-      },
-      "color": {
-        "zh": "黃",
-        "en": "Yellow",
-        "ja": "黄"
-      },
-      "method": {
-        "zh": "鎧甲的電腦",
-        "en": "Armor Comp",
-        "ja": "ヨロイの電脳"
-      },
-      "effect": {
-        "zh": "HP最大值增加100！",
-        "en": "Increases Max HP by 100!",
-        "ja": "最大HPが100アップ！"
-      },
-      "programImage": "/images/exe5/programs/hp_plus_100_yellow.png",
-      "obtainImage": "/images/exe5/parts/parts_xxxxx.webp",
-      "compressionCommand": ""
-    },
-    {
-      "id": 7,
-      "name": {
-        "zh": "改裝1",
-        "en": "Custom 1",
-        "ja": "カスタム 1"
+        "zh": "忍術衝刺",
+        "en": "SneakRun",
+        "ja": "シノビダッシュ"
       },
       "color": {
         "zh": "藍",
@@ -248,47 +326,73 @@
         "ja": "青"
       },
       "method": {
-        "zh": "科學省區域 1",
-        "en": "SciLab Area 1",
-        "ja": "科学省エリア 1"
+        "zh": "BUG碎片交換屋（裏網路2）",
+        "en": "BugFrag trader (Undernet 2)",
+        "ja": "バ（ウラインターネット2）"
       },
       "effect": {
-        "zh": "在改裝視窗從一開始可選擇的晶片數量+1",
+        "zh": "不會遇到比自己還弱的敵人！",
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/custom1_blue.png",
-      "obtainImage": "/images/exe5/parts/parts_04.webp",
-      "compressionCommand": ""
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RLLALLBABB"
     },
     {
-      "id": 8,
+      "id": 14,
       "name": {
-        "zh": "盾",
-        "en": "Shield",
-        "ja": "シールド"
+        "zh": "油性體質",
+        "en": "Oil Body",
+        "ja": "オイルボディ"
       },
       "color": {
-        "zh": "綠",
-        "en": "Green",
-        "ja": "緑"
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
       },
       "method": {
-        "zh": "科學省區域2",
-        "en": "SciLab Area 2",
-        "ja": "科学省エリア 2"
+        "zh": "藍色神秘資料（工廠電腦2）",
+        "en": "Blue Mystery Data (FactoryComp 2)",
+        "ja": "△（ファクトリーの電脳2）"
       },
       "effect": {
-        "zh": "B+←可使用能擋掉大部分攻擊的盾牌！",
+        "zh": "塗上火屬性病毒最喜歡的油，變得更容易被盯上！",
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/shield.png",
-      "obtainImage": "/images/exe5/parts/parts_05.webp",
-      "compressionCommand": ""
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LBRARLABLB"
     },
     {
-      "id": 8,
+      "id": 15,
+      "name": {
+        "zh": "我是魚",
+        "en": "I'm Fish",
+        "ja": "アイムフィッシュ"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "程式商人（裏網路3）",
+        "en": "Program merchant (Undernet 3)",
+        "ja": "商（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "徹底偽裝成一隻魚，變得更容易被水屬性的病毒發現",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BABALRARAA"
+    },
+    {
+      "id": 16,
       "name": {
         "zh": "電池模式",
         "en": "Battery Mode",
@@ -300,25 +404,25 @@
         "ja": "黄"
       },
       "method": {
-        "zh": "空調裝置的電腦",
-        "en": "Air Conditioner Comp",
-        "ja": "くうちょうそうちの電脳"
+        "zh": "藍色神秘資料（冷氣裝置電腦）",
+        "en": "Blue Mystery Data (AirConditionerComp)",
+        "ja": "△（くうちょうそうちの電脳）"
       },
       "effect": {
         "zh": "切換為電池模式，電屬性的病毒變得更容易主動接近",
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/battery.png",
-      "obtainImage": "/images/exe5/parts/parts_08.webp",
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
       "compressionCommand": "AABRABRLLR"
     },
     {
-      "id": 8,
+      "id": 17,
       "name": {
-        "zh": "MEGA資料1",
-        "en": "Mega Folder 1",
-        "ja": "メガフォルダ 1"
+        "zh": "叢林地帶",
+        "en": "Jungle Land",
+        "ja": "ジャングルランド"
       },
       "color": {
         "zh": "綠",
@@ -326,25 +430,129 @@
         "ja": "緑"
       },
       "method": {
-        "zh": "科學省區域 4",
-        "en": "SciLab Area 4",
-        "ja": "科学省エリア 4"
+        "zh": "程式商人（裏網路3）",
+        "en": "Program merchant (Undernet 3)",
+        "ja": "商（ウラインターネット3）"
       },
       "effect": {
-        "zh": "能放入資料夾中的MEGA晶片數量+1",
+        "zh": "放出森林的氣息，變得更容易吸引木屬性的病毒",
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/mega_folder.png",
-      "obtainImage": "/images/exe5/parts/parts_09.webp",
-      "compressionCommand": "BBABBRRLAR"
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LRLABLBBLA"
     },
     {
-      "id": 8,
+      "id": 18,
       "name": {
-        "zh": "初始防護罩",
+        "zh": "收藏家之眼",
+        "en": "Collector's Eye",
+        "ja": "コレクターズアイ"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "紫色神秘資料（終端區域1）",
+        "en": "Purple Mystery Data (End Area 1)",
+        "ja": "★（エンドエリア1）"
+      },
+      "effect": {
+        "zh": "提升眼力，變得更容易從敵人的殘骸中搜尋到晶片",
         "en": "",
         "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BRALARBAAB"
+    },
+    {
+      "id": 19,
+      "name": {
+        "zh": "百萬富翁",
+        "en": "Millionaire",
+        "ja": "ミリオネア"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "BUG碎片交換屋（科學省區域3）",
+        "en": "BugFrag trader (SciLab Area 3)",
+        "ja": "バ（科学省エリア3）"
+      },
+      "effect": {
+        "zh": "隨機機密檔案中只會獲得Zenny！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RLRARRLLLR"
+    },
+    {
+      "id": 20,
+      "name": {
+        "zh": "自動跑步",
+        "en": "Auto Running",
+        "ja": "オートランニング"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "BUG碎片交換屋（科學省區域3）",
+        "en": "BugFrag trader (SciLab Area 3)",
+        "ja": "バ（科学省エリア3）"
+      },
+      "effect": {
+        "zh": "即使不按住Ⓑ，領航員也能保持奔跑狀態",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 21,
+      "name": {
+        "zh": "自我回復",
+        "en": "Self Recovery",
+        "ja": "セルフリカバリー"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）",
+        "en": "Program merchant (Oran Area 3)",
+        "ja": "商（オラン島エリア3）"
+      },
+      "effect": {
+        "zh": "戰鬥結束後HP會稍微回復",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RLRLRBBRAB"
+    },
+    {
+      "id": 22,
+      "name": {
+        "zh": "子彈套組",
+        "en": "Buster Pack",
+        "ja": "バスターパック"
       },
       "color": {
         "zh": "藍",
@@ -352,18 +560,928 @@
         "ja": "青"
       },
       "method": {
-        "zh": "松鼠的電腦15",
-        "en": "",
-        "ja": ""
+        "zh": "抽獎號碼（80246758）",
+        "en": "Lottery number (80246758)",
+        "ja": "ロットナンバー（80246758）"
       },
       "effect": {
-        "zh": "戰鬥開始即會裝備上防護罩！",
+        "zh": "讓子彈的攻擊、連射、集氣各＋3！",
         "en": "",
         "ja": ""
       },
       "programImage": "/images/exe5/programs/xxxxx.png",
       "obtainImage": null,
-      "compressionCommand": "BBABBRRLAR"
+      "compressionCommand": "LLRARLBLAR"
+    },
+    {
+      "id": 23,
+      "name": {
+        "zh": "身體套組",
+        "en": "Body Pack",
+        "ja": "ボディパック"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "抽獎號碼（30112002）",
+        "en": "Lottery number (30112002)",
+        "ja": "ロットナンバー（30112002）"
+      },
+      "effect": {
+        "zh": "超級裝甲、緊身衣、漂浮鞋、飛行鞋的4件組！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BARABRLRRA"
+    },
+    {
+      "id": 24,
+      "name": {
+        "zh": "BUG停止器",
+        "en": "Bug Stopper",
+        "ja": "バグストッパー"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "程式商人（裏網路3）",
+        "en": "Program merchant (Undernet 3)",
+        "ja": "商（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "能抑止BUG發生的特殊程式",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "BABLABRLRB"
+    },
+    {
+      "id": 25,
+      "name": {
+        "zh": "萊西支援",
+        "en": "Rush Support",
+        "ja": "ラッシュサポート"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "抽獎號碼（09609807）",
+        "en": "Lottery number (09609807)",
+        "ja": "ロットナンバー（09609807）"
+      },
+      "effect": {
+        "zh": "對戰專用！能嗅到消失敵人的氣味並撲向他",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RBLRBRLLRL"
+    },
+    {
+      "id": 26,
+      "name": {
+        "zh": "比特支援",
+        "en": "Beat Support",
+        "ja": "ビートサポート"
+      },
+      "color": {
+        "zh": "藍",
+        "en": "Blue",
+        "ja": "青"
+      },
+      "method": {
+        "zh": "抽獎號碼（79877132）",
+        "en": "Lottery number (79877132)",
+        "ja": "ロットナンバー（79877132）"
+      },
+      "effect": {
+        "zh": "對戰專用！能奪走MEGA以上的晶片",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "ABBRAABRBR"
+    },
+    {
+      "id": 27,
+      "name": {
+        "zh": "探戈支援",
+        "en": "Tango Support",
+        "ja": "タンゴサポート"
+      },
+      "color": {
+        "zh": "綠",
+        "en": "Green",
+        "ja": "緑"
+      },
+      "method": {
+        "zh": "抽獎號碼（54288793）",
+        "en": "Lottery number (54288793)",
+        "ja": "ロットナンバー（54288793）"
+      },
+      "effect": {
+        "zh": "對戰專用！陷入瀕死狀態時會為你進行治療！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LBLABLABAL"
+    },
+    {
+      "id": 28,
+      "name": {
+        "zh": "攻擊＋1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "藍色神秘資料（豪華客船電腦4）",
+        "en": "Blue Mystery Data (Luxury Liner Comp 4)",
+        "ja": "△（ごうかきゃくせんの電脳4）"
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 29,
+      "name": {
+        "zh": "攻擊＋1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "最初から持っている"
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 30,
+      "name": {
+        "zh": "攻擊＋1",
+        "en": "Attack +1",
+        "ja": "アタック＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "藍色神秘資料（裏網路3）",
+        "en": "Blue Mystery Data (Undernet 3)",
+        "ja": "△（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 31,
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "取得領航員個人化裝置同時",
+        "en": "Obtained when getting the Navi Customizer",
+        "ja": "最初から持っている"
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 32,
+      "name": {
+        "zh": "連射＋1",
+        "en": "Rapid +1",
+        "ja": "ラピッド＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "藍色神秘資料（鯱電腦1）",
+        "en": "Blue Mystery Data (ShachihokoComp 1)",
+        "ja": "△（シャチホコの電脳1）"
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 33,
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "藍色神秘資料（松鼠電腦5）",
+        "en": "Blue Mystery Data (SquirrelComp 5)",
+        "ja": "△（リスの電脳5）"
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 34,
+      "name": {
+        "zh": "集氣＋1",
+        "en": "Charge +1",
+        "ja": "チャージ＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "藍色神秘資料（鑿岩機電腦2）",
+        "en": "Blue Mystery Data (RockCrusherComp 2)",
+        "ja": "△（さくがんきの電脳2）"
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升1！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 35,
+      "name": {
+        "zh": "靈魂時間＋1",
+        "en": "Soul Time +1",
+        "ja": "ソウルタイム＋1"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "藍色神秘資料（裏網路1）",
+        "en": "Blue Mystery Data (Undernet 1)",
+        "ja": "△（ウラインターネット1）"
+      },
+      "effect": {
+        "zh": "靈魂共鳴能保持的回合數＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 36,
+      "name": {
+        "zh": "靈魂時間＋1",
+        "en": "Soul Time +1",
+        "ja": "ソウルタイム＋1"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）",
+        "en": "Program merchant (Oran Area 3)",
+        "ja": "商（オラン島エリア3）"
+      },
+      "effect": {
+        "zh": "靈魂共鳴能保持的回合數＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 37,
+      "name": {
+        "zh": "靈魂時間＋1",
+        "en": "Soul Time +1",
+        "ja": "ソウルタイム＋1"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "抽獎號碼（28256341）",
+        "en": "Lottery number (28256341)",
+        "ja": "ロットナンバー（28256341）"
+      },
+      "effect": {
+        "zh": "靈魂共鳴能保持的回合數＋1",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 38,
+      "name": {
+        "zh": "攻擊MAX",
+        "en": "Attack MAX",
+        "ja": "アタックMAX"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "抽獎號碼（63231870）",
+        "en": "Lottery number (63231870)",
+        "ja": "ロットナンバー（63231870）"
+      },
+      "effect": {
+        "zh": "洛克砲的攻擊力提升至MAX！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "LLLRRBARBL"
+    },
+    {
+      "id": 39,
+      "name": {
+        "zh": "連射MAX",
+        "en": "Rapid MAX",
+        "ja": "ラピッドMAX"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "抽獎號碼（36695497）",
+        "en": "Lottery number (36695497)",
+        "ja": "ロットナンバー（36695497）"
+      },
+      "effect": {
+        "zh": "洛克砲的連射力提升至MAX！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RARLLRRABA"
+    },
+    {
+      "id": 40,
+      "name": {
+        "zh": "集氣MAX",
+        "en": "Charge MAX",
+        "ja": "チャージMAX"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "抽獎號碼（87412146）",
+        "en": "Lottery number (87412146)",
+        "ja": "ロットナンバー（87412146）"
+      },
+      "effect": {
+        "zh": "洛克砲的集氣力提升至MAX！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "ALAARBRBAR"
+    },
+    {
+      "id": 41,
+      "name": {
+        "zh": "HP＋50",
+        "en": "HP +50",
+        "ja": "HP＋50"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）",
+        "en": "Program merchant (Oran Area 3)",
+        "ja": "商（オラン島エリア3）"
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 42,
+      "name": {
+        "zh": "HP＋50",
+        "en": "HP +50",
+        "ja": "HP＋50"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "藍色神秘資料（網路對戰機電腦）",
+        "en": "Blue Mystery Data (NetBattle Machine Comp)",
+        "ja": "△（ネットバトルマシンの電脳）"
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 43,
+      "name": {
+        "zh": "HP＋50",
+        "en": "HP +50",
+        "ja": "HP＋50"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "抽獎號碼（31084443）",
+        "en": "Lottery number (31084443)",
+        "ja": "ロットナンバー（31084443）"
+      },
+      "effect": {
+        "zh": "HP最大值增加50！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 44,
+      "name": {
+        "zh": "HP＋100",
+        "en": "HP +100",
+        "ja": "HP＋100"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "藍色神秘資料（鑿岩機電腦3）",
+        "en": "Blue Mystery Data (RockCrusherComp 3)",
+        "ja": "△（さくがんきの電脳3）"
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 45,
+      "name": {
+        "zh": "HP＋100",
+        "en": "HP +100",
+        "ja": "HP＋100"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "藍色神秘資料（鯱電腦3）",
+        "en": "Blue Mystery Data (ShachihokoComp 3)",
+        "ja": "△（シャチホコの電脳3）"
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 46,
+      "name": {
+        "zh": "HP＋100",
+        "en": "HP +100",
+        "ja": "HP＋100"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "藍色神秘資料（鎧甲電腦）",
+        "en": "Blue Mystery Data (ArmorComp)",
+        "ja": "△（ヨロイの電脳）"
+      },
+      "effect": {
+        "zh": "HP最大值增加100！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 47,
+      "name": {
+        "zh": "HP＋200",
+        "en": "HP +200",
+        "ja": "HP＋200"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "程式商人（奧蘭島區域3）",
+        "en": "Program merchant (Oran Area 3)",
+        "ja": "商（オラン島エリア3）"
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 48,
+      "name": {
+        "zh": "HP＋200",
+        "en": "HP +200",
+        "ja": "HP＋200"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "抽獎號碼（90630807）",
+        "en": "Lottery number (90630807)",
+        "ja": "ロットナンバー（90630807）"
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 49,
+      "name": {
+        "zh": "HP＋200",
+        "en": "HP +200",
+        "ja": "HP＋200"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "藍色神秘資料（秋原區域1・需要NEBULA ID）",
+        "en": "Blue Mystery Data (ACDC Area 1, Nebula ID required)",
+        "ja": "△（秋原エリア1・ネビュラIDが必要）"
+      },
+      "effect": {
+        "zh": "HP最大值增加200！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 50,
+      "name": {
+        "zh": "HP＋300",
+        "en": "HP +300",
+        "ja": "HP＋300"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "抽獎號碼（13926561）",
+        "en": "Lottery number (13926561)",
+        "ja": "ロットナンバー（13926561）"
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 51,
+      "name": {
+        "zh": "HP＋300",
+        "en": "HP +300",
+        "ja": "HP＋300"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "抽獎號碼（48785625）",
+        "en": "Lottery number (48785625)",
+        "ja": "ロットナンバー（48785625）"
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 52,
+      "name": {
+        "zh": "HP＋300",
+        "en": "HP +300",
+        "ja": "HP＋300"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "BUG碎片交換屋（裏網路2）",
+        "en": "BugFrag trader (Undernet 2)",
+        "ja": "バ（ウラインターネット2）"
+      },
+      "effect": {
+        "zh": "HP最大值增加300！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 53,
+      "name": {
+        "zh": "HP＋400",
+        "en": "HP +400",
+        "ja": "HP＋400"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "程式商人（裏網路3）",
+        "en": "Program merchant (Undernet 3)",
+        "ja": "商（ウラインターネット3）"
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 54,
+      "name": {
+        "zh": "HP＋400",
+        "en": "HP +400",
+        "ja": "HP＋400"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "抽獎號碼（03419893）",
+        "en": "Lottery number (03419893)",
+        "ja": "ロットナンバー（03419893）"
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 55,
+      "name": {
+        "zh": "HP＋400",
+        "en": "HP +400",
+        "ja": "HP＋400"
+      },
+      "color": {
+        "zh": "黃",
+        "en": "Yellow",
+        "ja": "黄"
+      },
+      "method": {
+        "zh": "抽獎號碼（45654128）",
+        "en": "Lottery number (45654128)",
+        "ja": "ロットナンバー（45654128）"
+      },
+      "effect": {
+        "zh": "HP最大值增加400！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 56,
+      "name": {
+        "zh": "HP＋500",
+        "en": "HP +500",
+        "ja": "HP＋500"
+      },
+      "color": {
+        "zh": "白",
+        "en": "White",
+        "ja": "白"
+      },
+      "method": {
+        "zh": "抽獎號碼（72846472）",
+        "en": "Lottery number (72846472)",
+        "ja": "ロットナンバー（72846472）"
+      },
+      "effect": {
+        "zh": "HP最大值增加500！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
+    },
+    {
+      "id": 57,
+      "name": {
+        "zh": "HP＋500",
+        "en": "HP +500",
+        "ja": "HP＋500"
+      },
+      "color": {
+        "zh": "粉紅",
+        "en": "Pink",
+        "ja": "ピンク"
+      },
+      "method": {
+        "zh": "抽獎號碼（50906652）",
+        "en": "Lottery number (50906652)",
+        "ja": "ロットナンバー（50906652）"
+      },
+      "effect": {
+        "zh": "HP最大值增加500！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": ""
     }
-  ]
+  ] 
 }
