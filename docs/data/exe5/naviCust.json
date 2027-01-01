@@ -238,6 +238,32 @@
     {
       "id": 10,
       "name": {
+        "zh": "替身魔術",
+        "en": "AntiDmg",
+        "ja": "カワリミマジック"
+      },
+      "color": {
+        "zh": "紅",
+        "en": "Red",
+        "ja": "赤"
+      },
+      "method": {
+        "zh": "晶片交換：頭盔電腦（鯱城）的領航員，用替身 F交換",
+        "en": "Chip trade: Navi in HelmetComp (Shachihoko Castle), trade AntiDmg F",
+        "ja": "チップ交換（カブトの電脳のナビ、カワリミ Fと交換）"
+      },
+      "effect": {
+        "zh": "Ⓑ＋十字鍵能夠偽裝受到攻擊並投擲手裏劍！",
+        "en": "",
+        "ja": ""
+      },
+      "programImage": "/images/exe5/programs/xxxxx.png",
+      "obtainImage": null,
+      "compressionCommand": "RBBARBRARB"
+    },
+    {
+      "id": 11,
+      "name": {
         "zh": "漂浮鞋",
         "en": "Float Shoes",
         "ja": "フロートシューズ"
@@ -262,7 +288,7 @@
       "compressionCommand": "ALLBRLAAAL"
     },
     {
-      "id": 11,
+      "id": 12,
       "name": {
         "zh": "飛行鞋",
         "en": "Air Shoes",
@@ -288,7 +314,7 @@
       "compressionCommand": "BLBABLBBAA"
     },
     {
-      "id": 12,
+      "id": 13,
       "name": {
         "zh": "緊身衣",
         "en": "Undershirt",
@@ -314,7 +340,7 @@
       "compressionCommand": "ARBBRLRALA"
     },
     {
-      "id": 13,
+      "id": 14,
       "name": {
         "zh": "忍術衝刺",
         "en": "SneakRun",
@@ -340,7 +366,7 @@
       "compressionCommand": "RLLALLBABB"
     },
     {
-      "id": 14,
+      "id": 15,
       "name": {
         "zh": "油性體質",
         "en": "Oil Body",
@@ -366,7 +392,7 @@
       "compressionCommand": "LBRARLABLB"
     },
     {
-      "id": 15,
+      "id": 16,
       "name": {
         "zh": "我是魚",
         "en": "I'm Fish",
@@ -392,7 +418,7 @@
       "compressionCommand": "BABALRARAA"
     },
     {
-      "id": 16,
+      "id": 17,
       "name": {
         "zh": "電池模式",
         "en": "Battery Mode",
@@ -418,7 +444,7 @@
       "compressionCommand": "AABRABRLLR"
     },
     {
-      "id": 17,
+      "id": 18,
       "name": {
         "zh": "叢林地帶",
         "en": "Jungle Land",
@@ -444,7 +470,7 @@
       "compressionCommand": "LRLABLBBLA"
     },
     {
-      "id": 18,
+      "id": 19,
       "name": {
         "zh": "收藏家之眼",
         "en": "Collector's Eye",
@@ -470,7 +496,7 @@
       "compressionCommand": "BRALARBAAB"
     },
     {
-      "id": 19,
+      "id": 20,
       "name": {
         "zh": "百萬富翁",
         "en": "Millionaire",
@@ -496,7 +522,7 @@
       "compressionCommand": "RLRARRLLLR"
     },
     {
-      "id": 20,
+      "id": 21,
       "name": {
         "zh": "幽默感",
         "en": "Humor Sense",
@@ -519,10 +545,10 @@
       },
       "programImage": "/images/exe5/programs/xxxxx.png",
       "obtainImage": null,
-      "compressionCommand": "BRALARBAAB"
+      "compressionCommand": "ABLARABLRL"
     },
     {
-      "id": 21,
+      "id": 22,
       "name": {
         "zh": "時髦士紳",
         "en": "Dandyism",
@@ -548,7 +574,7 @@
       "compressionCommand": "RRBBRBRBAA"
     },
     {
-      "id": 22,
+      "id": 23,
       "name": {
         "zh": "自動跑步",
         "en": "Auto Running",
@@ -574,7 +600,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 23,
+      "id": 24,
       "name": {
         "zh": "自我回復",
         "en": "Self Recovery",
@@ -600,7 +626,7 @@
       "compressionCommand": "RLRLRBBRAB"
     },
     {
-      "id": 24,
+      "id": 25,
       "name": {
         "zh": "子彈套組",
         "en": "Buster Pack",
@@ -626,7 +652,7 @@
       "compressionCommand": "LLRARLBLAR"
     },
     {
-      "id": 25,
+      "id": 26,
       "name": {
         "zh": "身體套組",
         "en": "Body Pack",
@@ -652,7 +678,7 @@
       "compressionCommand": "BARABRLRRA"
     },
     {
-      "id": 26,
+      "id": 27,
       "name": {
         "zh": "BUG停止器",
         "en": "Bug Stopper",
@@ -678,7 +704,7 @@
       "compressionCommand": "BABLABRLRB"
     },
     {
-      "id": 27,
+      "id": 28,
       "name": {
         "zh": "靈魂吸塵器",
         "en": "Soul Cleaner",
@@ -704,7 +730,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 28,
+      "id": 29,
       "name": {
         "zh": "萊西支援",
         "en": "Rush Support",
@@ -730,7 +756,7 @@
       "compressionCommand": "RBLRBRLLRL"
     },
     {
-      "id": 29,
+      "id": 30,
       "name": {
         "zh": "比特支援",
         "en": "Beat Support",
@@ -756,7 +782,7 @@
       "compressionCommand": "ABBRAABRBR"
     },
     {
-      "id": 30,
+      "id": 31,
       "name": {
         "zh": "探戈支援",
         "en": "Tango Support",
@@ -782,7 +808,7 @@
       "compressionCommand": "LBLABLABAL"
     },
     {
-      "id": 31,
+      "id": 32,
       "name": {
         "zh": "攻擊＋1",
         "en": "Attack +1",
@@ -808,7 +834,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 32,
+      "id": 33,
       "name": {
         "zh": "攻擊＋1",
         "en": "Attack +1",
@@ -834,7 +860,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 33,
+      "id": 34,
       "name": {
         "zh": "攻擊＋1",
         "en": "Attack +1",
@@ -860,7 +886,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 34,
+      "id": 35,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -886,7 +912,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 35,
+      "id": 36,
       "name": {
         "zh": "連射＋1",
         "en": "Rapid +1",
@@ -912,7 +938,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 36,
+      "id": 37,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -938,7 +964,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 37,
+      "id": 38,
       "name": {
         "zh": "集氣＋1",
         "en": "Charge +1",
@@ -964,7 +990,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 38,
+      "id": 39,
       "name": {
         "zh": "靈魂時間＋1",
         "en": "Soul Time +1",
@@ -990,7 +1016,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 39,
+      "id": 40,
       "name": {
         "zh": "靈魂時間＋1",
         "en": "Soul Time +1",
@@ -1016,7 +1042,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 40,
+      "id": 41,
       "name": {
         "zh": "靈魂時間＋1",
         "en": "Soul Time +1",
@@ -1042,7 +1068,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 41,
+      "id": 42,
       "name": {
         "zh": "攻擊MAX",
         "en": "Attack MAX",
@@ -1068,7 +1094,7 @@
       "compressionCommand": "LLLRRBARBL"
     },
     {
-      "id": 42,
+      "id": 43,
       "name": {
         "zh": "連射MAX",
         "en": "Rapid MAX",
@@ -1094,7 +1120,7 @@
       "compressionCommand": "RARLLRRABA"
     },
     {
-      "id": 43,
+      "id": 44,
       "name": {
         "zh": "集氣MAX",
         "en": "Charge MAX",
@@ -1120,7 +1146,7 @@
       "compressionCommand": "ALAARBRBAR"
     },
     {
-      "id": 44,
+      "id": 45,
       "name": {
         "zh": "HP＋50",
         "en": "HP +50",
@@ -1146,7 +1172,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 45,
+      "id": 46,
       "name": {
         "zh": "HP＋50",
         "en": "HP +50",
@@ -1172,7 +1198,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 46,
+      "id": 47,
       "name": {
         "zh": "HP＋50",
         "en": "HP +50",
@@ -1198,7 +1224,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 47,
+      "id": 48,
       "name": {
         "zh": "HP＋100",
         "en": "HP +100",
@@ -1224,7 +1250,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 48,
+      "id": 49,
       "name": {
         "zh": "HP＋100",
         "en": "HP +100",
@@ -1250,7 +1276,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 49,
+      "id": 50,
       "name": {
         "zh": "HP＋100",
         "en": "HP +100",
@@ -1276,7 +1302,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 50,
+      "id": 51,
       "name": {
         "zh": "HP＋200",
         "en": "HP +200",
@@ -1302,7 +1328,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 51,
+      "id": 52,
       "name": {
         "zh": "HP＋200",
         "en": "HP +200",
@@ -1328,7 +1354,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 52,
+      "id": 53,
       "name": {
         "zh": "HP＋200",
         "en": "HP +200",
@@ -1354,7 +1380,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 53,
+      "id": 54,
       "name": {
         "zh": "HP＋300",
         "en": "HP +300",
@@ -1380,7 +1406,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 54,
+      "id": 55,
       "name": {
         "zh": "HP＋300",
         "en": "HP +300",
@@ -1406,7 +1432,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 55,
+      "id": 56,
       "name": {
         "zh": "HP＋300",
         "en": "HP +300",
@@ -1432,7 +1458,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 56,
+      "id": 57,
       "name": {
         "zh": "HP＋400",
         "en": "HP +400",
@@ -1458,7 +1484,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 57,
+      "id": 58,
       "name": {
         "zh": "HP＋400",
         "en": "HP +400",
@@ -1484,7 +1510,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 58,
+      "id": 59,
       "name": {
         "zh": "HP＋400",
         "en": "HP +400",
@@ -1510,7 +1536,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 59,
+      "id": 60,
       "name": {
         "zh": "HP＋500",
         "en": "HP +500",
@@ -1536,7 +1562,7 @@
       "compressionCommand": ""
     },
     {
-      "id": 60,
+      "id": 61,
       "name": {
         "zh": "HP＋500",
         "en": "HP +500",

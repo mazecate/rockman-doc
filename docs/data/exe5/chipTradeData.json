@@ -2,21 +2,51 @@
   "trades": [
     {
       "chapter": "第五章",
-      "location": "???",
-      "give": ["???"],
-      "receive": ["????"]
+      "location": "豪華客船操舵室",
+      "give": ["緩慢計量表 *"],
+      "receive": ["超級北風 *"]
     },
     {
-      "chapter": "最終章",
-      "location": "裹網路4",
-      "give": ["太陽槍3 D"],
-      "receive": ["數字交易機「91098051」"]
+      "chapter": "第五章",
+      "location": "豪華客船 - 酒櫃的電腦",
+      "give": ["超級北風 *"],
+      "receive": ["偷竊復仇 F"]
+    },
+    {
+      "chapter": "第五章",
+      "location": "歐蘭島 - 過橋後的外國人",
+      "give": ["偷竊復仇 F"],
+      "receive": ["稻草人 T"]
+    },
+    {
+      "chapter": "第五章",
+      "location": "松鼠的電腦 6",
+      "give": ["稻草人 T"],
+      "receive": ["替身 *"]
+    },
+    {
+      "chapter": "第五章",
+      "location": "天守城(菊之間)的女人",
+      "give": ["替身 *"],
+      "receive": ["黑暗隱身 I"]
+    },
+    {
+      "chapter": "第六章",
+      "location": "天守城(菊之間) - 頭盔的電腦",
+      "give": ["替身 F"],
+      "receive": ["替身魔術"]
     },
     {
       "chapter": "最終章",
       "location": "日暮屋司令室的舊桌機的電腦",
       "give": ["正義的一擊 J"],
       "receive": ["靈魂吸塵器"]
+    },
+    {
+      "chapter": "最終章",
+      "location": "裹網路4",
+      "give": ["太陽槍3 D"],
+      "receive": ["數字交易機「91098051」"]
     }
   ]
 }
