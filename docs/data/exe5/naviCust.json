@@ -23,7 +23,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_super_armor_wm.png",
       "obtainImage": null,
       "compressionCommand": "RABRALLRBA"
     },
@@ -49,7 +49,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/custom1_blue.png",
+      "programImage": "/images/exe5/programs/exe5_custom1_wm.png",
       "obtainImage": "/images/exe5/parts/parts_04.webp",
       "compressionCommand": "AARLBABALB"
     },
@@ -75,7 +75,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_custom2_wm.png",
       "obtainImage": null,
       "compressionCommand": "BARLLRALBR"
     },
@@ -101,7 +101,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/mega_folder.png",
+      "programImage": "/images/exe5/programs/exe5_mega_folder1_wm.png",
       "obtainImage": "/images/exe5/parts/parts_09.webp",
       "compressionCommand": "BBABBRRLAR"
     },
@@ -127,7 +127,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_mega_folder2_wm.png",
       "obtainImage": null,
       "compressionCommand": "LABBLBAALL"
     },
@@ -153,7 +153,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_giga_folder1_wm.png",
       "obtainImage": null,
       "compressionCommand": "RRLBLLARBL"
     },
@@ -179,7 +179,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_first_barrier_wm.png",
       "obtainImage": null,
       "compressionCommand": "RLABBARALR"
     },
@@ -205,7 +205,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/shield.png",
+      "programImage": "/images/exe5/programs/exe5_shield_wm.png",
       "obtainImage": "/images/exe5/parts/parts_05.webp",
       "compressionCommand": "ABARALRBBA"
     },
@@ -231,7 +231,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_reflect_white_wm.png",
       "obtainImage": null,
       "compressionCommand": "LLRBLLAALB"
     },
@@ -257,7 +257,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_anti_damage_wm.png",
       "obtainImage": null,
       "compressionCommand": "RBBARBRARB"
     },
@@ -283,7 +283,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_float_shoes_wm.png",
       "obtainImage": null,
       "compressionCommand": "ALLBRLAAAL"
     },
@@ -309,8 +309,8 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": null,
+      "programImage": "/images/exe5/programs/exe5_air_shoes_wm.png",
+      "obtainImage": "/images/exe5/parts/air_shoes.webp",
       "compressionCommand": "BLBABLBBAA"
     },
     {
@@ -335,7 +335,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_undershirt_wm.png",
       "obtainImage": null,
       "compressionCommand": "ARBBRLRALA"
     },
@@ -361,7 +361,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_ninja_dash_wm.png",
       "obtainImage": null,
       "compressionCommand": "RLLALLBABB"
     },
@@ -387,7 +387,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_ninja_dash_wm.png",
       "obtainImage": null,
       "compressionCommand": "LBRARLABLB"
     },
@@ -413,7 +413,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_fish_wm.png",
       "obtainImage": null,
       "compressionCommand": "BABALRARAA"
     },
@@ -439,7 +439,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/battery.png",
+      "programImage": "/images/exe5/programs/exe5_battery_wm.png",
       "obtainImage": "/images/exe5/parts/parts_08.webp",
       "compressionCommand": "AABRABRLLR"
     },
@@ -465,7 +465,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_jungle_wm.png",
       "obtainImage": null,
       "compressionCommand": "LRLABLBBLA"
     },
@@ -491,7 +491,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_collector_wm.png",
       "obtainImage": null,
       "compressionCommand": "BRALARBAAB"
     },
@@ -517,7 +517,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_millionaire_wm.png",
       "obtainImage": null,
       "compressionCommand": "RLRARRLLLR"
     },
@@ -543,7 +543,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_humor_wm.png",
       "obtainImage": null,
       "compressionCommand": "ABLARABLRL"
     },
@@ -569,7 +569,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_gentleman_wm.png",
       "obtainImage": null,
       "compressionCommand": "RRBBRBRBAA"
     },
@@ -595,7 +595,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_auto_run_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -621,7 +621,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_self_recovery_wm.png",
       "obtainImage": null,
       "compressionCommand": "RLRLRBBRAB"
     },
@@ -647,7 +647,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_buster_set_wm.png",
       "obtainImage": null,
       "compressionCommand": "LLRARLBLAR"
     },
@@ -673,7 +673,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_body_set_wm.png",
       "obtainImage": null,
       "compressionCommand": "BARABRLRRA"
     },
@@ -699,7 +699,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_bug_stopper_wm.png",
       "obtainImage": null,
       "compressionCommand": "BABLABRLRB"
     },
@@ -725,7 +725,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_soul_cleaner_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -751,7 +751,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_laixi_support_wm.png",
       "obtainImage": null,
       "compressionCommand": "RBLRBRLLRL"
     },
@@ -777,7 +777,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_beat_support_wm.png",
       "obtainImage": null,
       "compressionCommand": "ABBRAABRBR"
     },
@@ -803,7 +803,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_tango_support_wm.png",
       "obtainImage": null,
       "compressionCommand": "LBLABLABAL"
     },
@@ -829,8 +829,8 @@
         "en": "Increases Buster Attack by 1!",
         "ja": "ロックバスターの攻撃力が1アップ！"
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": "/images/exe5/programs/parts_06.png",
+      "programImage": "/images/exe5/programs/exe5_attack_plus1_white_wm.png",
+      "obtainImage": "/images/exe5/parts/parts_06.webp",
       "compressionCommand": ""
     },
     {
@@ -855,7 +855,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_attack_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -881,7 +881,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_attack_plus1_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -907,7 +907,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_rapid_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -933,7 +933,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_rapid_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -959,7 +959,7 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": "/images/exe5/programs/charge1_white.png",
+      "programImage": "/images/exe5/programs/exe5_charge_plus1_white_wm.png",
       "obtainImage": "/images/exe5/parts/parts_03.webp",
       "compressionCommand": ""
     },
@@ -985,7 +985,7 @@
         "en": "Increases Buster Charge by 1!",
         "ja": "ロックバスターのチャージ力が1アップ！"
       },
-      "programImage": "/images/exe5/programs/charge1_yellow.png",
+      "programImage": "/images/exe5/programs/exe5_charge_plus1_yellow_wm.png",
       "obtainImage": "/images/exe5/parts/parts_01.webp",
       "compressionCommand": ""
     },
@@ -1011,7 +1011,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_soul_time_plus1_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1037,7 +1037,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_soul_time_plus1_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1063,7 +1063,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_soul_time_plus1_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1089,7 +1089,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_attack_max_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": "LLLRRBARBL"
     },
@@ -1115,7 +1115,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_rapid_max_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": "RARLLRRABA"
     },
@@ -1141,7 +1141,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_charge_max_white_wm.png",
       "obtainImage": null,
       "compressionCommand": "ALAARBRBAR"
     },
@@ -1167,8 +1167,8 @@
         "en": "Increases Max HP by 50!",
         "ja": "最大HPが50アップ！"
       },
-      "programImage": "/images/exe5/programs/hp_plus_pink.png",
-      "obtainImage": "/images/exe5/parts/parts_07.webp",
+      "programImage": "/images/exe5/programs/exe5_hp50_white_wm.png",
+      "obtainImage": "",
       "compressionCommand": ""
     },
     {
@@ -1193,8 +1193,8 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
-      "obtainImage": null,
+      "programImage": "/images/exe5/programs/exe5_hp50_pink_wm.png",
+      "obtainImage": "/images/exe5/parts/parts_07.webp",
       "compressionCommand": ""
     },
     {
@@ -1219,7 +1219,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp50_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1245,7 +1245,7 @@
         "en": "Increases Max HP by 100!",
         "ja": "最大HPが100アップ！"
       },
-      "programImage": "/images/exe5/programs/hp_plus_100_white.png",
+      "programImage": "/images/exe5/programs/exe5_hp100_white_wm.png",
       "obtainImage": "/images/exe5/parts/parts_02.webp",
       "compressionCommand": ""
     },
@@ -1271,7 +1271,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp100_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1297,7 +1297,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp100_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1323,7 +1323,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp200_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1349,7 +1349,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp200_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1375,7 +1375,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp200_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1401,7 +1401,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp300_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1427,7 +1427,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp300_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1453,7 +1453,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp300_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1479,7 +1479,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp400_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1505,7 +1505,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp400_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1531,7 +1531,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp400_yellow_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1557,7 +1557,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp500_white_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     },
@@ -1583,7 +1583,7 @@
         "en": "",
         "ja": ""
       },
-      "programImage": "/images/exe5/programs/xxxxx.png",
+      "programImage": "/images/exe5/programs/exe5_hp500_pink_wm.png",
       "obtainImage": null,
       "compressionCommand": ""
     }

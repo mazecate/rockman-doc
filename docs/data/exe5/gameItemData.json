@@ -392,7 +392,7 @@
         "ja": "ナビカスタマイザーでL・Rボタンを使って白色のプログラムパーツを回転させられる"
       },
       "obtain": "豪華客船的電腦1",
-      "image": "",
+      "image": "/images/exe5/parts/item_00.webp",
       "versions": [
         "exe5"
       ]
@@ -428,7 +428,7 @@
         "ja": "ナビカスタマイザーでL・Rボタンを使ってピンク色のプログラムパーツを回転させられる"
       },
       "obtain": "舊桌機的電腦(日暮屋司令室)",
-      "image": "",
+      "image": "/images/exe5/parts/item_01.webp",
       "versions": [
         "exe5"
       ]
