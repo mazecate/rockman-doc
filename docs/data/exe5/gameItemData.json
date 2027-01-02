@@ -1,0 +1,671 @@
+{
+  "series": "exe5-game-item",
+  "data": [
+    {
+      "id": "exe5-item-001",
+      "name": {
+        "zh": "PET",
+        "en": "PET",
+        "ja": "PET"
+      },
+      "description": {
+        "zh": "熱斗的攜帶型終端機洛克人就是被安裝在這個PET之中",
+        "en": "It's your PET, your PErsonal Terminal. MegaMan's in here.",
+        "ja": "熱斗の携帯型端末ロックマンはこのPETにインストールされている"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-002",
+      "name": {
+        "zh": "爸爸的ID卡",
+        "en": "DadID",
+        "ja": "パパのIDカード"
+      },
+      "description": {
+        "zh": "可以證明持有人是科學省員工的ID卡",
+        "en": "ID card that proves the holder is a SciLab employee.",
+        "ja": "持っている人が科学省の職員であることを証明できるIDカード"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-003",
+      "name": {
+        "zh": "解除鑰匙",
+        "en": "MineKey",
+        "ja": "かいじょキー"
+      },
+      "description": {
+        "zh": "解除歐蘭島礦坑電子鎖的鑰匙資料",
+        "en": "Data from the mine area's electronic lock on Oran Isle.",
+        "ja": "オラン島のはいこうの電子ロックを解除するカギのデータ"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-004",
+      "name": {
+        "zh": "員工的筆記",
+        "en": "WorkMemo",
+        "ja": "スタッフのメモ"
+      },
+      "description": {
+        "zh": "便條紙上面寫著「53214」",
+        "en": "It's memo paper. It says \"53214.\"",
+        "ja": "メモ用紙に「53214」と書かれている"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-005",
+      "name": {
+        "zh": "鑽岩程式",
+        "en": "DrilProg",
+        "ja": "ドリルプログラム"
+      },
+      "description": {
+        "zh": "裝了這個以後，不管是什麼樣的領航員都能獲得擊碎岩石的能力",
+        "en": "A program that lets Navis break hard rocks.",
+        "ja": "これを装備すれば、どんなナビでも岩をくだく力を得られる"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-006",
+      "name": {
+        "zh": "停止裝置的鑰匙",
+        "en": "StopKey",
+        "ja": "ていしそうちのキー"
+      },
+      "description": {
+        "zh": "能夠控制岩石供給裝置的鑰匙",
+        "en": "Key for starting the device that controls rock supply.",
+        "ja": "岩の供給装置を動かすためのキー"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-007",
+      "name": {
+        "zh": "科學鑰匙",
+        "en": "SciKey",
+        "ja": "科学キー"
+      },
+      "description": {
+        "zh": "打開科學省管制安全門的鑰匙",
+        "en": "Key to open a security door run by SciLab.",
+        "ja": "科学省のセキュリティドアを開けるキー"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-008",
+      "name": {
+        "zh": "邀請函",
+        "en": "Invite",
+        "ja": "しょうたいけん"
+      },
+      "description": {
+        "zh": "在女王雀可號上所舉辦的派對邀請函",
+        "en": "An invite to a party being held on the Queen Bohemia.",
+        "ja": "クイーンチェーコ号で開かれるパーティーの招待券"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-009",
+      "name": {
+        "zh": "印章卡片",
+        "en": "StmpCard",
+        "ja": "スタンプカード"
+      },
+      "description": {
+        "zh": "在女王雀可號上餘興節目中使用的印章卡片",
+        "en": "Stamp card for a game on the Queen Bohemia.",
+        "ja": "クイーンチェーコ号のアトラクションで使うスタンプカード"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-010",
+      "name": {
+        "zh": "古老的鑰匙資料",
+        "en": "OldKey",
+        "ja": "ふるいカギデータ"
+      },
+      "description": {
+        "zh": "有著厚重堅固的鑰匙造型的資料好像是很舊的東西了",
+        "en": "This key-shaped data is quite heavy and appears very old.",
+        "ja": "重くて頑丈なカギの形をしたデータかなり古いものらしい"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-011",
+      "name": {
+        "zh": "文字檔",
+        "en": "TextData",
+        "ja": "テキストデータ"
+      },
+      "description": {
+        "zh": "第3個秋原、第4個廣場看著往歐蘭的入口開啟中央",
+        "en": "3rd Acdc,4th square, there find the way to Oran. Open its center.",
+        "ja": "3つ目の秋原、4つ目の広場オランへの入口を見て中央を開け"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-012",
+      "name": {
+        "zh": "木刀",
+        "en": "WoodSwrd",
+        "ja": "ぼくとう"
+      },
+      "description": {
+        "zh": "由櫟木做成的木刀不容易折斷",
+        "en": "It's made of oak. Very sturdy. Won't break easily.",
+        "ja": "カシの木で作られた木刀折れにくい"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-013",
+      "name": {
+        "zh": "嘎鳴的照片",
+        "en": "GowPic",
+        "ja": "ガウのしゃしん"
+      },
+      "description": {
+        "zh": "爺爺跟嘎鳴一起拍的相片非常溫馨",
+        "en": "A picture of my grandpa and Gow. It makes me smile.",
+        "ja": "おじいちゃんとガウが一緒に写った写真とてもほほえましい"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-014",
+      "name": {
+        "zh": "護身符",
+        "en": "Amulet",
+        "ja": "おまもり"
+      },
+      "description": {
+        "zh": "很久以前，光正曾戴過的護身符",
+        "en": "Amulet that Tadashi used to wear.",
+        "ja": "昔、正が身につけていたお守り"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-015",
+      "name": {
+        "zh": "美露的PET",
+        "en": "MaylPET",
+        "ja": "メイルのPET"
+      },
+      "description": {
+        "zh": "美露的PET但蘿露不在裡面・・・",
+        "en": "Mayl's PET. Roll isn't here.",
+        "ja": "メイルのPETでもロールはいない・・・"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-016",
+      "name": {
+        "zh": "迪卡歐的PET",
+        "en": "DexPET",
+        "ja": "デカオのPET"
+      },
+      "description": {
+        "zh": "迪卡歐的PET但氣力人不在裡面・・・",
+        "en": "Dex's PET. GutsMan isn't here.",
+        "ja": "デカオのPETでもガッツマンはいない・・・"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-017",
+      "name": {
+        "zh": "雅伊朵的PET",
+        "en": "YaiPET",
+        "ja": "やいとのPET"
+      },
+      "description": {
+        "zh": "雅伊朵的PET但葛萊德不在裡面・・・",
+        "en": "Yai's PET. Glide isn't here.",
+        "ja": "やいとのPETでもグライドはいない・・・"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-018",
+      "name": {
+        "zh": "星雲ID",
+        "en": "NebulaID",
+        "ja": "ネビュラID"
+      },
+      "description": {
+        "zh": "身為星雲一員的證明書",
+        "en": "Identification as a Nebula member.",
+        "ja": "ネビュラの一員であることの証明書"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-019",
+      "name": {
+        "zh": "資料光碟",
+        "en": "DataDisk",
+        "ja": "データディスク"
+      },
+      "description": {
+        "zh": "網路、科學省、3、正中央、往前27步、轉身走4步",
+        "en": "It says \"Net,SciLab,3, center,straight 27,turn and go 4. Turn again,go 4 and then check Hikari data,reaction. \"",
+        "ja": "ネット、科学省、3、中央、まっすぐ27歩、曲がって4歩"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-020",
+      "name": {
+        "zh": "爺爺的信",
+        "en": "GpsLetter",
+        "ja": "そふのてがみ"
+      },
+      "description": {
+        "zh": "致吾兒，祐一朗・・・",
+        "en": "\"To my son,Yuichiro. Don't go neglecting Gow! You shouldn't get his fur wet. He's grouchy wet,so if rainy be a nice kid and let him in.\"",
+        "ja": "我が息子、祐一朗へ・・・"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-021",
+      "name": {
+        "zh": "記憶體資料",
+        "en": "MeMData",
+        "ja": "メモリーデータ"
+      },
+      "description": {
+        "zh": "嘎鳴最喜歡魚了・・・特別對大的魚更是盲目喜愛・・・這樣寫著",
+        "en": "It says \"Gow loves fish and the bigger the better.\"",
+        "ja": "ガウは魚が大好き・・・特に大きな魚には目がない・・・と書かれている"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-022",
+      "name": {
+        "zh": "白色旋轉",
+        "en": "SpinWhit",
+        "ja": "スピンホワイト"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉白色的程式零件",
+        "en": "Let's you rotate white parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使って白色のプログラムパーツを回転させられる"
+      },
+      "obtain": "豪華客船的電腦1",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-023",
+      "name": {
+        "zh": "黃色旋轉",
+        "en": "SpinYllw",
+        "ja": "スピンイエロー"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉黃色的程式零件",
+        "en": "Let's you rotate yellow parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使って黄色のプログラムパーツを回転させられる"
+      },
+      "obtain": "安多區域4",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-024",
+      "name": {
+        "zh": "粉色旋轉",
+        "en": "SpinPink",
+        "ja": "スピンピンク"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉粉紅色的程式零件",
+        "en": "Let's you rotate pink parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使ってピンク色のプログラムパーツを回転させられる"
+      },
+      "obtain": "舊桌機的電腦(日暮屋司令室)",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-025",
+      "name": {
+        "zh": "紅色旋轉",
+        "en": "SpinRed",
+        "ja": "スピンレッド"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉紅色的程式零件",
+        "en": "Let's you rotate red parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使って赤色のプログラムパーツを回転させられる"
+      },
+      "obtain": "數字交易機「30356451」",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-026",
+      "name": {
+        "zh": "藍色旋轉",
+        "en": "SpinBlue",
+        "ja": "スピンブルー"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉藍色的程式零件",
+        "en": "Let's you rotate blue parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使って青色のプログラムパーツを回転させられる"
+      },
+      "obtain": "數字交易機「12541883」",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-027",
+      "name": {
+        "zh": "綠色旋轉",
+        "en": "SpinGrn",
+        "ja": "スピングリーン"
+      },
+      "description": {
+        "zh": "個人化裝置中，可以使用L・R來旋轉綠色的程式零件",
+        "en": "Let's you rotate green parts with the L and R Button.",
+        "ja": "ナビカスタマイザーでL・Rボタンを使って緑色のプログラムパーツを回転させられる"
+      },
+      "obtain": "數字交易機「78987728」",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-028",
+      "name": {
+        "zh": "美露的通行碼",
+        "en": "MaylCode",
+        "ja": "メイルのPコード"
+      },
+      "description": {
+        "zh": "寫有連接美露的首頁與網路世界的通行碼的文本",
+        "en": "Text with the code for connecting to Mayl's HP.",
+        "ja": "メイルのHPとインターネットをつなぐPコードが書かれたテキスト"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-029",
+      "name": {
+        "zh": "迪卡歐的通行碼",
+        "en": "DexCode",
+        "ja": "デカオのPコード"
+      },
+      "description": {
+        "zh": "寫有連接迪卡歐的首頁與網路世界的通行碼的文本",
+        "en": "Text with the code for connecting to Dex's HP.",
+        "ja": "デカオのHPとインターネットをつなぐPコードが書かれたテキスト"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-030",
+      "name": {
+        "zh": "雅伊朵的通行碼",
+        "en": "YaiCode",
+        "ja": "やいとのPコード"
+      },
+      "description": {
+        "zh": "寫有連接雅伊朵的首頁與網路世界的通行碼的文本",
+        "en": "Text with the code for connecting to Yai's HP.",
+        "ja": "やいとのHPとインターネットをつなぐPコードが書かれたテキスト"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-031",
+      "name": {
+        "zh": "城堡的通行碼",
+        "en": "CasPCode",
+        "ja": "お城のPコード"
+      },
+      "description": {
+        "zh": "寫有連接魚虎城的首頁與網路世界的通行碼的文本",
+        "en": "Text with the code for connecting to GargCastleHP.",
+        "ja": "シャチホコ城のHPとインターネットをつなぐPコードが書かれたテキスト"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-032",
+      "name": {
+        "zh": "古老的通行碼",
+        "en": "OldPCode",
+        "ja": "ふるいPコード"
+      },
+      "description": {
+        "zh": "寫有連接某個區域與區域間的通行碼的文本",
+        "en": "Text with a code for connecting areas.",
+        "ja": "エリアとエリアをつなぐPコードが書かれたテキスト"
+      },
+      "obtain": null,
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-033",
+      "name": {
+        "zh": "美露的橫幅圖像",
+        "en": "MaylBanr",
+        "ja": "メイルのバナー"
+      },
+      "description": {
+        "zh": "美露首頁的橫幅圖像",
+        "en": "Mayl's banner.",
+        "ja": "メイルのHPのバナー"
+      },
+      "obtain": "美露的首頁與程式君對話取得",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-034",
+      "name": {
+        "zh": "迪卡歐的橫幅圖像",
+        "en": "DexBannr",
+        "ja": "デカオのバナー"
+      },
+      "description": {
+        "zh": "迪卡歐首頁的橫幅圖像",
+        "en": "Dex's banner.",
+        "ja": "デカオのHPのバナー"
+      },
+      "obtain": "迪卡歐的首頁與程式君對話取得",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-035",
+      "name": {
+        "zh": "雅伊朵的橫幅圖像",
+        "en": "YaiBannr",
+        "ja": "やいとのバナー"
+      },
+      "description": {
+        "zh": "雅伊朵首頁的橫幅圖像",
+        "en": "Yai's banner.",
+        "ja": "やいとのHPのバナー"
+      },
+      "obtain": "雅伊朵的首頁與程式君對話取得",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-036",
+      "name": {
+        "zh": "科學的橫幅圖像",
+        "en": "SciBannr",
+        "ja": "科学省のバナー"
+      },
+      "description": {
+        "zh": "科學省首頁的橫幅圖像",
+        "en": "SciLab banner.",
+        "ja": "科学省のHPのバナー"
+      },
+      "obtain": "科學省的首頁與程式君對話取得",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    },
+    {
+      "id": "exe5-item-037",
+      "name": {
+        "zh": "城堡的橫幅圖像",
+        "en": "CasBannr",
+        "ja": "お城のバナー"
+      },
+      "description": {
+        "zh": "魚虎城首頁的橫幅圖像",
+        "en": "GargCastle banner.",
+        "ja": "シャチホコ城のHPのバナー"
+      },
+      "obtain": "取得城堡通行碼後，進入城堡的首頁與程式君對話取得",
+      "image": "",
+      "versions": [
+        "exe5"
+      ]
+    }
+  ]
+}
