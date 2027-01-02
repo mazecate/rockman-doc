@@ -21,7 +21,7 @@ const flatItems = computed(() => {
     price: number | string; 
     currency: string; 
     quantity?: number;
-    version?: string; // 新增版本屬性
+    version?: string;
     type?: string
   }[] = []
   
@@ -58,20 +58,22 @@ const filteredItems = computed(() => {
     let matchesVersion = false;
     if (item.version) {
       const v = item.version.toLowerCase()
-      // 如果資料本身是 black 或 黑，且使用者輸入包含「黑」或「black」
       const isBlack = v === 'black' || v === '黑'
       const isWhite = v === 'white' || v === '白'
+      const isBlues = v === 'blues' || v === '布魯斯' || v === '布魯斯隊'
+      const isColonel = v === 'colonel' || v === '卡尼爾' || v === '卡尼爾隊'
       
       matchesVersion = 
         (isBlack && (query.includes('黑') || query.includes('black'))) ||
         (isWhite && (query.includes('白') || query.includes('white'))) ||
-        v.includes(query) // 預留其他自訂 version 的模糊搜尋
+        (isBlues && (query.includes('布魯斯') || query.includes('blues'))) ||
+        (isColonel && (query.includes('卡尼爾') || query.includes('colonel'))) ||
+        v.includes(query)
     }
 
     const matchesQuery = !query || 
       item.itemName.toLowerCase().includes(query) || 
       item.shopName.toLowerCase().includes(query) ||
-      // item.version?.toLowerCase().includes(query)
       matchesVersion
     return matchesShop && matchesQuery
   })
@@ -85,8 +87,21 @@ const getVersionClass = (version?: string) => {
   if (val === '白' || val === 'white') return 'ribbon-white';
   if (val === '紅' || val === 'red') return 'ribbon-red';
   if (val === '藍' || val === 'blue') return 'ribbon-blue';
+  if (val === '布魯斯隊' || val === '布魯斯' || val === 'blues' || val === 'team of blues') return 'ribbon-blues';
+  if (val === '卡尼爾隊' || val === '卡尼爾' || val === 'colonel' || val === 'team of colonel') return 'ribbon-colonel';
 
   return 'ribbon-common'
+}
+
+const getRibbonLabel = (version: string) => {
+  const val = version.trim().toLowerCase()
+  if (val === 'black' || val === '黑') return 'Black'
+  if (val === 'white' || val === '白') return 'White'
+  if (val === 'red' || val === '紅') return 'Red'
+  if (val === 'blue' || val === '藍') return 'Blue'
+  if (val === 'blues' || val === '布魯斯' || val === '布魯斯隊' || val === 'team of blues') return 'Blues'
+  if (val === 'colonel' || val === '卡尼爾' || val === '卡尼爾隊' || val === 'team of colonel') return 'Colonel'
+  return version
 }
 </script>
 
@@ -114,13 +129,13 @@ const getVersionClass = (version?: string) => {
         class="shop-card"
         :class="{ 'has-ribbon': item.version }"
       >
-        <!-- 右上角斜角緞帶 (專門處理 3 代版本限定) -->
+        <!-- 右上角斜角緞帶 -->
         <div 
           v-if="item.version" 
           class="version-ribbon"
           :class="getVersionClass(item.version)"
         >
-          {{ item.version.toLowerCase() === 'black' ? '黑版' : item.version.toLowerCase() === 'white' ? '白版' : item.version }}
+          {{ getRibbonLabel(item.version) }}
         </div>
 
         <div class="card-header">
@@ -181,8 +196,8 @@ const getVersionClass = (version?: string) => {
 }
 
 .shop-card {
-  position: relative; /* 必須：讓右上角緞帶絕對定位於卡片內 */
-  overflow: hidden;    /* 必須：切掉超出卡片邊界斜出的緞帶 */
+  position: relative;
+  overflow: hidden;
   flex: 1 1 calc(33.333% - 16px);
   min-width: 260px;
   background: var(--vp-c-bg-alt);
@@ -242,6 +257,45 @@ const getVersionClass = (version?: string) => {
   background-color: #143d8f;
   color: #e0f7ff;
   border: 1px solid #7dd3fc;
+}
+
+/* EXE5: 卡尼爾隊 (對齊 NaviLocation.vue version-colonel) */
+.ribbon-colonel {
+  background: rgba(29, 78, 216, 0.18);
+  color: #1d4ed8;
+  border: 1px solid rgba(29, 78, 216, 0.45);
+}
+
+.dark .ribbon-colonel {
+  background: rgba(59, 130, 246, 0.28);
+  color: #93c5fd;
+  border: 1px solid rgba(96, 165, 250, 0.5);
+}
+
+/* EXE5: 布魯斯隊 (對齊 NaviLocation.vue version-blues) */
+.ribbon-blues {
+  background: linear-gradient(135deg, #7f1d1d, #881337);
+  color: #fecdd3;
+  border: 1px solid rgba(159, 18, 57, 0.55);
+}
+
+.dark .ribbon-blues {
+  background: linear-gradient(135deg, #881337, #4c0519);
+  color: #ffe4e6;
+  border: 1px solid rgba(244, 63, 94, 0.4);
+}
+
+/* 其他自訂版本預設樣式 */
+.ribbon-common {
+  background: rgba(99, 102, 241, 0.18);
+  color: #4f46e5;
+  border: 1px solid rgba(99, 102, 241, 0.35);
+}
+
+.dark .ribbon-common {
+  background: rgba(129, 140, 248, 0.24);
+  color: #a5b4fc;
+  border: 1px solid rgba(129, 140, 248, 0.35);
 }
 
 .card-header {
@@ -312,3 +366,4 @@ const getVersionClass = (version?: string) => {
   border-radius: 8px;
 }
 </style>
+```[cite: 1, 2]

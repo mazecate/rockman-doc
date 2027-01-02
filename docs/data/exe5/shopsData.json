@@ -13,8 +13,8 @@
       { "name": "超級火神砲 S", "nameEn": "", "nameJp": "スーパーバルカン S", "price": 9800, "quantity": 2 },
       { "name": "快速量表 Q", "nameEn": "", "nameJp": "クイックゲージ Q", "price": 10000, "quantity": 1 },
       { "name": "憤怒元素 K", "nameEn": "", "nameJp": "エレメントレイジ K", "price": 12000, "quantity": 1 },
-      { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "teamBlues" },
-      { "name": "鳳凰 D", "nameEn": "", "nameJp": "フェニックス D", "price": 25000, "quantity": 1, "version": "teamColonel" }
+      { "name": "死神鳳凰 D", "nameEn": "", "nameJp": "デスフェニックス D", "price": 25000, "quantity": 1, "version": "Blues" },
+      { "name": "鳳凰 D", "nameEn": "", "nameJp": "フェニックス D", "price": 25000, "quantity": 1, "version": "Colonel" }
     ]
   },
   {
@@ -184,8 +184,8 @@
 			{ "name": "HP+300 (黃色)", "nameEn": "HP+300 (Yellow)", "nameJp": "HP+300 (黃)", "price": "30 個", "quantity": 1, "version": "" },
 			{ "name": "攻擊+30 *", "nameEn": "", "nameJp": "アタック+30 *", "price": "50 個", "quantity": 1, "version": "" },
 			{ "name": "GIGA資料1 (紅色)", "nameEn": "", "nameJp": "ギガフォルダ1 (赤)", "price": "90 個", "quantity": 1, "version": "" },
-			{ "name": "詛咒BUG C", "nameEn": "", "nameJp": "カースオブバグ C", "price": "100 個", "quantity": 1, "version": "teamBlues" },
-			{ "name": "??? C", "nameEn": "", "nameJp": "バグチャージ B", "price": "100 個", "quantity": 1, "version": "teamColonel" }
+			{ "name": "詛咒BUG C", "nameEn": "", "nameJp": "カースオブバグ C", "price": "100 個", "quantity": 1, "version": "Blues" },
+			{ "name": "??? C", "nameEn": "", "nameJp": "バグチャージ B", "price": "100 個", "quantity": 1, "version": "Colonel" }
 		]
 	},
   {
